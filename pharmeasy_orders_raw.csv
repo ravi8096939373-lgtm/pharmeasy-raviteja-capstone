@@ -1,0 +1,2160 @@
+order_id,order_date,region,category,product,quantity,sales_inr,profit_inr
+ORD1000001,2026-04-21,Hyderabad,OTC Medicines,Paracetamol,4,4609.96,866.68
+ORD1000002,2026-04-10,hyderabad,Prescription Medicines,Antibiotic A,2,2252.31,234.87
+ORD1000003,2026-04-07,Hyderabad,Prescription Medicines,Diabetes Tablet,2,2173.46,206.4
+ORD1000004,2026-04-09,hyderabad,Prescription Medicines,BP Tablet,2,2142.36,
+ORD1000005,2026-04-16,Hyderabad,Prescription Medicines,Thyroid Tablet,1,761.46,192.83
+ORD1000006,2026-04-02,hyderabad,Prescription Medicines,Antibiotic A,1,1042.76,93.2
+ORD1000007,2026-04-25,Hyderabad,Prescription Medicines,Diabetes Tablet,1,1016.33,88.09
+ORD1000008,2026-04-03,hyderabad,Prescription Medicines,BP Tablet,1,529.46,135.48
+ORD1000009,2026-04-28,Hyderabad,Wellness,Protein Powder,3,3144.85,774.12
+ORD1000010,2026-04-03,hyderabad,Wellness,Multivitamin,2,2540.08,252.39
+ORD1000011,2026-04-18,Hyderabad,Wellness,Omega 3,2,2341.95,525.19
+ORD1000012,2026-04-20,hyderabad,Wellness,Herbal Supplement,1,1562.52,198.51
+ORD1000013,2026-04-02,Hyderabad,Wellness,Protein Powder,2,2494.5,493.36
+ORD1000014,2026-04-05,hyderabad,Wellness,Multivitamin,2,2741.57,406.45
+ORD1000015,2026-04-23,Hyderabad,Wellness,Omega 3,2,2427.99,406.93
+ORD1000016,2026-04-01,hyderabad,Wellness,Herbal Supplement,1,1375.77,249.0
+ORD1000017,2026-04-29,Hyderabad,Wellness,Protein Powder,2,2282.0,598.47
+ORD1000018,2026-04-09,hyderabad,Wellness,Multivitamin,3,4100.56,863.92
+ORD1000019,2026-04-23,Hyderabad,Wellness,Omega 3,1,1764.63,199.84
+ORD1000020,2026-04-02,hyderabad,Wellness,Herbal Supplement,1,690.89,65.61
+ORD1000021,2026-04-11,Hyderabad,Wellness,Protein Powder,1,1531.64,208.07
+ORD1000022,2026-04-21,hyderabad,Wellness,Multivitamin,1,1389.91,295.33
+ORD1000023,2026-04-07,Hyderabad,Wellness,Omega 3,1,1358.84,357.52
+ORD1000024,2026-04-22,hyderabad,Wellness,Herbal Supplement,3,3100.51,811.99
+ORD1000025,2026-04-11,Hyderabad,Wellness,Protein Powder,3,3365.45,425.7
+ORD1000026,2026-04-01,hyderabad,Wellness,Multivitamin,3,3783.08,719.32
+ORD1000027,2026-04-09,Hyderabad,,Omega 3,1,919.01,90.7
+ORD1000028,2026-04-28,hyderabad,Wellness,Herbal Supplement,1,1237.36,
+ORD1000029,2026-04-28,Hyderabad,Wellness,Protein Powder,4,4234.36,945.12
+ORD1000030,2026-04-19,hyderabad,Wellness,Multivitamin,1,614.27,76.14
+ORD1000031,2026-04-11,Hyderabad,Wellness,Omega 3,2,2307.23,634.24
+ORD1000032,2026-04-29,hyderabad,Wellness,Herbal Supplement,1,792.86,130.19
+ORD1000033,2026-04-07,Hyderabad,Wellness,Protein Powder,3,3029.2,781.9
+ORD1000034,2026-04-24,hyderabad,Wellness,Multivitamin,4,4310.17,678.95
+ORD1000035,2026-04-14,Hyderabad,Wellness,Omega 3,2,2327.73,327.62
+ORD1000036,2026-04-29,hyderabad,Wellness,Herbal Supplement,2,1989.18,331.45
+ORD1000037,2026-04-22,Hyderabad,Wellness,Protein Powder,3,3066.58,445.9
+ORD1000038,2026-04-05,hyderabad,Wellness,Multivitamin,3,3110.29,645.81
+ORD1000039,2026-04-26,Hyderabad,Personal Care,Face Wash,1,1733.26,283.93
+ORD1000040,2026-04-02,hyderabad,Baby Care,Baby Lotion,2,2441.34,217.97
+ORD1000041,2026-04-25,Hyderabad,Baby Care,Diaper Pack,1,1715.02,274.11
+ORD1000042,2026-04-14,hyderabad,Baby Care,Baby Wipes,4,4745.45,651.7
+ORD1000043,2026-04-07,Hyderabad,Baby Care,Feeding Bottle,3,3246.85,797.73
+ORD1000044,2026-04-14,hyderabad,Devices,Thermometer,1,728.36,167.74
+ORD1000045,2026-04-14,Hyderabad,Devices,BP Monitor,2,2205.84,492.42
+ORD1000046,2026-04-27,hyderabad,Devices,Glucometer,2,2446.23,250.95
+ORD1000047,2026-04-19,Hyderabad,Devices,Oximeter,3,3830.55,716.69
+ORD1000048,2026-04-16,hyderabad,Devices,Thermometer,3,3301.34,539.88
+ORD1000049,2026-04-10,Hyderabad,Devices,BP Monitor,2,2093.17,
+ORD1000050,2026-04-24,hyderabad,Devices,Glucometer,3,3418.5,495.74
+ORD1000051,2026-04-07,Hyderabad,Devices,Oximeter,1,1326.08,156.8
+ORD1000052,2026-04-05,hyderabad,Devices,Thermometer,2,2831.89,719.65
+ORD1000053,2026-04-22,Hyderabad,Devices,BP Monitor,1,1014.84,283.53
+ORD1000054,2026-04-08,hyderabad,Devices,Glucometer,1,1635.46,354.9
+ORD1000055,2026-04-22,Hyderabad,,Oximeter,2,2141.7,589.25
+ORD1000056,2026-04-12,hyderabad,Devices,Thermometer,2,1890.62,263.37
+ORD1000057,2026-04-18,Hyderabad,Devices,BP Monitor,3,3775.06,960.79
+ORD1000058,2026-04-14,hyderabad,Devices,Glucometer,3,3890.16,345.61
+ORD1000059,2026-04-06,Hyderabad,Devices,Oximeter,3,3792.36,417.79
+ORD1000060,2026-04-28,hyderabad,Devices,Thermometer,3,3902.84,463.3
+ORD1000061,2026-04-01,Hyderabad,Devices,BP Monitor,1,1419.96,143.37
+ORD1000062,2026-04-01,hyderabad,Devices,Glucometer,3,3218.98,895.96
+ORD1000063,2026-04-09,Hyderabad,Devices,Oximeter,1,1357.35,135.86
+ORD1000064,2026-04-27,hyderabad,Devices,Thermometer,2,2483.4,321.52
+ORD1000065,2026-04-05,Hyderabad,Devices,BP Monitor,3,3462.55,329.94
+ORD1000066,2026-04-28,hyderabad,Devices,Glucometer,1,1735.44,434.88
+ORD1000067,2026-04-14,Hyderabad,Devices,Oximeter,1,1316.07,341.0
+ORD1000068,2026-04-23,hyderabad,Devices,Thermometer,3,3812.64,323.83
+ORD1000069,2026-04-14,Hyderabad,Devices,BP Monitor,1,1168.05,290.71
+ORD1000070,2026-04-25,hyderabad,Devices,Glucometer,1,1352.74,
+ORD1000071,2026-04-19,Hyderabad,Devices,Oximeter,2,1818.28,
+ORD1000072,2026-04-30,hyderabad,Devices,Thermometer,1,999.74,85.24
+ORD1000073,2026-04-29,Hyderabad,Devices,BP Monitor,1,1182.0,310.16
+ORD1000074,2026-04-28,hyderabad,Devices,Glucometer,2,2619.35,224.6
+ORD1000075,2026-04-10,Hyderabad,Devices,Oximeter,1,1424.81,277.67
+ORD1000076,2026-04-18,hyderabad,Devices,Thermometer,3,4019.91,1003.36
+ORD1000077,2026-04-15,Hyderabad,Devices,BP Monitor,2,1993.53,235.62
+ORD1000078,2026-04-06,hyderabad,Devices,Glucometer,2,2045.2,
+ORD1000079,2026-05-18,Hyderabad,OTC Medicines,Paracetamol,2,2781.57,411.7
+ORD1000080,2026-05-04,hyderabad,OTC Medicines,Vitamin C,3,4160.6,
+ORD1000081,2026-05-24,Hyderabad,OTC Medicines,Cough Syrup,1,1042.61,98.31
+ORD1000082,2026-05-10,hyderabad,OTC Medicines,Antacid,1,1773.12,369.48
+ORD1000083,2026-05-22,Hyderabad,OTC Medicines,Paracetamol,2,2651.59,315.36
+ORD1000084,2026-05-11,hyderabad,OTC Medicines,Vitamin C,2,1999.93,459.16
+ORD1000085,2026-05-17,Hyderabad,OTC Medicines,Cough Syrup,4,4232.8,614.62
+ORD1000086,2026-05-05,hyderabad,OTC Medicines,Antacid,3,3459.63,318.05
+ORD1000087,2026-05-25,Hyderabad,OTC Medicines,Paracetamol,2,1978.98,315.21
+ORD1000088,2026-05-19,hyderabad,OTC Medicines,Vitamin C,2,2752.34,429.02
+ORD1000089,2026-05-05,Hyderabad,OTC Medicines,Cough Syrup,3,3136.55,878.13
+ORD1000090,2026-05-06,hyderabad,OTC Medicines,Antacid,2,2705.45,590.9
+ORD1000091,2026-05-30,Hyderabad,OTC Medicines,Paracetamol,3,3126.99,462.12
+ORD1000092,2026-05-25,hyderabad,OTC Medicines,Vitamin C,1,1446.81,129.63
+ORD1000093,2026-05-14,Hyderabad,OTC Medicines,Cough Syrup,3,3047.29,563.87
+ORD1000094,2026-05-02,hyderabad,OTC Medicines,Antacid,3,4066.42,969.44
+ORD1000095,2026-05-16,Hyderabad,OTC Medicines,Paracetamol,2,2494.57,583.86
+ORD1000096,2026-05-10,hyderabad,OTC Medicines,Vitamin C,1,1318.1,233.22
+ORD1000097,2026-05-04,Hyderabad,OTC Medicines,Cough Syrup,1,1093.33,211.43
+ORD1000098,2026-05-09,hyderabad,OTC Medicines,Antacid,3,3385.47,849.83
+ORD1000099,2026-05-07,Hyderabad,OTC Medicines,Paracetamol,2,2492.5,306.94
+ORD1000100,2026-05-17,hyderabad,OTC Medicines,Vitamin C,3,3157.12,361.89
+ORD1000101,2026-05-21,Hyderabad,OTC Medicines,Cough Syrup,3,3903.31,1025.56
+ORD1000102,2026-05-21,hyderabad,OTC Medicines,Antacid,1,752.55,176.48
+ORD1000103,2026-05-30,Hyderabad,Prescription Medicines,Antibiotic A,3,3315.18,328.83
+ORD1000104,2026-05-18,hyderabad,Prescription Medicines,Diabetes Tablet,1,744.43,153.18
+ORD1000105,2026-05-27,Hyderabad,Prescription Medicines,BP Tablet,2,2007.57,409.85
+ORD1000106,2026-05-14,hyderabad,Wellness,Protein Powder,1,449.06,108.59
+ORD1000107,2026-05-14,Hyderabad,Wellness,Multivitamin,1,775.17,193.47
+ORD1000108,2026-05-03,hyderabad,Wellness,Omega 3,1,1646.95,232.73
+ORD1000109,2026-05-24,Hyderabad,Wellness,Herbal Supplement,2,2532.92,526.4
+ORD1000110,2026-05-22,hyderabad,Wellness,Protein Powder,2,2424.38,450.3
+ORD1000111,2026-05-17,Hyderabad,Wellness,Multivitamin,1,1351.43,277.61
+ORD1000112,2026-05-21,hyderabad,Wellness,Omega 3,2,2679.88,572.16
+ORD1000113,2026-05-06,Hyderabad,Wellness,Herbal Supplement,1,1144.34,234.56
+ORD1000114,2026-05-31,hyderabad,Wellness,Protein Powder,2,1953.22,317.58
+ORD1000115,2026-05-08,Hyderabad,Wellness,Multivitamin,2,2235.53,230.43
+ORD1000116,2026-05-02,hyderabad,Wellness,Omega 3,1,407.58,95.35
+ORD1000117,2026-05-28,Hyderabad,Wellness,Herbal Supplement,2,2003.74,342.79
+ORD1000118,2026-05-31,hyderabad,Wellness,Protein Powder,2,2203.62,405.78
+ORD1000119,2026-05-30,Hyderabad,Wellness,Multivitamin,2,2574.57,556.77
+ORD1000120,2026-05-16,hyderabad,Wellness,Omega 3,2,2283.33,
+ORD1000121,2026-05-11,Hyderabad,Wellness,Herbal Supplement,1,489.95,124.29
+ORD1000122,2026-05-06,hyderabad,Wellness,Protein Powder,2,2538.88,590.61
+ORD1000123,2026-05-23,Hyderabad,Wellness,Multivitamin,2,2172.32,386.42
+ORD1000124,2026-05-24,hyderabad,Wellness,Omega 3,2,2251.19,
+ORD1000125,2026-05-13,Hyderabad,Personal Care,Face Wash,3,3165.69,461.43
+ORD1000126,2026-05-27,hyderabad,Personal Care,Moisturizer,2,1946.13,467.47
+ORD1000127,2026-05-11,Hyderabad,Personal Care,Shampoo,1,1210.22,182.93
+ORD1000128,2026-05-31,hyderabad,Personal Care,Sunscreen,1,717.17,188.78
+ORD1000129,2026-05-02,Hyderabad,Personal Care,Face Wash,3,3678.41,618.06
+ORD1000130,2026-05-28,hyderabad,Personal Care,Moisturizer,2,2430.21,362.64
+ORD1000131,2026-05-26,Hyderabad,Personal Care,Shampoo,1,1453.07,279.28
+ORD1000132,2026-05-27,hyderabad,Personal Care,Sunscreen,3,3549.69,391.85
+ORD1000133,2026-05-03,Hyderabad,Personal Care,Face Wash,2,2537.15,435.09
+ORD1000134,2026-05-28,hyderabad,Baby Care,Baby Lotion,4,4338.71,646.36
+ORD1000135,2026-05-26,Hyderabad,Baby Care,Diaper Pack,2,1978.31,359.58
+ORD1000136,2026-05-22,hyderabad,Baby Care,Baby Wipes,2,2695.64,459.22
+ORD1000137,2026-05-19,Hyderabad,Baby Care,Feeding Bottle,1,784.19,187.16
+ORD1000138,2026-05-24,hyderabad,Baby Care,Baby Lotion,2,2491.24,366.53
+ORD1000139,2026-05-22,Hyderabad,Baby Care,Diaper Pack,2,2696.98,672.87
+ORD1000140,2026-05-28,hyderabad,Baby Care,Baby Wipes,2,2414.89,537.57
+ORD1000141,2026-05-09,Hyderabad,Baby Care,Feeding Bottle,1,1372.17,259.96
+ORD1000142,2026-05-18,hyderabad,Baby Care,Baby Lotion,2,2547.04,637.28
+ORD1000143,2026-05-29,Hyderabad,Baby Care,Diaper Pack,2,2260.85,408.74
+ORD1000144,2026-05-06,hyderabad,Baby Care,Baby Wipes,4,4627.35,981.38
+ORD1000145,2026-05-06,Hyderabad,Baby Care,Feeding Bottle,4,4317.9,1147.27
+ORD1000146,2026-05-30,hyderabad,Baby Care,Baby Lotion,3,3298.19,398.47
+ORD1000147,2026-05-17,Hyderabad,Baby Care,Diaper Pack,1,1617.16,384.41
+ORD1000148,2026-05-07,hyderabad,Baby Care,Baby Wipes,3,3293.82,275.66
+ORD1000149,2026-05-17,Hyderabad,Baby Care,Feeding Bottle,1,932.85,81.78
+ORD1000150,2026-05-10,hyderabad,Baby Care,Baby Lotion,4,4709.56,1073.93
+ORD1000151,2026-05-24,Hyderabad,Baby Care,Diaper Pack,2,1825.68,265.41
+ORD1000152,2026-05-13,hyderabad,Baby Care,Baby Wipes,4,4325.19,1051.76
+ORD1000153,2026-05-19,Hyderabad,Baby Care,Feeding Bottle,2,2781.53,559.81
+ORD1000154,2026-05-26,hyderabad,Baby Care,Baby Lotion,1,1788.05,312.14
+ORD1000155,2026-05-02,Hyderabad,Baby Care,Diaper Pack,2,2566.84,509.56
+ORD1000156,2026-05-02,hyderabad,Baby Care,Baby Wipes,4,5087.82,1137.89
+ORD1000157,2026-06-12,Hyderabad,OTC Medicines,Paracetamol,1,999.75,239.75
+ORD1000158,2026-06-13,hyderabad,OTC Medicines,Vitamin C,3,3071.13,536.37
+ORD1000159,2026-06-12,Hyderabad,OTC Medicines,Cough Syrup,4,4584.28,914.82
+ORD1000160,2026-06-06,hyderabad,OTC Medicines,Antacid,3,3807.13,370.76
+ORD1000161,2026-06-29,Hyderabad,OTC Medicines,Paracetamol,3,3947.46,386.34
+ORD1000162,2026-06-09,hyderabad,OTC Medicines,Vitamin C,4,4501.89,1139.77
+ORD1000163,2026-06-28,Hyderabad,OTC Medicines,Cough Syrup,1,1107.11,300.27
+ORD1000164,2026-06-26,hyderabad,OTC Medicines,Antacid,2,2874.82,611.09
+ORD1000165,2026-06-25,Hyderabad,,Paracetamol,2,2396.48,337.37
+ORD1000166,2026-06-06,hyderabad,OTC Medicines,Vitamin C,3,3341.98,553.03
+ORD1000167,2026-06-07,Hyderabad,OTC Medicines,Cough Syrup,1,1218.17,253.53
+ORD1000168,2026-06-14,hyderabad,OTC Medicines,Antacid,4,4744.7,587.34
+ORD1000169,2026-06-10,Hyderabad,Prescription Medicines,Antibiotic A,1,1020.54,190.26
+ORD1000170,2026-06-07,hyderabad,Prescription Medicines,Diabetes Tablet,2,2857.51,300.54
+ORD1000171,2026-06-01,Hyderabad,Prescription Medicines,BP Tablet,1,1477.0,143.54
+ORD1000172,2026-06-04,hyderabad,Prescription Medicines,Thyroid Tablet,1,1640.57,324.44
+ORD1000173,2026-06-20,Hyderabad,Prescription Medicines,Antibiotic A,1,1069.08,185.34
+ORD1000174,2026-06-16,hyderabad,Prescription Medicines,Diabetes Tablet,3,4024.6,444.8
+ORD1000175,2026-06-10,Hyderabad,Prescription Medicines,BP Tablet,3,4144.38,505.31
+ORD1000176,2026-06-03,hyderabad,Prescription Medicines,Thyroid Tablet,1,870.53,178.67
+ORD1000177,2026-06-25,Hyderabad,Prescription Medicines,Antibiotic A,3,3494.28,842.91
+ORD1000178,2026-06-03,hyderabad,Prescription Medicines,Diabetes Tablet,4,4373.68,
+ORD1000179,2026-06-30,Hyderabad,Prescription Medicines,BP Tablet,3,3887.97,584.71
+ORD1000180,2026-06-15,hyderabad,Prescription Medicines,Thyroid Tablet,3,3961.74,987.9
+ORD1000181,2026-06-27,Hyderabad,Prescription Medicines,Antibiotic A,4,4341.23,652.02
+ORD1000182,2026-06-03,hyderabad,Prescription Medicines,Diabetes Tablet,3,3372.52,586.54
+ORD1000183,2026-06-13,Hyderabad,Prescription Medicines,BP Tablet,3,3329.03,840.6
+ORD1000184,2026-06-22,hyderabad,Prescription Medicines,Thyroid Tablet,2,2967.18,821.32
+ORD1000185,2026-06-11,Hyderabad,Prescription Medicines,Antibiotic A,1,718.54,127.78
+ORD1000186,2026-06-05,hyderabad,Wellness,Protein Powder,2,2296.12,514.68
+ORD1000187,2026-06-23,Hyderabad,Personal Care,Face Wash,4,4523.66,580.92
+ORD1000188,2026-06-24,hyderabad,Personal Care,Moisturizer,1,751.24,200.09
+ORD1000189,2026-06-01,Hyderabad,Personal Care,Shampoo,2,2516.69,218.94
+ORD1000190,2026-06-27,hyderabad,Personal Care,Sunscreen,1,1586.03,
+ORD1000191,2026-06-04,Hyderabad,Personal Care,Face Wash,3,3220.12,580.2
+ORD1000192,2026-06-20,hyderabad,,Moisturizer,3,3442.08,507.68
+ORD1000193,2026-06-22,Hyderabad,Personal Care,Shampoo,4,4420.32,
+ORD1000194,2026-06-30,hyderabad,Personal Care,Sunscreen,3,4115.75,1096.2
+ORD1000195,2026-06-17,Hyderabad,Personal Care,Face Wash,1,1482.56,243.28
+ORD1000196,2026-06-06,hyderabad,Personal Care,Moisturizer,1,1700.95,377.87
+ORD1000197,2026-06-22,Hyderabad,Personal Care,Shampoo,2,2420.69,468.44
+ORD1000198,2026-06-27,hyderabad,Personal Care,Sunscreen,4,4724.07,1058.99
+ORD1000199,2026-06-14,Hyderabad,Personal Care,Face Wash,1,991.35,211.57
+ORD1000200,2026-06-14,hyderabad,Personal Care,Moisturizer,2,2363.2,653.61
+ORD1000201,2026-06-18,Hyderabad,Personal Care,Shampoo,4,4388.68,1172.23
+ORD1000202,2026-06-01,hyderabad,Personal Care,Sunscreen,3,3357.33,538.25
+ORD1000203,2026-06-16,Hyderabad,Baby Care,Baby Lotion,2,2939.73,570.21
+ORD1000204,2026-06-21,hyderabad,,Diaper Pack,1,592.42,55.22
+ORD1000205,2026-06-30,Hyderabad,Baby Care,Baby Wipes,2,2124.64,496.21
+ORD1000206,2026-06-20,hyderabad,Baby Care,Feeding Bottle,3,3175.18,615.36
+ORD1000207,2026-06-26,Hyderabad,Baby Care,Baby Lotion,3,3078.86,543.97
+ORD1000208,2026-06-14,hyderabad,Baby Care,Diaper Pack,2,2905.91,298.2
+ORD1000209,2026-06-13,Hyderabad,Baby Care,Baby Wipes,2,1884.01,337.95
+ORD1000210,2026-06-09,hyderabad,Baby Care,Feeding Bottle,3,3040.21,335.7
+ORD1000211,2026-06-29,Hyderabad,Baby Care,Baby Lotion,1,1306.48,308.49
+ORD1000212,2026-06-19,hyderabad,Baby Care,Diaper Pack,1,618.73,
+ORD1000213,2026-06-19,Hyderabad,Baby Care,Baby Wipes,1,1791.54,330.46
+ORD1000214,2026-06-06,hyderabad,Baby Care,Feeding Bottle,3,3034.93,692.12
+ORD1000215,2026-06-13,Hyderabad,Baby Care,Baby Lotion,2,2920.44,589.33
+ORD1000216,2026-06-08,hyderabad,Baby Care,Diaper Pack,1,1154.87,197.25
+ORD1000217,2026-06-22,Hyderabad,Baby Care,Baby Wipes,2,2917.79,696.8
+ORD1000218,2026-06-01,hyderabad,Baby Care,Feeding Bottle,1,1498.1,
+ORD1000219,2026-06-18,Hyderabad,Baby Care,Baby Lotion,2,2971.59,354.51
+ORD1000220,2026-06-20,hyderabad,Baby Care,Diaper Pack,2,2097.26,263.19
+ORD1000221,2026-06-19,Hyderabad,Baby Care,Baby Wipes,2,2289.58,354.98
+ORD1000222,2026-06-08,hyderabad,Baby Care,Feeding Bottle,2,1805.02,408.15
+ORD1000223,2026-06-10,Hyderabad,Baby Care,Baby Lotion,1,1525.72,404.44
+ORD1000224,2026-06-16,hyderabad,Baby Care,Diaper Pack,2,2405.06,635.07
+ORD1000225,2026-06-25,Hyderabad,Baby Care,Baby Wipes,1,963.49,177.78
+ORD1000226,2026-06-21,hyderabad,Baby Care,Feeding Bottle,1,1387.22,377.77
+ORD1000227,2026-06-16,Hyderabad,Baby Care,Baby Lotion,2,2034.64,315.58
+ORD1000228,2026-06-07,hyderabad,Devices,Thermometer,2,2047.39,520.42
+ORD1000229,2026-06-11,Hyderabad,Devices,BP Monitor,2,1953.92,208.6
+ORD1000230,2026-06-11,hyderabad,Devices,Glucometer,2,2776.22,647.81
+ORD1000231,2026-06-12,Hyderabad,Devices,Oximeter,1,1224.37,266.78
+ORD1000232,2026-06-14,hyderabad,Devices,Thermometer,1,1497.3,148.44
+ORD1000233,2026-06-15,Hyderabad,Devices,BP Monitor,5,5591.3,933.6
+ORD1000234,2026-04-17,Warangal,OTC Medicines,Paracetamol,1,887.03,150.9
+ORD1000235,2026-04-19,WARANGAL ,OTC Medicines,Vitamin C,1,1239.42,279.57
+ORD1000236,2026-04-10,Warangal,OTC Medicines,Cough Syrup,1,887.02,128.78
+ORD1000237,2026-04-09,WARANGAL ,OTC Medicines,Antacid,1,1619.5,190.66
+ORD1000238,2026-04-09,Warangal,OTC Medicines,Paracetamol,1,525.07,92.72
+ORD1000239,2026-04-16,WARANGAL ,OTC Medicines,Vitamin C,2,1810.0,422.64
+ORD1000240,2026-04-24,Warangal,OTC Medicines,Cough Syrup,1,839.2,215.89
+ORD1000241,2026-04-23,WARANGAL ,OTC Medicines,Antacid,1,625.61,127.39
+ORD1000242,2026-04-10,Warangal,Prescription Medicines,Antibiotic A,2,2858.37,350.59
+ORD1000243,2026-04-14,WARANGAL ,Prescription Medicines,Diabetes Tablet,3,3406.01,918.4
+ORD1000244,2026-04-13,Warangal,Prescription Medicines,BP Tablet,2,2221.96,264.05
+ORD1000245,2026-04-18,WARANGAL ,Prescription Medicines,Thyroid Tablet,3,3206.28,620.23
+ORD1000246,2026-04-22,Warangal,,Antibiotic A,1,1534.56,167.88
+ORD1000247,2026-04-21,WARANGAL ,Prescription Medicines,Diabetes Tablet,1,743.88,85.4
+ORD1000248,2026-04-15,Warangal,Prescription Medicines,BP Tablet,1,1374.95,351.89
+ORD1000249,2026-04-22,WARANGAL ,Prescription Medicines,Thyroid Tablet,2,2798.16,492.19
+ORD1000250,2026-04-16,Warangal,Wellness,Protein Powder,2,2135.69,303.97
+ORD1000251,2026-04-15,WARANGAL ,Wellness,Multivitamin,2,2225.88,444.37
+ORD1000252,2026-04-16,Warangal,Wellness,Omega 3,2,2991.15,309.62
+ORD1000253,2026-04-30,WARANGAL ,Wellness,Herbal Supplement,2,2862.38,441.49
+ORD1000254,2026-04-08,Warangal,Wellness,Protein Powder,1,1597.54,221.99
+ORD1000255,2026-04-25,WARANGAL ,Personal Care,Face Wash,2,2820.15,710.4
+ORD1000256,2026-04-01,Warangal,Personal Care,Moisturizer,2,1989.03,545.19
+ORD1000257,2026-04-25,WARANGAL ,Personal Care,Shampoo,3,3155.14,351.52
+ORD1000258,2026-04-03,Warangal,Personal Care,Sunscreen,1,1266.93,322.06
+ORD1000259,2026-04-11,WARANGAL ,Personal Care,Face Wash,3,4010.94,902.39
+ORD1000260,2026-04-27,Warangal,Personal Care,Moisturizer,2,2713.49,505.43
+ORD1000261,2026-04-19,WARANGAL ,Personal Care,Shampoo,1,1377.47,278.62
+ORD1000262,2026-04-05,Warangal,Personal Care,Sunscreen,3,4132.81,1086.49
+ORD1000263,2026-04-12,WARANGAL ,Personal Care,Face Wash,1,1143.53,103.92
+ORD1000264,2026-04-19,Warangal,Personal Care,Moisturizer,1,1710.55,332.59
+ORD1000265,2026-04-27,WARANGAL ,Personal Care,Shampoo,1,1435.16,311.24
+ORD1000266,2026-04-04,Warangal,Personal Care,Sunscreen,1,1692.42,154.57
+ORD1000267,2026-04-13,WARANGAL ,Personal Care,Face Wash,2,2101.82,203.67
+ORD1000268,2026-04-06,Warangal,Personal Care,Moisturizer,1,1430.82,343.68
+ORD1000269,2026-04-23,WARANGAL ,Baby Care,Baby Lotion,1,1264.55,182.79
+ORD1000270,2026-04-15,Warangal,Baby Care,Diaper Pack,1,1494.14,381.31
+ORD1000271,2026-04-19,WARANGAL ,Baby Care,Baby Wipes,1,1028.11,88.52
+ORD1000272,2026-04-01,Warangal,Baby Care,Feeding Bottle,1,1124.84,218.37
+ORD1000273,2026-04-06,WARANGAL ,Baby Care,Baby Lotion,1,842.19,138.26
+ORD1000274,2026-04-15,Warangal,Baby Care,Diaper Pack,1,1659.05,386.18
+ORD1000275,2026-04-28,WARANGAL ,Baby Care,Baby Wipes,1,1701.63,191.97
+ORD1000276,2026-04-28,Warangal,Baby Care,Feeding Bottle,1,1434.72,132.43
+ORD1000277,2026-04-05,WARANGAL ,Baby Care,Baby Lotion,1,612.87,170.36
+ORD1000278,2026-04-30,Warangal,Baby Care,Diaper Pack,1,789.13,156.77
+ORD1000279,2026-04-21,WARANGAL ,Baby Care,Baby Wipes,1,1207.87,261.58
+ORD1000280,2026-04-08,Warangal,Baby Care,Feeding Bottle,1,1491.09,322.91
+ORD1000281,2026-04-23,WARANGAL ,Baby Care,Baby Lotion,1,1351.37,169.29
+ORD1000282,2026-04-22,Warangal,Baby Care,Diaper Pack,1,1284.18,275.96
+ORD1000283,2026-04-12,WARANGAL ,Baby Care,Baby Wipes,1,1094.71,171.34
+ORD1000284,2026-04-14,Warangal,Baby Care,Feeding Bottle,1,1197.69,268.58
+ORD1000285,2026-04-10,WARANGAL ,Baby Care,Baby Lotion,1,1306.36,311.7
+ORD1000286,2026-04-28,Warangal,Baby Care,Diaper Pack,1,419.9,62.43
+ORD1000287,2026-04-28,WARANGAL ,Baby Care,Baby Wipes,1,892.08,226.99
+ORD1000288,2026-04-18,Warangal,Baby Care,Feeding Bottle,1,1582.03,179.55
+ORD1000289,2026-04-07,WARANGAL ,Baby Care,Baby Lotion,1,1693.2,154.46
+ORD1000290,2026-04-17,Warangal,Baby Care,Diaper Pack,2,1806.08,365.79
+ORD1000291,2026-04-03,WARANGAL ,Baby Care,Baby Wipes,1,838.48,86.44
+ORD1000292,2026-04-13,Warangal,Baby Care,Feeding Bottle,1,992.41,148.36
+ORD1000293,2026-04-09,WARANGAL ,Baby Care,Baby Lotion,1,374.05,86.9
+ORD1000294,2026-04-28,Warangal,Baby Care,Diaper Pack,1,1722.77,188.31
+ORD1000295,2026-04-26,WARANGAL ,Baby Care,Baby Wipes,1,1738.66,341.75
+ORD1000296,2026-04-14,Warangal,Baby Care,Feeding Bottle,1,534.52,88.61
+ORD1000297,2026-04-18,WARANGAL ,Baby Care,Baby Lotion,1,582.84,112.43
+ORD1000298,2026-04-02,Warangal,Baby Care,Diaper Pack,1,373.54,47.89
+ORD1000299,2026-04-04,WARANGAL ,Baby Care,Baby Wipes,1,869.58,138.43
+ORD1000300,2026-04-01,Warangal,Baby Care,Feeding Bottle,2,1852.32,281.27
+ORD1000301,2026-04-17,WARANGAL ,Devices,Thermometer,1,1427.94,128.32
+ORD1000302,2026-04-09,Warangal,Devices,BP Monitor,1,519.51,118.27
+ORD1000303,2026-04-14,WARANGAL ,Devices,Glucometer,1,567.22,112.89
+ORD1000304,2026-04-28,Warangal,Devices,Oximeter,1,1623.45,448.34
+ORD1000305,2026-04-15,WARANGAL ,Devices,Thermometer,1,1187.87,210.27
+ORD1000306,2026-04-25,Warangal,,BP Monitor,1,818.21,225.02
+ORD1000307,2026-04-09,WARANGAL ,Devices,Glucometer,2,1880.13,245.81
+ORD1000308,2026-04-06,Warangal,Devices,Oximeter,1,1072.16,198.57
+ORD1000309,2026-04-20,WARANGAL ,Devices,Thermometer,1,1684.34,357.23
+ORD1000310,2026-04-23,Warangal,Devices,BP Monitor,1,1217.68,277.01
+ORD1000311,2026-04-22,WARANGAL ,Devices,Glucometer,1,1474.64,
+ORD1000312,2026-05-27,Warangal,OTC Medicines,Paracetamol,1,1333.28,239.08
+ORD1000313,2026-05-08,WARANGAL ,OTC Medicines,Vitamin C,1,682.19,140.29
+ORD1000314,2026-05-01,Warangal,OTC Medicines,Cough Syrup,1,387.15,100.32
+ORD1000315,2026-05-01,WARANGAL ,OTC Medicines,Antacid,1,335.86,31.23
+ORD1000316,2026-05-07,Warangal,OTC Medicines,Paracetamol,1,1671.02,136.82
+ORD1000317,2026-05-09,WARANGAL ,OTC Medicines,Vitamin C,1,1469.91,294.99
+ORD1000318,2026-05-06,Warangal,OTC Medicines,Cough Syrup,1,1244.05,188.56
+ORD1000319,2026-05-05,WARANGAL ,OTC Medicines,Antacid,1,1195.07,210.49
+ORD1000320,2026-05-02,Warangal,OTC Medicines,Paracetamol,1,396.1,87.1
+ORD1000321,2026-05-03,WARANGAL ,OTC Medicines,Vitamin C,1,1588.71,130.72
+ORD1000322,2026-05-17,Warangal,OTC Medicines,Cough Syrup,1,832.0,111.06
+ORD1000323,2026-05-06,WARANGAL ,OTC Medicines,Antacid,1,1487.53,372.73
+ORD1000324,2026-05-06,Warangal,OTC Medicines,Paracetamol,1,1363.22,339.55
+ORD1000325,2026-05-05,WARANGAL ,OTC Medicines,Vitamin C,1,982.33,169.26
+ORD1000326,2026-05-05,Warangal,OTC Medicines,Cough Syrup,1,1649.02,275.91
+ORD1000327,2026-05-08,WARANGAL ,OTC Medicines,Antacid,1,919.0,114.4
+ORD1000328,2026-05-18,Warangal,OTC Medicines,Paracetamol,1,1063.99,290.81
+ORD1000329,2026-05-11,WARANGAL ,,Vitamin C,1,1365.27,374.35
+ORD1000330,2026-05-28,Warangal,OTC Medicines,Cough Syrup,1,1641.35,299.59
+ORD1000331,2026-05-30,WARANGAL ,OTC Medicines,Antacid,1,1675.47,240.74
+ORD1000332,2026-05-27,Warangal,OTC Medicines,Paracetamol,1,518.0,
+ORD1000333,2026-05-30,WARANGAL ,OTC Medicines,Vitamin C,1,306.33,26.48
+ORD1000334,2026-05-15,Warangal,OTC Medicines,Cough Syrup,1,1111.44,159.63
+ORD1000335,2026-05-01,WARANGAL ,OTC Medicines,Antacid,1,1142.02,298.1
+ORD1000336,2026-05-23,Warangal,OTC Medicines,Paracetamol,1,744.87,188.75
+ORD1000337,2026-05-25,WARANGAL ,OTC Medicines,Vitamin C,1,1306.74,247.14
+ORD1000338,2026-05-01,Warangal,Prescription Medicines,Antibiotic A,1,1625.68,315.56
+ORD1000339,2026-05-17,WARANGAL ,Prescription Medicines,Diabetes Tablet,1,1077.17,236.56
+ORD1000340,2026-05-26,Warangal,Prescription Medicines,BP Tablet,2,2402.77,527.49
+ORD1000341,2026-05-15,WARANGAL ,Prescription Medicines,Thyroid Tablet,2,2427.26,612.7
+ORD1000342,2026-05-24,Warangal,Prescription Medicines,Antibiotic A,2,2272.16,482.52
+ORD1000343,2026-05-01,WARANGAL ,Prescription Medicines,Diabetes Tablet,2,2077.04,533.34
+ORD1000344,2026-05-31,Warangal,,BP Tablet,2,2224.63,551.2
+ORD1000345,2026-05-05,WARANGAL ,Prescription Medicines,Thyroid Tablet,1,1082.13,87.1
+ORD1000346,2026-05-07,Warangal,Wellness,Protein Powder,2,2333.07,447.82
+ORD1000347,2026-05-18,WARANGAL ,Wellness,Multivitamin,1,1150.7,129.02
+ORD1000348,2026-05-12,Warangal,Wellness,Omega 3,2,2049.01,371.53
+ORD1000349,2026-05-27,WARANGAL ,Wellness,Herbal Supplement,1,1324.35,235.57
+ORD1000350,2026-05-03,Warangal,Wellness,Protein Powder,2,1830.13,167.45
+ORD1000351,2026-05-03,WARANGAL ,Wellness,Multivitamin,2,2983.46,806.51
+ORD1000352,2026-05-11,Warangal,Wellness,Omega 3,3,3330.54,648.12
+ORD1000353,2026-05-30,WARANGAL ,Wellness,Herbal Supplement,2,2149.43,577.96
+ORD1000354,2026-05-24,Warangal,Wellness,Protein Powder,1,1583.29,310.52
+ORD1000355,2026-05-17,WARANGAL ,Wellness,Multivitamin,2,2957.41,774.12
+ORD1000356,2026-05-05,Warangal,Personal Care,Face Wash,2,2421.75,404.19
+ORD1000357,2026-05-17,WARANGAL ,Personal Care,Moisturizer,1,1141.49,
+ORD1000358,2026-05-31,Warangal,Personal Care,Shampoo,3,3768.13,574.51
+ORD1000359,2026-05-15,WARANGAL ,Personal Care,Sunscreen,6,6629.16,982.76
+ORD1000360,2026-05-22,Warangal,Personal Care,Face Wash,3,3257.94,661.17
+ORD1000361,2026-05-22,WARANGAL ,Personal Care,Moisturizer,3,3115.47,819.15
+ORD1000362,2026-05-30,Warangal,Baby Care,Baby Lotion,2,2204.01,
+ORD1000363,2026-05-11,WARANGAL ,Baby Care,Diaper Pack,1,1504.03,187.13
+ORD1000364,2026-05-27,Warangal,Baby Care,Baby Wipes,3,3286.03,851.25
+ORD1000365,2026-05-13,WARANGAL ,Baby Care,Feeding Bottle,1,928.5,159.01
+ORD1000366,2026-05-22,Warangal,Baby Care,Baby Lotion,2,2992.0,761.29
+ORD1000367,2026-05-27,WARANGAL ,,Diaper Pack,1,1555.6,323.13
+ORD1000368,2026-05-24,Warangal,,Baby Wipes,3,3193.69,534.42
+ORD1000369,2026-05-05,WARANGAL ,Baby Care,Feeding Bottle,1,963.41,199.47
+ORD1000370,2026-05-04,Warangal,Baby Care,Baby Lotion,1,1571.52,202.75
+ORD1000371,2026-05-05,WARANGAL ,Baby Care,Diaper Pack,1,655.85,88.88
+ORD1000372,2026-05-12,Warangal,Baby Care,Baby Wipes,3,3057.81,649.78
+ORD1000373,2026-05-13,WARANGAL ,Devices,Thermometer,2,2332.18,224.63
+ORD1000374,2026-05-10,Warangal,Devices,BP Monitor,1,830.63,86.48
+ORD1000375,2026-05-31,WARANGAL ,Devices,Glucometer,2,2389.62,292.36
+ORD1000376,2026-05-04,Warangal,Devices,Oximeter,2,2463.12,214.08
+ORD1000377,2026-05-18,WARANGAL ,Devices,Thermometer,1,1605.51,254.66
+ORD1000378,2026-05-31,Warangal,Devices,BP Monitor,1,1095.52,87.74
+ORD1000379,2026-05-08,WARANGAL ,Devices,Glucometer,2,2448.15,527.5
+ORD1000380,2026-05-20,Warangal,Devices,Oximeter,1,1686.91,296.2
+ORD1000381,2026-05-26,WARANGAL ,Devices,Thermometer,2,2423.16,356.56
+ORD1000382,2026-05-29,Warangal,Devices,BP Monitor,1,1459.82,
+ORD1000383,2026-05-30,WARANGAL ,Devices,Glucometer,1,937.2,99.3
+ORD1000384,2026-05-12,Warangal,Devices,Oximeter,1,425.29,92.14
+ORD1000385,2026-05-30,WARANGAL ,Devices,Thermometer,1,1287.68,261.83
+ORD1000386,2026-05-08,Warangal,Devices,BP Monitor,1,1300.82,194.35
+ORD1000387,2026-05-22,WARANGAL ,Devices,Glucometer,2,1952.69,546.57
+ORD1000388,2026-05-03,Warangal,Devices,Oximeter,1,816.45,126.98
+ORD1000389,2026-05-19,WARANGAL ,Devices,Thermometer,2,2006.68,320.51
+ORD1000390,2026-06-27,Warangal,OTC Medicines,Paracetamol,1,317.42,60.4
+ORD1000391,2026-06-18,WARANGAL ,OTC Medicines,Vitamin C,1,1034.11,186.84
+ORD1000392,2026-06-12,Warangal,OTC Medicines,Cough Syrup,1,877.28,133.43
+ORD1000393,2026-06-15,WARANGAL ,OTC Medicines,Antacid,1,1092.62,
+ORD1000394,2026-06-11,Warangal,OTC Medicines,Paracetamol,1,821.73,77.7
+ORD1000395,2026-06-05,WARANGAL ,OTC Medicines,Vitamin C,1,1029.1,160.74
+ORD1000396,2026-06-12,Warangal,OTC Medicines,Cough Syrup,1,1159.4,262.72
+ORD1000397,2026-06-24,WARANGAL ,OTC Medicines,Antacid,1,618.02,
+ORD1000398,2026-06-14,Warangal,Prescription Medicines,Antibiotic A,1,651.96,182.35
+ORD1000399,2026-06-10,WARANGAL ,Prescription Medicines,Diabetes Tablet,1,784.98,182.02
+ORD1000400,2026-06-21,Warangal,Prescription Medicines,BP Tablet,1,1375.13,138.2
+ORD1000401,2026-06-24,WARANGAL ,Prescription Medicines,Thyroid Tablet,1,1261.49,183.23
+ORD1000402,2026-06-14,Warangal,Prescription Medicines,Antibiotic A,1,536.36,135.94
+ORD1000403,2026-06-25,WARANGAL ,Prescription Medicines,Diabetes Tablet,1,1003.95,268.3
+ORD1000404,2026-06-29,Warangal,Prescription Medicines,BP Tablet,1,1332.98,149.85
+ORD1000405,2026-06-01,WARANGAL ,Wellness,Protein Powder,2,2333.83,285.02
+ORD1000406,2026-06-24,Warangal,Wellness,Multivitamin,3,3252.08,471.63
+ORD1000407,2026-06-10,WARANGAL ,Wellness,Omega 3,2,2142.17,216.37
+ORD1000408,2026-06-16,Warangal,Wellness,Herbal Supplement,3,3665.56,732.56
+ORD1000409,2026-06-07,WARANGAL ,Wellness,Protein Powder,3,3308.82,642.2
+ORD1000410,2026-06-16,Warangal,Wellness,Multivitamin,1,1702.88,215.96
+ORD1000411,2026-06-26,WARANGAL ,Wellness,Omega 3,3,4065.61,374.51
+ORD1000412,2026-06-29,Warangal,Wellness,Herbal Supplement,2,2570.74,706.58
+ORD1000413,2026-06-13,WARANGAL ,Wellness,Protein Powder,2,2477.66,237.76
+ORD1000414,2026-06-05,Warangal,Wellness,Multivitamin,2,2919.08,238.77
+ORD1000415,2026-06-06,WARANGAL ,Wellness,Omega 3,2,2742.27,266.99
+ORD1000416,2026-06-15,Warangal,Wellness,Herbal Supplement,1,1799.8,480.12
+ORD1000417,2026-06-09,WARANGAL ,Personal Care,Face Wash,2,2106.84,349.28
+ORD1000418,2026-06-16,Warangal,Personal Care,Moisturizer,1,1545.14,311.92
+ORD1000419,2026-06-30,WARANGAL ,Personal Care,Shampoo,1,634.53,61.39
+ORD1000420,2026-06-26,Warangal,Personal Care,Sunscreen,1,1609.03,325.65
+ORD1000421,2026-06-13,WARANGAL ,Personal Care,Face Wash,1,574.75,145.57
+ORD1000422,2026-06-04,Warangal,Personal Care,Moisturizer,1,1547.93,406.17
+ORD1000423,2026-06-15,WARANGAL ,Personal Care,Shampoo,1,765.27,202.66
+ORD1000424,2026-06-05,Warangal,Personal Care,Sunscreen,2,2416.18,383.03
+ORD1000425,2026-06-04,WARANGAL ,Personal Care,Face Wash,1,856.11,139.73
+ORD1000426,2026-06-05,Warangal,Personal Care,Moisturizer,1,1574.3,412.02
+ORD1000427,2026-06-04,WARANGAL ,Personal Care,Shampoo,2,2279.15,369.6
+ORD1000428,2026-06-20,Warangal,Personal Care,Sunscreen,1,1761.29,179.35
+ORD1000429,2026-06-12,WARANGAL ,Personal Care,Face Wash,2,1886.9,302.41
+ORD1000430,2026-06-11,Warangal,Personal Care,Moisturizer,2,2017.76,390.49
+ORD1000431,2026-06-18,WARANGAL ,Personal Care,Shampoo,2,2285.1,465.84
+ORD1000432,2026-06-12,Warangal,Personal Care,Sunscreen,1,1564.66,268.44
+ORD1000433,2026-06-04,WARANGAL ,Personal Care,Face Wash,2,2164.33,528.23
+ORD1000434,2026-06-09,Warangal,Personal Care,Moisturizer,2,1879.86,515.03
+ORD1000435,2026-06-03,WARANGAL ,Personal Care,Shampoo,1,979.81,270.12
+ORD1000436,2026-06-02,Warangal,Personal Care,Sunscreen,1,764.67,113.6
+ORD1000437,2026-06-25,WARANGAL ,Personal Care,Face Wash,2,2332.35,325.91
+ORD1000438,2026-06-04,Warangal,Personal Care,Moisturizer,2,2442.62,500.14
+ORD1000439,2026-06-05,WARANGAL ,Personal Care,Shampoo,1,569.86,120.73
+ORD1000440,2026-06-27,Warangal,Personal Care,Sunscreen,1,635.59,159.3
+ORD1000441,2026-06-17,WARANGAL ,Baby Care,Baby Lotion,2,2191.38,201.26
+ORD1000442,2026-06-02,Warangal,Baby Care,Diaper Pack,2,2138.45,420.86
+ORD1000443,2026-06-21,WARANGAL ,Baby Care,Baby Wipes,1,1503.92,372.25
+ORD1000444,2026-06-20,Warangal,Baby Care,Feeding Bottle,1,1491.76,281.5
+ORD1000445,2026-06-06,WARANGAL ,Baby Care,Baby Lotion,1,1602.22,207.96
+ORD1000446,2026-06-20,Warangal,Baby Care,Diaper Pack,1,670.38,149.99
+ORD1000447,2026-06-26,WARANGAL ,Baby Care,Baby Wipes,1,459.73,103.53
+ORD1000448,2026-06-22,Warangal,Baby Care,Feeding Bottle,1,1327.89,280.13
+ORD1000449,2026-06-12,WARANGAL ,Baby Care,Baby Lotion,1,1201.46,127.65
+ORD1000450,2026-06-06,Warangal,Baby Care,Diaper Pack,2,2212.35,572.78
+ORD1000451,2026-06-04,WARANGAL ,Baby Care,Baby Wipes,2,2190.29,513.8
+ORD1000452,2026-06-02,Warangal,Baby Care,Feeding Bottle,1,700.3,70.17
+ORD1000453,2026-06-29,WARANGAL ,Devices,Thermometer,2,2409.59,637.2
+ORD1000454,2026-06-03,Warangal,Devices,BP Monitor,2,1950.55,333.92
+ORD1000455,2026-06-14,WARANGAL ,Devices,Glucometer,1,392.62,96.83
+ORD1000456,2026-06-08,Warangal,Devices,Oximeter,1,639.79,123.95
+ORD1000457,2026-06-04,WARANGAL ,Devices,Thermometer,1,1293.23,278.45
+ORD1000458,2026-06-15,Warangal,Devices,BP Monitor,2,1895.56,476.0
+ORD1000459,2026-06-19,WARANGAL ,Devices,Glucometer,2,2552.75,319.77
+ORD1000460,2026-06-11,Warangal,Devices,Oximeter,2,1920.54,364.25
+ORD1000461,2026-06-24,WARANGAL ,Devices,Thermometer,2,2517.13,204.58
+ORD1000462,2026-06-02,Warangal,Devices,BP Monitor,2,2072.85,167.56
+ORD1000463,2026-06-30,WARANGAL ,Devices,Glucometer,1,410.66,62.51
+ORD1000464,2026-06-30,Warangal,Devices,Oximeter,1,912.34,126.38
+ORD1000465,2026-06-20,WARANGAL ,Devices,Thermometer,1,1737.45,410.9
+ORD1000466,2026-06-25,Warangal,Devices,BP Monitor,2,2533.72,537.8
+ORD1000467,2026-04-15,Visakhapatnam,OTC Medicines,Paracetamol,3,3730.01,763.66
+ORD1000468,2026-04-14,visakhapatnam ,OTC Medicines,Vitamin C,1,1570.82,276.94
+ORD1000469,2026-04-26,Visakhapatnam,OTC Medicines,Cough Syrup,3,3549.77,411.35
+ORD1000470,2026-04-29,visakhapatnam ,OTC Medicines,Antacid,2,1873.11,179.32
+ORD1000471,2026-04-25,Visakhapatnam,OTC Medicines,Paracetamol,2,2569.71,231.25
+ORD1000472,2026-04-16,visakhapatnam ,OTC Medicines,Vitamin C,3,3456.09,920.11
+ORD1000473,2026-04-22,Visakhapatnam,OTC Medicines,Cough Syrup,1,870.45,157.06
+ORD1000474,2026-04-21,visakhapatnam ,,Antacid,2,2302.01,410.51
+ORD1000475,2026-04-12,Visakhapatnam,OTC Medicines,Paracetamol,2,2747.24,337.1
+ORD1000476,2026-04-26,visakhapatnam ,OTC Medicines,Vitamin C,1,1438.1,229.37
+ORD1000477,2026-04-01,Visakhapatnam,OTC Medicines,Cough Syrup,1,1087.5,113.57
+ORD1000478,2026-04-15,visakhapatnam ,OTC Medicines,Antacid,2,2972.8,522.31
+ORD1000479,2026-04-25,Visakhapatnam,OTC Medicines,Paracetamol,1,1323.45,149.6
+ORD1000480,2026-04-22,visakhapatnam ,OTC Medicines,Vitamin C,2,2019.64,536.26
+ORD1000481,2026-04-22,Visakhapatnam,OTC Medicines,Cough Syrup,1,764.59,66.89
+ORD1000482,2026-04-01,visakhapatnam ,OTC Medicines,Antacid,2,1985.28,239.56
+ORD1000483,2026-04-04,Visakhapatnam,OTC Medicines,Paracetamol,2,2693.71,414.97
+ORD1000484,2026-04-15,visakhapatnam ,OTC Medicines,Vitamin C,2,2603.09,626.91
+ORD1000485,2026-04-30,Visakhapatnam,Prescription Medicines,Antibiotic A,3,3604.15,958.83
+ORD1000486,2026-04-26,visakhapatnam ,Prescription Medicines,Diabetes Tablet,2,1959.03,518.7
+ORD1000487,2026-04-09,Visakhapatnam,Prescription Medicines,BP Tablet,1,1095.36,302.36
+ORD1000488,2026-04-25,visakhapatnam ,Prescription Medicines,Thyroid Tablet,3,3117.3,413.82
+ORD1000489,2026-04-11,Visakhapatnam,Prescription Medicines,Antibiotic A,3,3013.11,648.14
+ORD1000490,2026-04-25,visakhapatnam ,Prescription Medicines,Diabetes Tablet,3,3517.85,950.51
+ORD1000491,2026-04-24,Visakhapatnam,Prescription Medicines,BP Tablet,2,2198.91,595.22
+ORD1000492,2026-04-13,visakhapatnam ,Prescription Medicines,Thyroid Tablet,4,4523.69,602.66
+ORD1000493,2026-04-27,Visakhapatnam,Prescription Medicines,Antibiotic A,2,2966.37,536.81
+ORD1000494,2026-04-07,visakhapatnam ,Prescription Medicines,Diabetes Tablet,4,4758.73,927.93
+ORD1000495,2026-04-01,Visakhapatnam,Prescription Medicines,BP Tablet,1,1118.42,130.98
+ORD1000496,2026-04-07,visakhapatnam ,Prescription Medicines,Thyroid Tablet,2,2962.74,248.0
+ORD1000497,2026-04-18,Visakhapatnam,Prescription Medicines,Antibiotic A,2,2485.05,305.94
+ORD1000498,2026-04-21,visakhapatnam ,Prescription Medicines,Diabetes Tablet,3,3232.72,594.89
+ORD1000499,2026-04-18,Visakhapatnam,Prescription Medicines,BP Tablet,3,3713.61,485.1
+ORD1000500,2026-04-15,visakhapatnam ,Prescription Medicines,Thyroid Tablet,2,2072.67,366.64
+ORD1000501,2026-04-07,Visakhapatnam,Prescription Medicines,Antibiotic A,2,2046.47,488.52
+ORD1000502,2026-04-01,visakhapatnam ,Prescription Medicines,Diabetes Tablet,4,5280.13,1329.75
+ORD1000503,2026-04-11,Visakhapatnam,Prescription Medicines,BP Tablet,1,1429.98,184.03
+ORD1000504,2026-04-24,visakhapatnam ,Prescription Medicines,Thyroid Tablet,3,4111.12,649.1
+ORD1000505,2026-04-24,Visakhapatnam,Prescription Medicines,Antibiotic A,3,3306.35,338.11
+ORD1000506,2026-04-20,visakhapatnam ,Prescription Medicines,Diabetes Tablet,4,4296.7,489.13
+ORD1000507,2026-04-15,Visakhapatnam,Prescription Medicines,BP Tablet,1,1763.51,256.96
+ORD1000508,2026-04-24,visakhapatnam ,Prescription Medicines,Thyroid Tablet,1,1157.76,177.95
+ORD1000509,2026-04-03,Visakhapatnam,Prescription Medicines,Antibiotic A,1,1362.3,137.74
+ORD1000510,2026-04-15,visakhapatnam ,Prescription Medicines,Diabetes Tablet,2,2894.14,626.87
+ORD1000511,2026-04-08,Visakhapatnam,Prescription Medicines,BP Tablet,4,5339.34,994.51
+ORD1000512,2026-04-04,visakhapatnam ,Prescription Medicines,Thyroid Tablet,2,2207.64,320.61
+ORD1000513,2026-04-13,Visakhapatnam,Prescription Medicines,Antibiotic A,3,3599.61,293.31
+ORD1000514,2026-04-30,visakhapatnam ,Prescription Medicines,Diabetes Tablet,1,1338.23,
+ORD1000515,2026-04-30,Visakhapatnam,Prescription Medicines,BP Tablet,2,2954.98,368.32
+ORD1000516,2026-04-16,visakhapatnam ,Prescription Medicines,Thyroid Tablet,3,3207.45,561.17
+ORD1000517,2026-04-17,Visakhapatnam,Prescription Medicines,Antibiotic A,3,3156.79,812.58
+ORD1000518,2026-04-08,visakhapatnam ,Prescription Medicines,Diabetes Tablet,3,4173.67,1133.55
+ORD1000519,2026-04-06,Visakhapatnam,Prescription Medicines,BP Tablet,2,2015.25,229.47
+ORD1000520,2026-04-12,visakhapatnam ,Wellness,Protein Powder,1,645.55,174.01
+ORD1000521,2026-04-23,Visakhapatnam,Wellness,Multivitamin,2,2720.42,238.8
+ORD1000522,2026-04-02,visakhapatnam ,Wellness,Omega 3,3,3434.94,919.69
+ORD1000523,2026-04-12,Visakhapatnam,Wellness,Herbal Supplement,3,4049.53,793.66
+ORD1000524,2026-04-02,visakhapatnam ,Wellness,Protein Powder,3,3418.52,
+ORD1000525,2026-04-04,Visakhapatnam,Wellness,Multivitamin,2,2045.19,175.53
+ORD1000526,2026-04-08,visakhapatnam ,Wellness,Omega 3,3,3101.12,692.97
+ORD1000527,2026-04-01,Visakhapatnam,Wellness,Herbal Supplement,2,2412.89,235.2
+ORD1000528,2026-04-09,visakhapatnam ,Wellness,Protein Powder,1,1225.45,205.42
+ORD1000529,2026-04-18,Visakhapatnam,Wellness,Multivitamin,1,1583.49,145.62
+ORD1000530,2026-04-26,visakhapatnam ,Wellness,Omega 3,3,3146.91,308.85
+ORD1000531,2026-04-17,Visakhapatnam,Wellness,Herbal Supplement,1,995.79,139.84
+ORD1000532,2026-04-10,visakhapatnam ,Wellness,Protein Powder,2,2685.73,699.54
+ORD1000533,2026-04-13,Visakhapatnam,Wellness,Multivitamin,2,2346.05,326.08
+ORD1000534,2026-04-11,visakhapatnam ,Personal Care,Face Wash,4,4404.22,366.88
+ORD1000535,2026-04-10,Visakhapatnam,Personal Care,Moisturizer,2,2741.45,
+ORD1000536,2026-04-11,visakhapatnam ,Personal Care,Shampoo,2,1900.68,238.89
+ORD1000537,2026-04-26,Visakhapatnam,Baby Care,Baby Lotion,1,1701.38,305.33
+ORD1000538,2026-04-27,visakhapatnam ,Baby Care,Diaper Pack,2,2966.16,795.06
+ORD1000539,2026-04-01,Visakhapatnam,Baby Care,Baby Wipes,1,1530.43,218.14
+ORD1000540,2026-04-02,visakhapatnam ,Baby Care,Feeding Bottle,4,5249.72,1009.2
+ORD1000541,2026-04-26,Visakhapatnam,Baby Care,Baby Lotion,2,2691.62,498.04
+ORD1000542,2026-04-02,visakhapatnam ,Baby Care,Diaper Pack,4,4286.31,972.08
+ORD1000543,2026-04-29,Visakhapatnam,Baby Care,Baby Wipes,4,5170.42,785.21
+ORD1000544,2026-04-11,visakhapatnam ,Devices,Thermometer,2,2007.55,170.04
+ORD1000545,2026-05-23,Visakhapatnam,OTC Medicines,Paracetamol,6,6629.04,1811.29
+ORD1000546,2026-05-04,visakhapatnam ,OTC Medicines,Vitamin C,5,6197.83,1709.17
+ORD1000547,2026-05-03,Visakhapatnam,OTC Medicines,Cough Syrup,5,5497.72,594.6
+ORD1000548,2026-05-21,visakhapatnam ,OTC Medicines,Antacid,5,5610.94,1182.82
+ORD1000549,2026-05-06,Visakhapatnam,Prescription Medicines,Antibiotic A,1,982.35,244.23
+ORD1000550,2026-05-27,visakhapatnam ,Wellness,Protein Powder,2,2035.86,492.6
+ORD1000551,2026-05-25,Visakhapatnam,Wellness,Multivitamin,1,1240.45,289.61
+ORD1000552,2026-05-31,visakhapatnam ,Wellness,Omega 3,1,695.61,111.18
+ORD1000553,2026-05-13,Visakhapatnam,Wellness,Herbal Supplement,2,2923.7,511.96
+ORD1000554,2026-05-09,visakhapatnam ,Wellness,Protein Powder,2,2922.03,686.83
+ORD1000555,2026-05-10,Visakhapatnam,Wellness,Multivitamin,2,2565.91,287.38
+ORD1000556,2026-05-18,visakhapatnam ,Wellness,Omega 3,1,1134.95,259.91
+ORD1000557,2026-05-05,Visakhapatnam,Wellness,Herbal Supplement,2,2946.43,254.19
+ORD1000558,2026-05-23,visakhapatnam ,Wellness,Protein Powder,2,1988.7,176.75
+ORD1000559,2026-05-09,Visakhapatnam,Wellness,Multivitamin,2,2635.86,
+ORD1000560,2026-05-21,visakhapatnam ,Wellness,Omega 3,2,2949.23,476.17
+ORD1000561,2026-05-05,Visakhapatnam,Wellness,Herbal Supplement,2,2851.43,295.41
+ORD1000562,2026-05-11,visakhapatnam ,Wellness,Protein Powder,2,2607.63,657.96
+ORD1000563,2026-05-24,Visakhapatnam,Wellness,Multivitamin,1,1648.81,380.99
+ORD1000564,2026-05-09,visakhapatnam ,Wellness,Omega 3,1,1252.23,129.61
+ORD1000565,2026-05-21,Visakhapatnam,Wellness,Herbal Supplement,1,1349.37,340.22
+ORD1000566,2026-05-21,visakhapatnam ,Wellness,Protein Powder,2,2168.42,523.56
+ORD1000567,2026-05-29,Visakhapatnam,Wellness,Multivitamin,2,2631.33,724.1
+ORD1000568,2026-05-18,visakhapatnam ,,Face Wash,4,4782.92,390.37
+ORD1000569,2026-05-24,Visakhapatnam,Personal Care,Moisturizer,3,3291.43,869.42
+ORD1000570,2026-05-10,visakhapatnam ,Personal Care,Shampoo,1,1359.61,334.18
+ORD1000571,2026-05-07,Visakhapatnam,Personal Care,Sunscreen,2,2401.35,504.62
+ORD1000572,2026-05-21,visakhapatnam ,Personal Care,Face Wash,1,1015.27,140.75
+ORD1000573,2026-05-26,Visakhapatnam,Personal Care,Moisturizer,3,3424.06,432.31
+ORD1000574,2026-05-15,visakhapatnam ,Personal Care,Shampoo,1,947.44,261.49
+ORD1000575,2026-05-03,Visakhapatnam,Personal Care,Sunscreen,1,1247.98,146.39
+ORD1000576,2026-05-08,visakhapatnam ,Personal Care,Face Wash,4,5254.01,660.46
+ORD1000577,2026-05-30,Visakhapatnam,Personal Care,Moisturizer,4,4546.07,581.73
+ORD1000578,2026-05-02,visakhapatnam ,Personal Care,Shampoo,3,3736.49,344.04
+ORD1000579,2026-05-24,Visakhapatnam,Personal Care,Sunscreen,1,1212.68,264.52
+ORD1000580,2026-05-27,visakhapatnam ,Personal Care,Face Wash,2,2743.08,669.76
+ORD1000581,2026-05-11,Visakhapatnam,,Moisturizer,1,969.99,212.31
+ORD1000582,2026-05-14,visakhapatnam ,Personal Care,Shampoo,3,3250.71,432.67
+ORD1000583,2026-05-18,Visakhapatnam,Personal Care,Sunscreen,2,2764.81,723.62
+ORD1000584,2026-05-27,visakhapatnam ,Personal Care,Face Wash,3,4191.49,381.22
+ORD1000585,2026-05-26,Visakhapatnam,Personal Care,Moisturizer,1,775.17,
+ORD1000586,2026-05-25,visakhapatnam ,Personal Care,Shampoo,2,2552.54,235.74
+ORD1000587,2026-05-23,Visakhapatnam,,Sunscreen,4,5118.95,804.14
+ORD1000588,2026-05-27,visakhapatnam ,Personal Care,Face Wash,4,5100.09,1235.56
+ORD1000589,2026-05-14,Visakhapatnam,Personal Care,Moisturizer,3,3243.23,863.17
+ORD1000590,2026-05-12,visakhapatnam ,Personal Care,Shampoo,2,2986.65,608.48
+ORD1000591,2026-05-10,Visakhapatnam,Personal Care,Sunscreen,3,3590.36,420.36
+ORD1000592,2026-05-11,visakhapatnam ,Personal Care,Face Wash,3,3537.1,481.78
+ORD1000593,2026-05-01,Visakhapatnam,Personal Care,Moisturizer,3,4039.57,503.15
+ORD1000594,2026-05-14,visakhapatnam ,Personal Care,Shampoo,3,3300.91,709.7
+ORD1000595,2026-05-29,Visakhapatnam,Personal Care,Sunscreen,1,1594.41,397.07
+ORD1000596,2026-05-12,visakhapatnam ,Personal Care,Face Wash,4,4902.71,1059.51
+ORD1000597,2026-05-22,Visakhapatnam,Personal Care,Moisturizer,3,3472.82,858.01
+ORD1000598,2026-05-15,visakhapatnam ,Personal Care,Shampoo,2,2177.37,582.22
+ORD1000599,2026-05-28,Visakhapatnam,Personal Care,Sunscreen,1,912.95,77.73
+ORD1000600,2026-05-06,visakhapatnam ,Personal Care,Face Wash,2,2075.57,549.6
+ORD1000601,2026-05-24,Visakhapatnam,Personal Care,Moisturizer,3,3828.48,666.81
+ORD1000602,2026-05-28,visakhapatnam ,Baby Care,Baby Lotion,2,2606.1,655.2
+ORD1000603,2026-05-13,Visakhapatnam,Baby Care,Diaper Pack,7,7932.8,1465.16
+ORD1000604,2026-05-09,visakhapatnam ,Baby Care,Baby Wipes,4,5333.1,1304.44
+ORD1000605,2026-05-05,Visakhapatnam,Baby Care,Feeding Bottle,2,2878.09,485.09
+ORD1000606,2026-05-02,visakhapatnam ,Baby Care,Baby Lotion,2,1856.64,221.05
+ORD1000607,2026-05-24,Visakhapatnam,Baby Care,Diaper Pack,4,5003.24,701.32
+ORD1000608,2026-05-04,visakhapatnam ,Baby Care,Baby Wipes,4,4706.48,900.61
+ORD1000609,2026-05-04,Visakhapatnam,Devices,Thermometer,2,2144.38,261.23
+ORD1000610,2026-05-29,visakhapatnam ,Devices,BP Monitor,3,3437.77,356.62
+ORD1000611,2026-05-16,Visakhapatnam,Devices,Glucometer,4,4829.58,577.23
+ORD1000612,2026-05-28,visakhapatnam ,Devices,Oximeter,3,3839.52,584.31
+ORD1000613,2026-05-12,Visakhapatnam,Devices,Thermometer,1,974.17,239.1
+ORD1000614,2026-05-29,visakhapatnam ,Devices,BP Monitor,3,3035.41,384.06
+ORD1000615,2026-05-08,Visakhapatnam,Devices,Glucometer,1,1038.52,89.04
+ORD1000616,2026-05-21,visakhapatnam ,Devices,Oximeter,1,1489.1,381.49
+ORD1000617,2026-05-07,Visakhapatnam,Devices,Thermometer,4,4484.62,
+ORD1000618,2026-05-30,visakhapatnam ,Devices,BP Monitor,2,2898.56,
+ORD1000619,2026-05-12,Visakhapatnam,,Glucometer,3,3133.63,528.15
+ORD1000620,2026-05-20,visakhapatnam ,Devices,Oximeter,1,1242.07,173.69
+ORD1000621,2026-05-03,Visakhapatnam,Devices,Thermometer,2,2455.7,
+ORD1000622,2026-05-27,visakhapatnam ,Devices,BP Monitor,5,5866.42,1567.81
+ORD1000623,2026-06-13,Visakhapatnam,OTC Medicines,Paracetamol,1,956.23,174.72
+ORD1000624,2026-06-30,visakhapatnam ,OTC Medicines,Vitamin C,4,4530.39,923.71
+ORD1000625,2026-06-02,Visakhapatnam,OTC Medicines,Cough Syrup,3,3719.63,330.76
+ORD1000626,2026-06-08,visakhapatnam ,OTC Medicines,Antacid,1,1662.91,273.48
+ORD1000627,2026-06-29,Visakhapatnam,OTC Medicines,Paracetamol,1,1372.6,310.07
+ORD1000628,2026-06-19,visakhapatnam ,OTC Medicines,Vitamin C,2,2374.95,461.65
+ORD1000629,2026-06-15,Visakhapatnam,Prescription Medicines,Antibiotic A,4,4664.97,1237.84
+ORD1000630,2026-06-24,visakhapatnam ,Prescription Medicines,Diabetes Tablet,4,4673.08,1143.85
+ORD1000631,2026-06-25,Visakhapatnam,Prescription Medicines,BP Tablet,6,7305.78,1472.13
+ORD1000632,2026-06-01,visakhapatnam ,Prescription Medicines,Thyroid Tablet,3,4065.74,1069.55
+ORD1000633,2026-06-02,Visakhapatnam,Wellness,Protein Powder,4,4649.46,425.13
+ORD1000634,2026-06-30,visakhapatnam ,Wellness,Multivitamin,4,5002.9,864.41
+ORD1000635,2026-06-17,Visakhapatnam,Wellness,Omega 3,3,3151.07,700.01
+ORD1000636,2026-06-02,visakhapatnam ,Wellness,Herbal Supplement,2,2337.1,515.79
+ORD1000637,2026-06-04,Visakhapatnam,Wellness,Protein Powder,3,3107.63,
+ORD1000638,2026-06-02,visakhapatnam ,Wellness,Multivitamin,1,1546.29,233.05
+ORD1000639,2026-06-29,Visakhapatnam,Wellness,Omega 3,2,2409.1,274.13
+ORD1000640,2026-06-12,visakhapatnam ,Wellness,Herbal Supplement,4,4580.74,1056.47
+ORD1000641,2026-06-06,Visakhapatnam,Wellness,Protein Powder,1,1044.06,282.84
+ORD1000642,2026-06-21,visakhapatnam ,Wellness,Multivitamin,5,5466.16,1296.4
+ORD1000643,2026-06-03,Visakhapatnam,Wellness,Omega 3,3,4193.74,353.59
+ORD1000644,2026-06-09,visakhapatnam ,Wellness,Herbal Supplement,3,4060.23,948.5
+ORD1000645,2026-06-03,Visakhapatnam,Personal Care,Face Wash,3,3258.26,400.65
+ORD1000646,2026-06-20,visakhapatnam ,Personal Care,Moisturizer,2,2436.15,
+ORD1000647,2026-06-29,Visakhapatnam,Personal Care,Shampoo,2,2235.24,456.35
+ORD1000648,2026-06-14,visakhapatnam ,Personal Care,Sunscreen,1,800.03,99.44
+ORD1000649,2026-06-28,Visakhapatnam,Personal Care,Face Wash,1,1266.02,118.2
+ORD1000650,2026-06-15,visakhapatnam ,Personal Care,Moisturizer,1,664.61,142.8
+ORD1000651,2026-06-27,Visakhapatnam,Baby Care,Baby Lotion,3,3165.48,712.86
+ORD1000652,2026-06-06,visakhapatnam ,Baby Care,Diaper Pack,1,1355.19,363.92
+ORD1000653,2026-06-09,Visakhapatnam,Baby Care,Baby Wipes,1,1119.92,216.48
+ORD1000654,2026-06-15,visakhapatnam ,Baby Care,Feeding Bottle,1,833.68,175.59
+ORD1000655,2026-06-18,Visakhapatnam,Baby Care,Baby Lotion,1,669.0,78.67
+ORD1000656,2026-06-19,visakhapatnam ,Baby Care,Diaper Pack,4,4748.26,568.95
+ORD1000657,2026-06-11,Visakhapatnam,Baby Care,Baby Wipes,3,3289.11,692.27
+ORD1000658,2026-06-01,visakhapatnam ,Baby Care,Feeding Bottle,2,2503.46,676.64
+ORD1000659,2026-06-14,Visakhapatnam,Baby Care,Baby Lotion,1,1763.24,454.31
+ORD1000660,2026-06-10,visakhapatnam ,Baby Care,Diaper Pack,2,2960.84,558.76
+ORD1000661,2026-06-16,Visakhapatnam,Baby Care,Baby Wipes,2,2315.07,232.11
+ORD1000662,2026-06-22,visakhapatnam ,Baby Care,Feeding Bottle,2,2127.17,540.46
+ORD1000663,2026-06-19,Visakhapatnam,Baby Care,Baby Lotion,3,3446.14,896.71
+ORD1000664,2026-06-26,visakhapatnam ,Baby Care,Diaper Pack,4,4271.87,826.64
+ORD1000665,2026-06-08,Visakhapatnam,Baby Care,Baby Wipes,3,3627.51,
+ORD1000666,2026-06-23,visakhapatnam ,Baby Care,Feeding Bottle,2,2808.46,293.74
+ORD1000667,2026-06-23,Visakhapatnam,Baby Care,Baby Lotion,3,3725.62,741.06
+ORD1000668,2026-06-21,visakhapatnam ,Baby Care,Diaper Pack,1,978.48,262.92
+ORD1000669,2026-06-22,Visakhapatnam,Baby Care,Baby Wipes,2,2564.23,562.0
+ORD1000670,2026-06-02,visakhapatnam ,Baby Care,Feeding Bottle,1,726.97,96.97
+ORD1000671,2026-06-03,Visakhapatnam,Baby Care,Baby Lotion,1,756.91,190.3
+ORD1000672,2026-06-20,visakhapatnam ,Baby Care,Diaper Pack,3,3859.57,785.35
+ORD1000673,2026-06-22,Visakhapatnam,Baby Care,Baby Wipes,4,4320.18,921.96
+ORD1000674,2026-06-07,visakhapatnam ,Baby Care,Feeding Bottle,2,2744.42,438.24
+ORD1000675,2026-06-03,Visakhapatnam,Baby Care,Baby Lotion,1,1054.51,262.97
+ORD1000676,2026-06-09,visakhapatnam ,Baby Care,Diaper Pack,4,4570.41,505.65
+ORD1000677,2026-06-27,Visakhapatnam,Baby Care,Baby Wipes,1,1005.34,279.27
+ORD1000678,2026-06-06,visakhapatnam ,Baby Care,Feeding Bottle,4,4565.59,1186.48
+ORD1000679,2026-06-06,Visakhapatnam,Baby Care,Baby Lotion,4,4700.04,381.15
+ORD1000680,2026-06-17,visakhapatnam ,Baby Care,Diaper Pack,1,1175.31,130.41
+ORD1000681,2026-06-14,Visakhapatnam,Baby Care,Baby Wipes,3,3280.07,837.05
+ORD1000682,2026-06-01,visakhapatnam ,Baby Care,Feeding Bottle,2,2910.66,686.95
+ORD1000683,2026-06-10,Visakhapatnam,Devices,Thermometer,1,1590.34,296.15
+ORD1000684,2026-06-30,visakhapatnam ,Devices,BP Monitor,3,3979.96,716.25
+ORD1000685,2026-06-05,Visakhapatnam,Devices,Glucometer,4,4315.91,757.67
+ORD1000686,2026-06-16,visakhapatnam ,Devices,Oximeter,1,1453.22,403.76
+ORD1000687,2026-06-10,Visakhapatnam,Devices,Thermometer,3,3622.01,1005.7
+ORD1000688,2026-06-17,visakhapatnam ,Devices,BP Monitor,3,3468.93,640.26
+ORD1000689,2026-06-20,Visakhapatnam,Devices,Glucometer,4,4487.12,1158.19
+ORD1000690,2026-06-09,visakhapatnam ,Devices,Oximeter,1,839.55,181.13
+ORD1000691,2026-06-25,Visakhapatnam,Devices,Thermometer,2,2033.83,408.65
+ORD1000692,2026-06-27,visakhapatnam ,Devices,BP Monitor,3,3229.78,814.98
+ORD1000693,2026-06-30,Visakhapatnam,Devices,Glucometer,3,3310.69,336.41
+ORD1000694,2026-06-14,visakhapatnam ,Devices,Oximeter,1,1057.58,208.97
+ORD1000695,2026-06-26,Visakhapatnam,Devices,Thermometer,3,3870.03,1025.42
+ORD1000696,2026-06-10,visakhapatnam ,Devices,BP Monitor,3,3686.53,907.72
+ORD1000697,2026-06-02,Visakhapatnam,Devices,Glucometer,1,1603.7,434.56
+ORD1000698,2026-06-07,visakhapatnam ,Devices,Oximeter,1,1618.55,263.19
+ORD1000699,2026-06-19,Visakhapatnam,Devices,Thermometer,4,4354.45,816.54
+ORD1000700,2026-04-09,Guntur,OTC Medicines,Paracetamol,2,1800.65,396.33
+ORD1000701,2026-04-25, GUNTUR,OTC Medicines,Vitamin C,1,1458.81,129.61
+ORD1000702,2026-04-08,Guntur,OTC Medicines,Cough Syrup,1,629.73,90.09
+ORD1000703,2026-04-05, GUNTUR,OTC Medicines,Antacid,1,305.1,50.03
+ORD1000704,2026-04-11,Guntur,OTC Medicines,Paracetamol,1,427.53,79.7
+ORD1000705,2026-04-18, GUNTUR,OTC Medicines,Vitamin C,1,1564.68,282.05
+ORD1000706,2026-04-30,Guntur,OTC Medicines,Cough Syrup,1,1224.04,142.35
+ORD1000707,2026-04-07, GUNTUR,OTC Medicines,Antacid,1,1712.33,292.73
+ORD1000708,2026-04-03,Guntur,,Paracetamol,1,838.04,148.73
+ORD1000709,2026-04-01, GUNTUR,OTC Medicines,Vitamin C,2,1964.52,287.64
+ORD1000710,2026-04-26,Guntur,OTC Medicines,Cough Syrup,1,1213.58,130.86
+ORD1000711,2026-04-01, GUNTUR,OTC Medicines,Antacid,1,1558.99,224.69
+ORD1000712,2026-04-19,Guntur,OTC Medicines,Paracetamol,1,1745.87,189.72
+ORD1000713,2026-04-21, GUNTUR,OTC Medicines,Vitamin C,1,1504.68,177.3
+ORD1000714,2026-04-17,Guntur,OTC Medicines,Cough Syrup,1,1214.28,236.68
+ORD1000715,2026-04-05, GUNTUR,OTC Medicines,Antacid,1,608.65,166.68
+ORD1000716,2026-04-28,Guntur,OTC Medicines,Paracetamol,1,1104.36,186.82
+ORD1000717,2026-04-09, GUNTUR,OTC Medicines,Vitamin C,1,1304.63,275.42
+ORD1000718,2026-04-13,Guntur,OTC Medicines,Cough Syrup,2,1835.09,304.71
+ORD1000719,2026-04-26, GUNTUR,OTC Medicines,Antacid,1,881.62,224.44
+ORD1000720,2026-04-15,Guntur,OTC Medicines,Paracetamol,2,1848.11,151.15
+ORD1000721,2026-04-08, GUNTUR,OTC Medicines,Vitamin C,1,1563.91,241.57
+ORD1000722,2026-04-24,Guntur,OTC Medicines,Cough Syrup,2,1973.35,
+ORD1000723,2026-04-01, GUNTUR,Prescription Medicines,Antibiotic A,2,1871.55,516.67
+ORD1000724,2026-04-30,Guntur,Prescription Medicines,Diabetes Tablet,1,612.54,
+ORD1000725,2026-04-04, GUNTUR,Prescription Medicines,BP Tablet,1,1404.81,344.58
+ORD1000726,2026-04-24,Guntur,Prescription Medicines,Thyroid Tablet,1,1281.23,176.75
+ORD1000727,2026-04-16, GUNTUR,Prescription Medicines,Antibiotic A,1,800.91,168.79
+ORD1000728,2026-04-07,Guntur,Prescription Medicines,Diabetes Tablet,2,2224.63,299.91
+ORD1000729,2026-04-04, GUNTUR,Prescription Medicines,BP Tablet,1,1372.17,316.84
+ORD1000730,2026-04-12,Guntur,Prescription Medicines,Thyroid Tablet,2,2397.51,447.96
+ORD1000731,2026-04-09, GUNTUR,Prescription Medicines,Antibiotic A,1,1138.78,104.75
+ORD1000732,2026-04-09,Guntur,,Diabetes Tablet,2,2333.03,568.82
+ORD1000733,2026-04-25, GUNTUR,Prescription Medicines,BP Tablet,2,2142.99,287.07
+ORD1000734,2026-04-08,Guntur,Prescription Medicines,Thyroid Tablet,1,743.73,125.41
+ORD1000735,2026-04-10, GUNTUR,Prescription Medicines,Antibiotic A,1,431.99,
+ORD1000736,2026-04-19,Guntur,Prescription Medicines,Diabetes Tablet,1,511.97,68.11
+ORD1000737,2026-04-20, GUNTUR,Prescription Medicines,BP Tablet,2,2114.43,296.16
+ORD1000738,2026-04-07,Guntur,Prescription Medicines,Thyroid Tablet,1,371.6,30.61
+ORD1000739,2026-04-24, GUNTUR,Wellness,Protein Powder,2,2226.16,498.61
+ORD1000740,2026-04-16,Guntur,Personal Care,Face Wash,1,1650.13,406.8
+ORD1000741,2026-04-20, GUNTUR,Personal Care,Moisturizer,1,1437.19,130.46
+ORD1000742,2026-04-04,Guntur,Personal Care,Shampoo,1,1372.64,354.64
+ORD1000743,2026-04-26, GUNTUR,Personal Care,Sunscreen,1,578.95,74.41
+ORD1000744,2026-04-14,Guntur,Personal Care,Face Wash,1,963.67,110.29
+ORD1000745,2026-04-25, GUNTUR,Personal Care,Moisturizer,1,343.38,81.47
+ORD1000746,2026-04-30,Guntur,Personal Care,Shampoo,1,1020.7,247.46
+ORD1000747,2026-04-26, GUNTUR,Personal Care,Sunscreen,1,609.23,109.2
+ORD1000748,2026-04-19,Guntur,Personal Care,Face Wash,1,1017.6,163.71
+ORD1000749,2026-04-30, GUNTUR,Personal Care,Moisturizer,1,1039.72,247.02
+ORD1000750,2026-04-06,Guntur,Personal Care,Shampoo,2,1984.62,
+ORD1000751,2026-04-18, GUNTUR,Personal Care,Sunscreen,1,676.66,
+ORD1000752,2026-04-08,Guntur,,Face Wash,1,1427.94,265.36
+ORD1000753,2026-04-03, GUNTUR,Personal Care,Moisturizer,1,814.99,74.35
+ORD1000754,2026-04-12,Guntur,Personal Care,Shampoo,1,1214.59,260.8
+ORD1000755,2026-04-08, GUNTUR,Personal Care,Sunscreen,1,1526.79,205.32
+ORD1000756,2026-04-18,Guntur,Personal Care,Face Wash,1,782.35,198.37
+ORD1000757,2026-04-05, GUNTUR,Personal Care,Moisturizer,1,1233.15,139.72
+ORD1000758,2026-04-15,Guntur,Personal Care,Shampoo,1,1129.72,223.34
+ORD1000759,2026-04-06, GUNTUR,Personal Care,Sunscreen,2,1925.65,276.64
+ORD1000760,2026-04-03,Guntur,Personal Care,Face Wash,1,1141.98,268.01
+ORD1000761,2026-04-24, GUNTUR,Personal Care,Moisturizer,1,1762.11,419.18
+ORD1000762,2026-04-08,Guntur,Personal Care,Shampoo,1,458.58,103.79
+ORD1000763,2026-04-11, GUNTUR,Personal Care,Sunscreen,1,1775.29,330.16
+ORD1000764,2026-04-22,Guntur,,Face Wash,1,740.79,171.56
+ORD1000765,2026-04-27, GUNTUR,Personal Care,Moisturizer,1,1378.89,137.75
+ORD1000766,2026-04-20,Guntur,Personal Care,Shampoo,1,294.09,47.78
+ORD1000767,2026-04-19, GUNTUR,Personal Care,Sunscreen,1,724.4,184.16
+ORD1000768,2026-04-08,Guntur,Baby Care,Baby Lotion,1,686.3,167.98
+ORD1000769,2026-04-02, GUNTUR,Baby Care,Diaper Pack,1,1267.65,321.89
+ORD1000770,2026-04-08,Guntur,Baby Care,Baby Wipes,1,1324.64,351.07
+ORD1000771,2026-04-16, GUNTUR,Baby Care,Feeding Bottle,1,860.12,173.92
+ORD1000772,2026-04-05,Guntur,Baby Care,Baby Lotion,2,2438.09,317.89
+ORD1000773,2026-04-30, GUNTUR,Baby Care,Diaper Pack,2,2022.93,301.76
+ORD1000774,2026-04-03,Guntur,Baby Care,Baby Wipes,1,1035.23,156.59
+ORD1000775,2026-04-30, GUNTUR,Baby Care,Feeding Bottle,2,2154.9,582.65
+ORD1000776,2026-04-06,Guntur,Baby Care,Baby Lotion,1,1704.6,227.2
+ORD1000777,2026-04-20, GUNTUR,Devices,Thermometer,1,1217.16,100.79
+ORD1000778,2026-05-01,Guntur,OTC Medicines,Paracetamol,1,1075.05,226.52
+ORD1000779,2026-05-07, GUNTUR,OTC Medicines,Vitamin C,2,2058.15,266.14
+ORD1000780,2026-05-19,Guntur,OTC Medicines,Cough Syrup,2,2253.79,217.91
+ORD1000781,2026-05-10, GUNTUR,OTC Medicines,Antacid,1,1349.93,264.9
+ORD1000782,2026-05-02,Guntur,OTC Medicines,Paracetamol,2,2452.79,
+ORD1000783,2026-05-29, GUNTUR,OTC Medicines,Vitamin C,2,2110.02,526.57
+ORD1000784,2026-05-04,Guntur,OTC Medicines,Cough Syrup,1,1506.0,407.74
+ORD1000785,2026-05-10, GUNTUR,OTC Medicines,Antacid,2,1987.1,369.31
+ORD1000786,2026-05-17,Guntur,OTC Medicines,Paracetamol,2,2555.84,336.42
+ORD1000787,2026-05-21, GUNTUR,OTC Medicines,Vitamin C,1,1337.17,234.69
+ORD1000788,2026-05-27,Guntur,OTC Medicines,Cough Syrup,2,2614.91,406.37
+ORD1000789,2026-05-09, GUNTUR,OTC Medicines,Antacid,2,1888.82,506.4
+ORD1000790,2026-05-18,Guntur,OTC Medicines,Paracetamol,2,2788.65,598.0
+ORD1000791,2026-05-22, GUNTUR,Prescription Medicines,Antibiotic A,1,1113.55,309.97
+ORD1000792,2026-05-11,Guntur,Prescription Medicines,Diabetes Tablet,4,5372.23,1208.61
+ORD1000793,2026-05-12, GUNTUR,Prescription Medicines,BP Tablet,4,4985.16,654.12
+ORD1000794,2026-05-27,Guntur,Prescription Medicines,Thyroid Tablet,2,2418.55,612.95
+ORD1000795,2026-05-15, GUNTUR,Prescription Medicines,Antibiotic A,2,2716.5,592.05
+ORD1000796,2026-05-28,Guntur,Prescription Medicines,Diabetes Tablet,1,1368.52,130.98
+ORD1000797,2026-05-26, GUNTUR,Prescription Medicines,BP Tablet,6,6821.04,552.65
+ORD1000798,2026-05-06,Guntur,Prescription Medicines,Thyroid Tablet,4,5104.66,952.44
+ORD1000799,2026-05-15, GUNTUR,Wellness,Protein Powder,1,1415.03,193.55
+ORD1000800,2026-05-30,Guntur,Wellness,Multivitamin,2,2779.06,458.07
+ORD1000801,2026-05-18, GUNTUR,Personal Care,Face Wash,1,1779.49,471.58
+ORD1000802,2026-05-31,Guntur,Personal Care,Moisturizer,2,2374.46,353.73
+ORD1000803,2026-05-02, GUNTUR,Personal Care,Shampoo,3,3870.67,721.18
+ORD1000804,2026-05-26,Guntur,Personal Care,Sunscreen,1,923.97,239.25
+ORD1000805,2026-05-19, GUNTUR,Personal Care,Face Wash,3,3607.14,765.15
+ORD1000806,2026-05-18,Guntur,Personal Care,Moisturizer,2,2244.52,221.59
+ORD1000807,2026-05-09, GUNTUR,Personal Care,Shampoo,2,2159.19,408.53
+ORD1000808,2026-05-01,Guntur,Personal Care,Sunscreen,2,1809.63,211.76
+ORD1000809,2026-05-22, GUNTUR,Personal Care,Face Wash,4,4297.94,905.99
+ORD1000810,2026-05-09,Guntur,Personal Care,Moisturizer,2,2385.64,654.85
+ORD1000811,2026-05-23, GUNTUR,Personal Care,Shampoo,2,2818.58,453.05
+ORD1000812,2026-05-09,Guntur,Baby Care,Baby Lotion,3,3618.32,417.72
+ORD1000813,2026-05-27, GUNTUR,Baby Care,Diaper Pack,3,3504.0,631.23
+ORD1000814,2026-05-08,Guntur,Baby Care,Baby Wipes,1,1282.11,177.99
+ORD1000815,2026-05-05, GUNTUR,Baby Care,Feeding Bottle,3,3118.94,419.35
+ORD1000816,2026-05-26,Guntur,Baby Care,Baby Lotion,3,3342.54,617.52
+ORD1000817,2026-05-02, GUNTUR,Baby Care,Diaper Pack,2,2689.96,561.7
+ORD1000818,2026-05-25,Guntur,Baby Care,Baby Wipes,3,3371.16,935.0
+ORD1000819,2026-05-02, GUNTUR,Baby Care,Feeding Bottle,2,2070.18,439.63
+ORD1000820,2026-05-01,Guntur,Baby Care,Baby Lotion,1,1142.38,119.46
+ORD1000821,2026-05-26, GUNTUR,Baby Care,Diaper Pack,2,2337.24,536.7
+ORD1000822,2026-05-30,Guntur,Baby Care,Baby Wipes,1,1107.63,149.47
+ORD1000823,2026-05-07, GUNTUR,Baby Care,Feeding Bottle,1,618.84,76.54
+ORD1000824,2026-05-26,Guntur,Devices,Thermometer,1,1687.63,211.11
+ORD1000825,2026-05-10, GUNTUR,Devices,BP Monitor,2,1928.71,194.9
+ORD1000826,2026-05-08,Guntur,Devices,Glucometer,5,6138.83,820.92
+ORD1000827,2026-05-24, GUNTUR,Devices,Oximeter,2,1832.62,273.25
+ORD1000828,2026-05-17,Guntur,Devices,Thermometer,3,3796.72,476.4
+ORD1000829,2026-05-30, GUNTUR,Devices,BP Monitor,2,2986.92,485.43
+ORD1000830,2026-05-21,Guntur,Devices,Glucometer,5,5525.12,814.69
+ORD1000831,2026-05-19, GUNTUR,Devices,Oximeter,1,997.86,122.56
+ORD1000832,2026-05-25,Guntur,Devices,Thermometer,2,2777.95,278.04
+ORD1000833,2026-05-26, GUNTUR,Devices,BP Monitor,2,2134.16,472.22
+ORD1000834,2026-05-26,Guntur,Devices,Glucometer,1,1336.43,332.79
+ORD1000835,2026-05-16, GUNTUR,Devices,Oximeter,4,4336.7,672.16
+ORD1000836,2026-05-04,Guntur,Devices,Thermometer,5,6320.02,601.04
+ORD1000837,2026-05-30, GUNTUR,Devices,BP Monitor,5,6545.47,716.68
+ORD1000838,2026-05-29,Guntur,Devices,Glucometer,2,1837.7,302.33
+ORD1000839,2026-05-02, GUNTUR,Devices,Oximeter,2,2501.41,533.49
+ORD1000840,2026-05-10,Guntur,Devices,Thermometer,4,5053.26,1230.31
+ORD1000841,2026-05-15, GUNTUR,Devices,BP Monitor,3,3506.71,322.89
+ORD1000842,2026-05-18,Guntur,Devices,Glucometer,1,1315.97,267.97
+ORD1000843,2026-05-28, GUNTUR,Devices,Oximeter,2,2970.33,402.59
+ORD1000844,2026-05-26,Guntur,Devices,Thermometer,1,1458.24,
+ORD1000845,2026-05-31, GUNTUR,Devices,BP Monitor,5,6446.96,656.03
+ORD1000846,2026-05-01,Guntur,Devices,Glucometer,5,5968.92,1348.16
+ORD1000847,2026-05-14, GUNTUR,Devices,Oximeter,3,3900.11,1076.96
+ORD1000848,2026-05-03,Guntur,Devices,Thermometer,1,1642.98,
+ORD1000849,2026-05-02, GUNTUR,Devices,BP Monitor,1,1768.68,156.88
+ORD1000850,2026-05-30,Guntur,Devices,Glucometer,2,2039.48,240.46
+ORD1000851,2026-05-08, GUNTUR,Devices,Oximeter,5,5421.18,991.19
+ORD1000852,2026-05-26,Guntur,Devices,Thermometer,1,1724.63,461.83
+ORD1000853,2026-05-17, GUNTUR,Devices,BP Monitor,2,1935.36,447.89
+ORD1000854,2026-05-20,Guntur,Devices,Glucometer,4,5096.42,921.62
+ORD1000855,2026-05-02, GUNTUR,Devices,Oximeter,2,2709.47,411.52
+ORD1000856,2026-06-28,Guntur,OTC Medicines,Paracetamol,3,3113.46,334.46
+ORD1000857,2026-06-09, GUNTUR,OTC Medicines,Vitamin C,3,3183.0,
+ORD1000858,2026-06-28,Guntur,OTC Medicines,Cough Syrup,1,1397.0,367.08
+ORD1000859,2026-06-11, GUNTUR,OTC Medicines,Antacid,2,2479.06,200.55
+ORD1000860,2026-06-13,Guntur,OTC Medicines,Paracetamol,2,2465.35,606.12
+ORD1000861,2026-06-24, GUNTUR,OTC Medicines,Vitamin C,1,875.49,128.27
+ORD1000862,2026-06-14,Guntur,OTC Medicines,Cough Syrup,3,4138.97,654.96
+ORD1000863,2026-06-30, GUNTUR,OTC Medicines,Antacid,2,2777.71,755.86
+ORD1000864,2026-06-19,Guntur,OTC Medicines,Paracetamol,2,2062.65,215.53
+ORD1000865,2026-06-25, GUNTUR,OTC Medicines,Vitamin C,3,3626.93,814.7
+ORD1000866,2026-06-23,Guntur,OTC Medicines,Cough Syrup,1,1327.69,170.24
+ORD1000867,2026-06-12, GUNTUR,OTC Medicines,Antacid,1,854.78,203.4
+ORD1000868,2026-06-02,Guntur,OTC Medicines,Paracetamol,1,765.52,68.19
+ORD1000869,2026-06-19, GUNTUR,OTC Medicines,Vitamin C,1,1328.25,144.65
+ORD1000870,2026-06-07,Guntur,OTC Medicines,Cough Syrup,2,2225.31,584.24
+ORD1000871,2026-06-20, GUNTUR,OTC Medicines,Antacid,3,3037.53,734.41
+ORD1000872,2026-06-30,Guntur,OTC Medicines,Paracetamol,2,2038.75,186.58
+ORD1000873,2026-06-25, GUNTUR,OTC Medicines,Vitamin C,1,1689.51,391.5
+ORD1000874,2026-06-28,Guntur,OTC Medicines,Cough Syrup,2,2558.27,232.24
+ORD1000875,2026-06-09, GUNTUR,OTC Medicines,Antacid,1,874.11,240.53
+ORD1000876,2026-06-09,Guntur,OTC Medicines,Paracetamol,1,806.47,148.66
+ORD1000877,2026-06-10, GUNTUR,OTC Medicines,Vitamin C,3,3290.74,277.26
+ORD1000878,2026-06-28,Guntur,OTC Medicines,Cough Syrup,2,2725.87,607.27
+ORD1000879,2026-06-01, GUNTUR,OTC Medicines,Antacid,3,3274.61,713.4
+ORD1000880,2026-06-06,Guntur,Prescription Medicines,Antibiotic A,8,9327.5,1163.08
+ORD1000881,2026-06-26, GUNTUR,Prescription Medicines,Diabetes Tablet,4,4250.39,620.81
+ORD1000882,2026-06-30,Guntur,Wellness,Protein Powder,3,3723.56,485.32
+ORD1000883,2026-06-20, GUNTUR,Wellness,Multivitamin,4,4676.67,1140.13
+ORD1000884,2026-06-15,Guntur,Wellness,Omega 3,4,4922.98,1317.0
+ORD1000885,2026-06-20, GUNTUR,Wellness,Herbal Supplement,4,4557.93,799.1
+ORD1000886,2026-06-15,Guntur,Wellness,Protein Powder,1,1772.11,184.38
+ORD1000887,2026-06-17, GUNTUR,Wellness,Multivitamin,2,2681.95,485.38
+ORD1000888,2026-06-21,Guntur,Wellness,Omega 3,1,1076.28,103.85
+ORD1000889,2026-06-03, GUNTUR,Wellness,Herbal Supplement,2,2459.57,516.25
+ORD1000890,2026-06-03,Guntur,Wellness,Protein Powder,2,2214.32,197.02
+ORD1000891,2026-06-05, GUNTUR,Wellness,Multivitamin,1,892.23,74.34
+ORD1000892,2026-06-07,Guntur,Wellness,Omega 3,2,2371.09,575.84
+ORD1000893,2026-06-23, GUNTUR,Wellness,Herbal Supplement,4,4583.34,498.72
+ORD1000894,2026-06-15,Guntur,Wellness,Protein Powder,3,3699.56,953.7
+ORD1000895,2026-06-12, GUNTUR,Wellness,Multivitamin,1,1035.32,232.69
+ORD1000896,2026-06-23,Guntur,Wellness,Omega 3,3,4149.12,1110.82
+ORD1000897,2026-06-26, GUNTUR,Wellness,Herbal Supplement,4,4464.23,1140.69
+ORD1000898,2026-06-02,Guntur,Wellness,Protein Powder,1,1405.83,267.33
+ORD1000899,2026-06-13, GUNTUR,Wellness,Multivitamin,3,3939.34,651.02
+ORD1000900,2026-06-14,Guntur,Wellness,Omega 3,2,1956.27,506.29
+ORD1000901,2026-06-06, GUNTUR,Wellness,Herbal Supplement,1,993.55,163.08
+ORD1000902,2026-06-27,Guntur,Wellness,Protein Powder,1,1549.47,370.11
+ORD1000903,2026-06-16, GUNTUR,Wellness,Multivitamin,1,1020.81,131.62
+ORD1000904,2026-06-24,Guntur,,Omega 3,2,2075.58,359.81
+ORD1000905,2026-06-13, GUNTUR,Wellness,Herbal Supplement,4,4563.53,1026.32
+ORD1000906,2026-06-15,Guntur,Wellness,Protein Powder,1,1139.56,
+ORD1000907,2026-06-15, GUNTUR,Wellness,Multivitamin,3,3368.04,
+ORD1000908,2026-06-09,Guntur,Wellness,Omega 3,2,2193.73,347.78
+ORD1000909,2026-06-05, GUNTUR,Wellness,Herbal Supplement,4,4857.35,814.08
+ORD1000910,2026-06-08,Guntur,Wellness,Protein Powder,4,4572.67,1126.42
+ORD1000911,2026-06-20, GUNTUR,Wellness,Multivitamin,2,2196.94,328.92
+ORD1000912,2026-06-26,Guntur,Personal Care,Face Wash,2,2060.63,486.08
+ORD1000913,2026-06-06, GUNTUR,Personal Care,Moisturizer,3,3780.99,410.15
+ORD1000914,2026-06-25,Guntur,Personal Care,Shampoo,4,5008.89,535.35
+ORD1000915,2026-06-17, GUNTUR,Personal Care,Sunscreen,1,791.86,77.89
+ORD1000916,2026-06-10,Guntur,Personal Care,Face Wash,1,1317.31,266.51
+ORD1000917,2026-06-17, GUNTUR,Personal Care,Moisturizer,1,1569.46,162.26
+ORD1000918,2026-06-04,Guntur,Personal Care,Shampoo,1,1564.19,295.36
+ORD1000919,2026-06-15, GUNTUR,Personal Care,Sunscreen,1,1788.22,434.05
+ORD1000920,2026-06-27,Guntur,Personal Care,Face Wash,3,3006.58,288.48
+ORD1000921,2026-06-11, GUNTUR,Personal Care,Moisturizer,1,1500.79,226.36
+ORD1000922,2026-06-19,Guntur,Personal Care,Shampoo,3,3699.98,584.31
+ORD1000923,2026-06-17, GUNTUR,Personal Care,Sunscreen,4,5179.27,1426.2
+ORD1000924,2026-06-19,Guntur,Personal Care,Face Wash,2,2977.38,607.26
+ORD1000925,2026-06-08, GUNTUR,Personal Care,Moisturizer,4,5044.49,971.56
+ORD1000926,2026-06-24,Guntur,Personal Care,Shampoo,2,1899.18,180.09
+ORD1000927,2026-06-02, GUNTUR,Baby Care,Baby Lotion,1,1795.78,481.42
+ORD1000928,2026-06-27,Guntur,Baby Care,Diaper Pack,1,1338.88,161.22
+ORD1000929,2026-06-28, GUNTUR,Baby Care,Baby Wipes,3,3524.48,565.64
+ORD1000930,2026-06-26,Guntur,Baby Care,Feeding Bottle,2,2654.45,701.73
+ORD1000931,2026-06-26, GUNTUR,Devices,Thermometer,4,4630.68,434.18
+ORD1000932,2026-06-25,Guntur,Devices,BP Monitor,3,3258.66,396.24
+ORD1000933,2026-04-14,Tirupati,OTC Medicines,Paracetamol,2,2697.22,319.0
+ORD1000934,2026-04-09,TIRUPATI,OTC Medicines,Vitamin C,1,1411.17,279.58
+ORD1000935,2026-04-15,Tirupati,OTC Medicines,Cough Syrup,2,2635.34,518.35
+ORD1000936,2026-04-04,TIRUPATI,,Antacid,2,2545.48,554.3
+ORD1000937,2026-04-11,Tirupati,OTC Medicines,Paracetamol,2,2452.74,533.05
+ORD1000938,2026-04-24,TIRUPATI,OTC Medicines,Vitamin C,2,2333.1,286.09
+ORD1000939,2026-04-14,Tirupati,OTC Medicines,Cough Syrup,1,698.38,95.12
+ORD1000940,2026-04-07,TIRUPATI,OTC Medicines,Antacid,2,2097.99,466.6
+ORD1000941,2026-04-18,Tirupati,Prescription Medicines,Antibiotic A,1,930.32,212.12
+ORD1000942,2026-04-02,TIRUPATI,Prescription Medicines,Diabetes Tablet,1,1690.66,447.23
+ORD1000943,2026-04-08,Tirupati,Prescription Medicines,BP Tablet,1,1596.94,387.12
+ORD1000944,2026-04-24,TIRUPATI,Prescription Medicines,Thyroid Tablet,1,1112.77,192.91
+ORD1000945,2026-04-15,Tirupati,Prescription Medicines,Antibiotic A,2,2201.32,558.85
+ORD1000946,2026-04-26,TIRUPATI,Prescription Medicines,Diabetes Tablet,1,821.12,69.05
+ORD1000947,2026-04-28,Tirupati,Prescription Medicines,BP Tablet,2,2614.47,612.3
+ORD1000948,2026-04-02,TIRUPATI,Prescription Medicines,Thyroid Tablet,1,1583.06,199.53
+ORD1000949,2026-04-12,Tirupati,Prescription Medicines,Antibiotic A,2,2097.07,531.68
+ORD1000950,2026-04-17,TIRUPATI,Prescription Medicines,Diabetes Tablet,1,797.45,
+ORD1000951,2026-04-12,Tirupati,Prescription Medicines,BP Tablet,1,648.72,74.83
+ORD1000952,2026-04-25,TIRUPATI,Wellness,Protein Powder,1,1575.08,372.34
+ORD1000953,2026-04-11,Tirupati,Wellness,Multivitamin,1,1143.38,255.11
+ORD1000954,2026-04-29,TIRUPATI,Wellness,Omega 3,1,720.59,138.32
+ORD1000955,2026-04-25,Tirupati,Wellness,Herbal Supplement,2,2994.07,827.41
+ORD1000956,2026-04-23,TIRUPATI,Wellness,Protein Powder,1,758.25,74.01
+ORD1000957,2026-04-09,Tirupati,Wellness,Multivitamin,4,4416.01,366.43
+ORD1000958,2026-04-28,TIRUPATI,Wellness,Omega 3,3,4188.58,571.98
+ORD1000959,2026-04-16,Tirupati,Wellness,Herbal Supplement,2,2145.51,593.6
+ORD1000960,2026-04-30,TIRUPATI,Wellness,Protein Powder,2,2614.56,636.55
+ORD1000961,2026-04-17,Tirupati,,Multivitamin,2,2382.13,216.4
+ORD1000962,2026-04-08,TIRUPATI,,Omega 3,2,2883.23,757.75
+ORD1000963,2026-04-01,Tirupati,Wellness,Herbal Supplement,1,1759.7,199.71
+ORD1000964,2026-04-23,TIRUPATI,Wellness,Protein Powder,4,4462.56,1159.36
+ORD1000965,2026-04-26,Tirupati,Wellness,Multivitamin,3,3316.93,756.12
+ORD1000966,2026-04-16,TIRUPATI,Wellness,Omega 3,4,4475.0,1089.0
+ORD1000967,2026-04-26,Tirupati,Wellness,Herbal Supplement,1,863.86,113.31
+ORD1000968,2026-04-09,TIRUPATI,Wellness,Protein Powder,3,3943.76,957.45
+ORD1000969,2026-04-24,Tirupati,Wellness,Multivitamin,3,3002.53,829.4
+ORD1000970,2026-04-30,TIRUPATI,Wellness,Omega 3,1,1380.49,121.19
+ORD1000971,2026-04-08,Tirupati,Wellness,Herbal Supplement,1,1272.73,317.85
+ORD1000972,2026-04-06,TIRUPATI,Wellness,Protein Powder,3,4037.52,833.11
+ORD1000973,2026-04-14,Tirupati,Personal Care,Face Wash,2,2509.28,440.93
+ORD1000974,2026-04-08,TIRUPATI,Personal Care,Moisturizer,1,1578.62,418.53
+ORD1000975,2026-04-09,Tirupati,Personal Care,Shampoo,2,2641.29,
+ORD1000976,2026-04-28,TIRUPATI,Personal Care,Sunscreen,2,2507.48,354.67
+ORD1000977,2026-04-05,Tirupati,Personal Care,Face Wash,2,2251.11,582.19
+ORD1000978,2026-04-09,TIRUPATI,Personal Care,Moisturizer,2,2668.3,283.01
+ORD1000979,2026-04-23,Tirupati,Personal Care,Shampoo,1,1313.76,132.14
+ORD1000980,2026-04-10,TIRUPATI,Personal Care,Sunscreen,1,494.02,96.77
+ORD1000981,2026-04-14,Tirupati,Personal Care,Face Wash,1,610.04,122.56
+ORD1000982,2026-04-01,TIRUPATI,Personal Care,Moisturizer,1,1243.19,193.01
+ORD1000983,2026-04-27,Tirupati,Personal Care,Shampoo,2,1935.89,397.88
+ORD1000984,2026-04-24,TIRUPATI,Personal Care,Sunscreen,1,753.08,180.77
+ORD1000985,2026-04-12,Tirupati,Personal Care,Face Wash,2,1881.84,336.61
+ORD1000986,2026-04-16,TIRUPATI,Personal Care,Moisturizer,2,2428.79,620.51
+ORD1000987,2026-04-19,Tirupati,Personal Care,Shampoo,2,2054.68,479.52
+ORD1000988,2026-04-10,TIRUPATI,Personal Care,Sunscreen,1,480.33,78.63
+ORD1000989,2026-04-02,Tirupati,Baby Care,Baby Lotion,1,1578.36,158.12
+ORD1000990,2026-04-07,TIRUPATI,Baby Care,Diaper Pack,1,899.93,197.45
+ORD1000991,2026-04-18,Tirupati,Baby Care,Baby Wipes,2,2327.2,645.74
+ORD1000992,2026-04-01,TIRUPATI,Baby Care,Feeding Bottle,1,1459.5,204.23
+ORD1000993,2026-04-05,Tirupati,Baby Care,Baby Lotion,2,2814.43,454.18
+ORD1000994,2026-04-08,TIRUPATI,Baby Care,Diaper Pack,1,775.99,107.77
+ORD1000995,2026-04-18,Tirupati,Baby Care,Baby Wipes,2,2337.79,217.24
+ORD1000996,2026-04-08,TIRUPATI,Baby Care,Feeding Bottle,1,884.69,102.67
+ORD1000997,2026-04-03,Tirupati,Baby Care,Baby Lotion,1,1474.23,371.59
+ORD1000998,2026-04-15,TIRUPATI,Baby Care,Diaper Pack,2,2297.62,234.2
+ORD1000999,2026-04-12,Tirupati,Baby Care,Baby Wipes,1,1750.04,176.85
+ORD1001000,2026-04-18,TIRUPATI,Baby Care,Feeding Bottle,2,2905.43,
+ORD1001001,2026-04-01,Tirupati,Baby Care,Baby Lotion,1,499.2,136.0
+ORD1001002,2026-04-19,TIRUPATI,Baby Care,Diaper Pack,1,768.34,149.56
+ORD1001003,2026-04-17,Tirupati,Baby Care,Baby Wipes,1,1062.83,181.38
+ORD1001004,2026-04-10,TIRUPATI,Baby Care,Feeding Bottle,1,718.79,188.86
+ORD1001005,2026-04-13,Tirupati,Baby Care,Baby Lotion,1,579.64,155.64
+ORD1001006,2026-04-14,TIRUPATI,Baby Care,Diaper Pack,1,689.99,69.3
+ORD1001007,2026-04-21,Tirupati,Baby Care,Baby Wipes,2,2078.59,483.29
+ORD1001008,2026-04-14,TIRUPATI,Baby Care,Feeding Bottle,2,2509.43,337.05
+ORD1001009,2026-04-15,Tirupati,Baby Care,Baby Lotion,2,1818.27,234.08
+ORD1001010,2026-04-19,TIRUPATI,Devices,Thermometer,3,3116.22,686.0
+ORD1001011,2026-05-24,Tirupati,OTC Medicines,Paracetamol,1,1624.64,161.44
+ORD1001012,2026-05-18,TIRUPATI,OTC Medicines,Vitamin C,2,1906.07,385.2
+ORD1001013,2026-05-08,Tirupati,OTC Medicines,Cough Syrup,3,3150.45,
+ORD1001014,2026-05-26,TIRUPATI,OTC Medicines,Antacid,2,2665.38,288.19
+ORD1001015,2026-05-19,Tirupati,OTC Medicines,Paracetamol,1,1170.67,282.06
+ORD1001016,2026-05-23,TIRUPATI,OTC Medicines,Vitamin C,1,658.77,146.16
+ORD1001017,2026-05-30,Tirupati,OTC Medicines,Cough Syrup,2,2825.79,344.06
+ORD1001018,2026-05-14,TIRUPATI,OTC Medicines,Antacid,2,2082.94,476.74
+ORD1001019,2026-05-01,Tirupati,OTC Medicines,Paracetamol,2,2394.42,
+ORD1001020,2026-05-15,TIRUPATI,OTC Medicines,Vitamin C,1,1440.8,302.56
+ORD1001021,2026-05-19,Tirupati,OTC Medicines,Cough Syrup,2,2126.12,436.26
+ORD1001022,2026-05-13,TIRUPATI,OTC Medicines,Antacid,3,3230.44,277.95
+ORD1001023,2026-05-16,Tirupati,OTC Medicines,Paracetamol,1,1220.36,201.23
+ORD1001024,2026-05-12,TIRUPATI,Prescription Medicines,Antibiotic A,1,1699.42,293.35
+ORD1001025,2026-05-30,Tirupati,Prescription Medicines,Diabetes Tablet,1,974.34,187.78
+ORD1001026,2026-05-08,TIRUPATI,Prescription Medicines,BP Tablet,1,1392.15,
+ORD1001027,2026-05-18,Tirupati,Prescription Medicines,Thyroid Tablet,1,1732.64,350.36
+ORD1001028,2026-05-03,TIRUPATI,Prescription Medicines,Antibiotic A,2,2680.09,503.86
+ORD1001029,2026-05-27,Tirupati,Prescription Medicines,Diabetes Tablet,1,1416.64,196.39
+ORD1001030,2026-05-07,TIRUPATI,Prescription Medicines,BP Tablet,2,2566.07,607.15
+ORD1001031,2026-05-11,Tirupati,Prescription Medicines,Thyroid Tablet,2,2288.81,555.09
+ORD1001032,2026-05-08,TIRUPATI,Prescription Medicines,Antibiotic A,2,2165.27,225.14
+ORD1001033,2026-05-22,Tirupati,Prescription Medicines,Diabetes Tablet,2,2864.32,267.67
+ORD1001034,2026-05-11,TIRUPATI,Prescription Medicines,BP Tablet,2,2343.89,477.82
+ORD1001035,2026-05-16,Tirupati,Prescription Medicines,Thyroid Tablet,1,1041.25,176.74
+ORD1001036,2026-05-07,TIRUPATI,Prescription Medicines,Antibiotic A,3,3284.24,600.37
+ORD1001037,2026-05-30,Tirupati,Prescription Medicines,Diabetes Tablet,2,1935.33,223.55
+ORD1001038,2026-05-01,TIRUPATI,Prescription Medicines,BP Tablet,2,2012.1,460.55
+ORD1001039,2026-05-01,Tirupati,Prescription Medicines,Thyroid Tablet,2,2215.85,416.1
+ORD1001040,2026-05-20,TIRUPATI,Prescription Medicines,Antibiotic A,1,1252.19,129.22
+ORD1001041,2026-05-05,Tirupati,Prescription Medicines,Diabetes Tablet,3,3211.14,852.82
+ORD1001042,2026-05-30,TIRUPATI,Wellness,Protein Powder,2,2361.53,633.67
+ORD1001043,2026-05-14,Tirupati,Personal Care,Face Wash,2,2199.06,516.61
+ORD1001044,2026-05-10,TIRUPATI,Baby Care,Baby Lotion,2,2057.22,281.88
+ORD1001045,2026-05-28,Tirupati,Baby Care,Diaper Pack,1,957.3,159.0
+ORD1001046,2026-05-07,TIRUPATI,Baby Care,Baby Wipes,2,2272.2,515.63
+ORD1001047,2026-05-01,Tirupati,Baby Care,Feeding Bottle,3,3771.55,440.41
+ORD1001048,2026-05-04,TIRUPATI,Baby Care,Baby Lotion,3,3628.86,461.66
+ORD1001049,2026-05-11,Tirupati,Baby Care,Diaper Pack,3,4107.43,914.91
+ORD1001050,2026-05-15,TIRUPATI,Baby Care,Baby Wipes,3,3002.57,591.96
+ORD1001051,2026-05-20,Tirupati,Baby Care,Feeding Bottle,3,3451.18,671.45
+ORD1001052,2026-05-26,TIRUPATI,Baby Care,Baby Lotion,2,1838.25,269.38
+ORD1001053,2026-05-02,Tirupati,Baby Care,Diaper Pack,1,773.82,97.73
+ORD1001054,2026-05-03,TIRUPATI,Baby Care,Baby Wipes,1,700.83,94.78
+ORD1001055,2026-05-30,Tirupati,Baby Care,Feeding Bottle,2,2321.09,
+ORD1001056,2026-05-05,TIRUPATI,Baby Care,Baby Lotion,1,1119.59,97.24
+ORD1001057,2026-05-27,Tirupati,Baby Care,Diaper Pack,2,2562.68,544.11
+ORD1001058,2026-05-06,TIRUPATI,Baby Care,Baby Wipes,2,2235.85,326.81
+ORD1001059,2026-05-03,Tirupati,Baby Care,Feeding Bottle,1,1696.08,387.12
+ORD1001060,2026-05-05,TIRUPATI,Baby Care,Baby Lotion,3,3028.16,564.62
+ORD1001061,2026-05-13,Tirupati,Baby Care,Diaper Pack,1,1715.54,360.16
+ORD1001062,2026-05-17,TIRUPATI,Baby Care,Baby Wipes,3,3296.12,640.32
+ORD1001063,2026-05-04,Tirupati,Baby Care,Feeding Bottle,2,2977.75,758.18
+ORD1001064,2026-05-26,TIRUPATI,Baby Care,Baby Lotion,3,3068.35,553.27
+ORD1001065,2026-05-28,Tirupati,Baby Care,Diaper Pack,1,690.16,144.8
+ORD1001066,2026-05-22,TIRUPATI,Baby Care,Baby Wipes,1,607.58,68.56
+ORD1001067,2026-05-12,Tirupati,Baby Care,Feeding Bottle,3,4055.17,672.52
+ORD1001068,2026-05-17,TIRUPATI,Baby Care,Baby Lotion,2,1832.37,275.05
+ORD1001069,2026-05-28,Tirupati,Baby Care,Diaper Pack,2,2251.55,220.96
+ORD1001070,2026-05-16,TIRUPATI,Baby Care,Baby Wipes,1,807.25,177.52
+ORD1001071,2026-05-16,Tirupati,Baby Care,Feeding Bottle,1,738.03,
+ORD1001072,2026-05-26,TIRUPATI,Baby Care,Baby Lotion,3,4176.24,904.59
+ORD1001073,2026-05-31,Tirupati,,Diaper Pack,3,3695.09,945.01
+ORD1001074,2026-05-31,TIRUPATI,Baby Care,Baby Wipes,2,2567.33,414.04
+ORD1001075,2026-05-05,Tirupati,Baby Care,Feeding Bottle,3,3085.85,822.47
+ORD1001076,2026-05-19,TIRUPATI,Devices,Thermometer,1,1488.48,325.89
+ORD1001077,2026-05-20,Tirupati,Devices,BP Monitor,1,1411.34,347.51
+ORD1001078,2026-05-23,TIRUPATI,Devices,Glucometer,1,1650.22,280.03
+ORD1001079,2026-05-04,Tirupati,Devices,Oximeter,3,3756.21,688.47
+ORD1001080,2026-05-24,TIRUPATI,Devices,Thermometer,1,805.57,65.74
+ORD1001081,2026-05-28,Tirupati,Devices,BP Monitor,1,813.44,168.62
+ORD1001082,2026-05-19,TIRUPATI,Devices,Glucometer,2,2788.03,573.55
+ORD1001083,2026-05-28,Tirupati,Devices,Oximeter,3,3086.87,615.14
+ORD1001084,2026-05-02,TIRUPATI,Devices,Thermometer,1,1738.04,239.73
+ORD1001085,2026-05-11,Tirupati,Devices,BP Monitor,3,3781.76,897.36
+ORD1001086,2026-05-03,TIRUPATI,Devices,Glucometer,2,1873.8,377.06
+ORD1001087,2026-05-07,Tirupati,Devices,Oximeter,1,1657.14,183.59
+ORD1001088,2026-05-15,TIRUPATI,Devices,Thermometer,2,1926.88,277.04
+ORD1001089,2026-06-05,Tirupati,OTC Medicines,Paracetamol,2,2127.13,289.87
+ORD1001090,2026-06-30,TIRUPATI,OTC Medicines,Vitamin C,1,589.59,61.86
+ORD1001091,2026-06-06,Tirupati,OTC Medicines,Cough Syrup,1,1524.1,267.31
+ORD1001092,2026-06-30,TIRUPATI,OTC Medicines,Antacid,3,3118.36,495.01
+ORD1001093,2026-06-07,Tirupati,OTC Medicines,Paracetamol,2,2451.78,483.19
+ORD1001094,2026-06-02,TIRUPATI,OTC Medicines,Vitamin C,2,2038.79,430.15
+ORD1001095,2026-06-02,Tirupati,OTC Medicines,Cough Syrup,2,2682.87,657.26
+ORD1001096,2026-06-12,TIRUPATI,OTC Medicines,Antacid,2,2899.11,531.45
+ORD1001097,2026-06-20,Tirupati,Prescription Medicines,Antibiotic A,2,2237.63,568.25
+ORD1001098,2026-06-29,TIRUPATI,Prescription Medicines,Diabetes Tablet,1,1425.81,226.69
+ORD1001099,2026-06-22,Tirupati,Prescription Medicines,BP Tablet,2,1949.46,438.4
+ORD1001100,2026-06-10,TIRUPATI,Prescription Medicines,Thyroid Tablet,2,2165.0,442.23
+ORD1001101,2026-06-27,Tirupati,Prescription Medicines,Antibiotic A,2,2978.86,438.28
+ORD1001102,2026-06-29,TIRUPATI,,Diabetes Tablet,1,494.98,116.08
+ORD1001103,2026-06-19,Tirupati,Prescription Medicines,BP Tablet,2,1817.52,
+ORD1001104,2026-06-17,TIRUPATI,Prescription Medicines,Thyroid Tablet,1,1393.48,265.74
+ORD1001105,2026-06-04,Tirupati,Wellness,Protein Powder,2,2706.23,403.5
+ORD1001106,2026-06-27,TIRUPATI,Wellness,Multivitamin,2,2950.55,286.82
+ORD1001107,2026-06-05,Tirupati,Wellness,Omega 3,1,845.9,104.33
+ORD1001108,2026-06-16,TIRUPATI,Wellness,Herbal Supplement,1,590.55,141.19
+ORD1001109,2026-06-26,Tirupati,Wellness,Protein Powder,1,473.24,47.12
+ORD1001110,2026-06-01,TIRUPATI,Wellness,Multivitamin,2,1814.41,270.3
+ORD1001111,2026-06-14,Tirupati,Wellness,Omega 3,1,1713.06,207.42
+ORD1001112,2026-06-04,TIRUPATI,Wellness,Herbal Supplement,1,1225.96,325.49
+ORD1001113,2026-06-28,Tirupati,Wellness,Protein Powder,2,2886.81,503.71
+ORD1001114,2026-06-24,TIRUPATI,Wellness,Multivitamin,2,2231.81,547.72
+ORD1001115,2026-06-25,Tirupati,Wellness,Omega 3,2,2593.49,436.55
+ORD1001116,2026-06-09,TIRUPATI,Wellness,Herbal Supplement,2,2903.62,512.66
+ORD1001117,2026-06-14,Tirupati,Wellness,Protein Powder,1,521.78,62.92
+ORD1001118,2026-06-10,TIRUPATI,Wellness,Multivitamin,1,1275.72,334.52
+ORD1001119,2026-06-03,Tirupati,Wellness,Omega 3,2,1993.29,229.75
+ORD1001120,2026-06-09,TIRUPATI,Wellness,Herbal Supplement,2,2815.62,606.82
+ORD1001121,2026-06-20,Tirupati,Wellness,Protein Powder,1,1611.89,361.98
+ORD1001122,2026-06-01,TIRUPATI,Wellness,Multivitamin,2,2403.75,390.94
+ORD1001123,2026-06-24,Tirupati,Personal Care,Face Wash,4,5342.23,1231.95
+ORD1001124,2026-06-18,TIRUPATI,Personal Care,Moisturizer,7,8101.95,1023.95
+ORD1001125,2026-06-02,Tirupati,Personal Care,Shampoo,2,2908.43,462.7
+ORD1001126,2026-06-15,TIRUPATI,Baby Care,Baby Lotion,2,2124.26,244.71
+ORD1001127,2026-06-05,Tirupati,Baby Care,Diaper Pack,1,696.54,103.76
+ORD1001128,2026-06-01,TIRUPATI,Baby Care,Baby Wipes,1,1658.86,433.79
+ORD1001129,2026-06-16,Tirupati,Baby Care,Feeding Bottle,2,2564.94,472.31
+ORD1001130,2026-06-14,TIRUPATI,Baby Care,Baby Lotion,2,2026.17,496.87
+ORD1001131,2026-06-12,Tirupati,Baby Care,Diaper Pack,2,2206.06,301.41
+ORD1001132,2026-06-22,TIRUPATI,Baby Care,Baby Wipes,1,713.98,85.16
+ORD1001133,2026-06-06,Tirupati,Baby Care,Feeding Bottle,2,2985.61,269.82
+ORD1001134,2026-06-18,TIRUPATI,Baby Care,Baby Lotion,2,2398.53,341.64
+ORD1001135,2026-06-27,Tirupati,Baby Care,Diaper Pack,1,1410.35,153.64
+ORD1001136,2026-06-17,TIRUPATI,Baby Care,Baby Wipes,1,1476.3,396.88
+ORD1001137,2026-06-06,Tirupati,Baby Care,Feeding Bottle,2,1897.65,468.49
+ORD1001138,2026-06-01,TIRUPATI,Devices,Thermometer,1,965.34,110.14
+ORD1001139,2026-06-11,Tirupati,Devices,BP Monitor,2,2637.91,602.87
+ORD1001140,2026-06-06,TIRUPATI,Devices,Glucometer,3,3020.18,279.21
+ORD1001141,2026-06-29,Tirupati,Devices,Oximeter,2,1813.22,436.24
+ORD1001142,2026-06-28,TIRUPATI,Devices,Thermometer,1,1670.32,334.64
+ORD1001143,2026-06-15,Tirupati,Devices,BP Monitor,3,3005.19,797.75
+ORD1001144,2026-06-25,TIRUPATI,Devices,Glucometer,1,580.3,152.14
+ORD1001145,2026-06-11,Tirupati,Devices,Oximeter,2,2584.79,601.51
+ORD1001146,2026-06-03,TIRUPATI,Devices,Thermometer,1,1400.95,269.21
+ORD1001147,2026-06-20,Tirupati,Devices,BP Monitor,1,1708.16,408.96
+ORD1001148,2026-06-07,TIRUPATI,Devices,Glucometer,1,982.0,244.23
+ORD1001149,2026-06-28,Tirupati,Devices,Oximeter,3,3034.63,330.18
+ORD1001150,2026-06-18,TIRUPATI,Devices,Thermometer,1,1122.05,175.99
+ORD1001151,2026-06-12,Tirupati,Devices,BP Monitor,1,1306.89,214.08
+ORD1001152,2026-06-16,TIRUPATI,Devices,Glucometer,1,608.6,49.53
+ORD1001153,2026-06-04,Tirupati,Devices,Oximeter,2,2170.2,320.77
+ORD1001154,2026-06-03,TIRUPATI,Devices,Thermometer,2,2304.91,470.92
+ORD1001155,2026-06-19,Tirupati,Devices,BP Monitor,2,2710.06,476.98
+ORD1001156,2026-06-22,TIRUPATI,Devices,Glucometer,2,2047.34,333.72
+ORD1001157,2026-06-23,Tirupati,Devices,Oximeter,1,1630.77,271.22
+ORD1001158,2026-06-16,TIRUPATI,Devices,Thermometer,2,2364.43,495.6
+ORD1001159,2026-06-24,Tirupati,Devices,BP Monitor,1,558.56,61.53
+ORD1001160,2026-06-07,TIRUPATI,Devices,Glucometer,2,1993.28,
+ORD1001161,2026-06-19,Tirupati,Devices,Oximeter,1,1752.91,212.61
+ORD1001162,2026-06-09,TIRUPATI,Devices,Thermometer,1,1641.66,337.82
+ORD1001163,2026-06-07,Tirupati,Devices,BP Monitor,1,1370.61,
+ORD1001164,2026-06-28,TIRUPATI,Devices,Glucometer,3,3087.75,820.77
+ORD1001165,2026-06-27,Tirupati,Devices,Oximeter,1,963.0,145.64
+ORD1001166,2026-04-12,Karimnagar,OTC Medicines,Paracetamol,1,994.17,152.66
+ORD1001167,2026-04-30,karimnagar ,OTC Medicines,Vitamin C,2,2547.72,566.06
+ORD1001168,2026-04-28,Karimnagar,OTC Medicines,Cough Syrup,3,3010.53,
+ORD1001169,2026-04-30,karimnagar ,OTC Medicines,Antacid,3,3203.88,405.2
+ORD1001170,2026-04-04,Karimnagar,OTC Medicines,Paracetamol,2,2305.32,582.08
+ORD1001171,2026-04-28,karimnagar ,OTC Medicines,Vitamin C,3,3296.73,584.07
+ORD1001172,2026-04-04,Karimnagar,OTC Medicines,Cough Syrup,3,3571.43,619.45
+ORD1001173,2026-04-04,karimnagar ,OTC Medicines,Antacid,2,1894.5,195.73
+ORD1001174,2026-04-12,Karimnagar,OTC Medicines,Paracetamol,1,832.85,181.24
+ORD1001175,2026-04-20,karimnagar ,Prescription Medicines,Antibiotic A,1,1227.82,253.08
+ORD1001176,2026-04-30,Karimnagar,Prescription Medicines,Diabetes Tablet,1,1116.4,151.71
+ORD1001177,2026-04-09,karimnagar ,Prescription Medicines,BP Tablet,1,564.01,62.21
+ORD1001178,2026-04-01,Karimnagar,Prescription Medicines,Thyroid Tablet,1,1162.19,
+ORD1001179,2026-04-05,karimnagar ,Wellness,Protein Powder,1,1540.72,388.12
+ORD1001180,2026-04-20,Karimnagar,Wellness,Multivitamin,1,718.93,118.77
+ORD1001181,2026-04-26,karimnagar ,Wellness,Omega 3,1,1274.68,319.28
+ORD1001182,2026-04-21,Karimnagar,Wellness,Herbal Supplement,1,324.31,55.7
+ORD1001183,2026-04-23,karimnagar ,Wellness,Protein Powder,1,1425.74,351.47
+ORD1001184,2026-04-17,Karimnagar,Wellness,Multivitamin,1,1137.46,225.77
+ORD1001185,2026-04-17,karimnagar ,Personal Care,Face Wash,1,722.29,123.93
+ORD1001186,2026-04-13,Karimnagar,Personal Care,Moisturizer,2,1892.87,500.58
+ORD1001187,2026-04-03,karimnagar ,Personal Care,Shampoo,1,1583.35,181.97
+ORD1001188,2026-04-03,Karimnagar,Personal Care,Sunscreen,1,303.85,72.04
+ORD1001189,2026-04-17,karimnagar ,Personal Care,Face Wash,1,976.14,167.41
+ORD1001190,2026-04-29,Karimnagar,Personal Care,Moisturizer,1,1336.29,328.75
+ORD1001191,2026-04-27,karimnagar ,Personal Care,Shampoo,2,1925.5,184.48
+ORD1001192,2026-04-25,Karimnagar,Personal Care,Sunscreen,1,1078.3,255.63
+ORD1001193,2026-04-16,karimnagar ,Personal Care,Face Wash,1,1694.1,280.73
+ORD1001194,2026-04-29,Karimnagar,Personal Care,Moisturizer,1,643.46,168.08
+ORD1001195,2026-04-18,karimnagar ,Personal Care,Shampoo,1,737.34,
+ORD1001196,2026-04-15,Karimnagar,Personal Care,Sunscreen,1,935.74,225.36
+ORD1001197,2026-04-22,karimnagar ,Personal Care,Face Wash,1,1254.0,323.58
+ORD1001198,2026-04-06,Karimnagar,Personal Care,Moisturizer,1,1699.99,387.64
+ORD1001199,2026-04-28,karimnagar ,Personal Care,Shampoo,1,971.47,121.7
+ORD1001200,2026-04-06,Karimnagar,Personal Care,Sunscreen,1,841.19,204.44
+ORD1001201,2026-04-21,karimnagar ,Personal Care,Face Wash,1,1592.85,305.76
+ORD1001202,2026-04-03,Karimnagar,Personal Care,Moisturizer,1,915.48,122.21
+ORD1001203,2026-04-02,karimnagar ,Personal Care,Shampoo,1,1340.37,166.81
+ORD1001204,2026-04-01,Karimnagar,Personal Care,Sunscreen,1,1344.85,366.64
+ORD1001205,2026-04-27,karimnagar ,Personal Care,Face Wash,1,1258.77,184.13
+ORD1001206,2026-04-12,Karimnagar,Personal Care,Moisturizer,2,1951.66,494.58
+ORD1001207,2026-04-03,karimnagar ,Personal Care,Shampoo,1,606.94,115.35
+ORD1001208,2026-04-20,Karimnagar,Personal Care,Sunscreen,1,448.34,119.97
+ORD1001209,2026-04-24,karimnagar ,Personal Care,Face Wash,1,1618.58,341.5
+ORD1001210,2026-04-24,Karimnagar,Personal Care,Moisturizer,1,1449.94,179.42
+ORD1001211,2026-04-13,karimnagar ,Personal Care,Shampoo,1,911.19,233.89
+ORD1001212,2026-04-08,Karimnagar,Personal Care,Sunscreen,1,1079.57,292.32
+ORD1001213,2026-04-03,karimnagar ,Personal Care,Face Wash,1,1715.29,376.42
+ORD1001214,2026-04-22,Karimnagar,Personal Care,Moisturizer,1,636.0,111.73
+ORD1001215,2026-04-24,karimnagar ,Personal Care,Shampoo,1,1351.38,205.68
+ORD1001216,2026-04-12,Karimnagar,Personal Care,Sunscreen,1,743.09,76.07
+ORD1001217,2026-04-07,karimnagar ,Personal Care,Face Wash,1,1673.61,417.12
+ORD1001218,2026-04-25,Karimnagar,Personal Care,Moisturizer,1,1324.5,170.25
+ORD1001219,2026-04-21,karimnagar ,Personal Care,Shampoo,1,901.97,158.61
+ORD1001220,2026-04-20,Karimnagar,Personal Care,Sunscreen,1,1562.24,290.91
+ORD1001221,2026-04-11,karimnagar ,Personal Care,Face Wash,1,1447.5,145.4
+ORD1001222,2026-04-12,Karimnagar,Personal Care,Moisturizer,2,1999.86,323.69
+ORD1001223,2026-04-08,karimnagar ,Personal Care,Shampoo,1,944.76,
+ORD1001224,2026-04-27,Karimnagar,Personal Care,Sunscreen,1,1793.32,298.06
+ORD1001225,2026-04-04,karimnagar ,Personal Care,Face Wash,1,1591.69,429.5
+ORD1001226,2026-04-15,Karimnagar,Personal Care,Moisturizer,1,998.81,95.38
+ORD1001227,2026-04-15,karimnagar ,Personal Care,Shampoo,2,1951.83,318.4
+ORD1001228,2026-04-28,Karimnagar,Personal Care,Sunscreen,1,1368.75,315.34
+ORD1001229,2026-04-22,karimnagar ,Personal Care,Face Wash,1,796.81,186.52
+ORD1001230,2026-04-01,Karimnagar,Personal Care,Moisturizer,1,1217.99,302.04
+ORD1001231,2026-04-17,karimnagar ,Personal Care,Shampoo,1,488.89,99.14
+ORD1001232,2026-04-25,Karimnagar,Personal Care,Sunscreen,1,922.48,228.03
+ORD1001233,2026-04-13,karimnagar ,Personal Care,Face Wash,1,683.95,59.05
+ORD1001234,2026-04-24,Karimnagar,Personal Care,Moisturizer,2,1828.69,383.88
+ORD1001235,2026-04-21,karimnagar ,Personal Care,Shampoo,1,769.18,95.15
+ORD1001236,2026-04-02,Karimnagar,Baby Care,Baby Lotion,2,2104.43,472.15
+ORD1001237,2026-04-07,karimnagar ,Baby Care,Diaper Pack,2,2797.34,504.34
+ORD1001238,2026-04-09,Karimnagar,Baby Care,Baby Wipes,2,2879.34,772.75
+ORD1001239,2026-04-28,karimnagar ,Baby Care,Feeding Bottle,1,892.29,155.93
+ORD1001240,2026-04-09,Karimnagar,Baby Care,Baby Lotion,2,2887.36,758.58
+ORD1001241,2026-04-15,karimnagar ,Baby Care,Diaper Pack,2,2027.76,495.17
+ORD1001242,2026-04-05,Karimnagar,Baby Care,Baby Wipes,1,1328.28,284.92
+ORD1001243,2026-04-13,karimnagar ,Devices,Thermometer,1,1106.8,
+ORD1001244,2026-05-24,Karimnagar,OTC Medicines,Paracetamol,3,3882.72,620.06
+ORD1001245,2026-05-29,karimnagar ,Prescription Medicines,Antibiotic A,1,1258.75,276.58
+ORD1001246,2026-05-28,Karimnagar,Prescription Medicines,Diabetes Tablet,1,1130.45,227.88
+ORD1001247,2026-05-15,karimnagar ,Prescription Medicines,BP Tablet,1,1772.73,326.24
+ORD1001248,2026-05-14,Karimnagar,Prescription Medicines,Thyroid Tablet,1,1670.62,
+ORD1001249,2026-05-31,karimnagar ,Prescription Medicines,Antibiotic A,3,3042.44,375.46
+ORD1001250,2026-05-25,Karimnagar,Prescription Medicines,Diabetes Tablet,2,2436.15,595.53
+ORD1001251,2026-05-15,karimnagar ,Prescription Medicines,BP Tablet,1,1466.93,375.18
+ORD1001252,2026-05-17,Karimnagar,Prescription Medicines,Thyroid Tablet,3,3061.77,557.31
+ORD1001253,2026-05-10,karimnagar ,Prescription Medicines,Antibiotic A,3,3040.91,
+ORD1001254,2026-05-18,Karimnagar,Prescription Medicines,Diabetes Tablet,2,2045.15,463.66
+ORD1001255,2026-05-11,karimnagar ,Prescription Medicines,BP Tablet,3,3079.06,567.75
+ORD1001256,2026-05-20,Karimnagar,Prescription Medicines,Thyroid Tablet,1,716.29,
+ORD1001257,2026-05-21,karimnagar ,,Protein Powder,3,3502.65,383.98
+ORD1001258,2026-05-12,Karimnagar,Wellness,Multivitamin,1,1336.4,309.43
+ORD1001259,2026-05-16,karimnagar ,Wellness,Omega 3,3,3176.13,761.48
+ORD1001260,2026-05-23,Karimnagar,Wellness,Herbal Supplement,2,2446.07,236.82
+ORD1001261,2026-05-31,karimnagar ,Wellness,Protein Powder,1,1509.67,130.8
+ORD1001262,2026-05-27,Karimnagar,Wellness,Multivitamin,1,1696.79,312.77
+ORD1001263,2026-05-22,karimnagar ,Wellness,Omega 3,2,2891.21,422.85
+ORD1001264,2026-05-28,Karimnagar,Personal Care,Face Wash,1,721.3,106.76
+ORD1001265,2026-05-04,karimnagar ,Personal Care,Moisturizer,1,1715.89,151.58
+ORD1001266,2026-05-09,Karimnagar,Personal Care,Shampoo,1,1084.77,254.89
+ORD1001267,2026-05-16,karimnagar ,Personal Care,Sunscreen,1,772.17,197.51
+ORD1001268,2026-05-22,Karimnagar,Personal Care,Face Wash,1,1059.12,210.91
+ORD1001269,2026-05-02,karimnagar ,Personal Care,Moisturizer,2,1993.4,167.3
+ORD1001270,2026-05-27,Karimnagar,Personal Care,Shampoo,1,771.13,187.04
+ORD1001271,2026-05-16,karimnagar ,Personal Care,Sunscreen,1,1604.47,448.8
+ORD1001272,2026-05-08,Karimnagar,Personal Care,Face Wash,1,1442.13,313.05
+ORD1001273,2026-05-06,karimnagar ,Personal Care,Moisturizer,1,1398.45,323.34
+ORD1001274,2026-05-27,Karimnagar,Personal Care,Shampoo,1,346.32,37.46
+ORD1001275,2026-05-21,karimnagar ,Personal Care,Sunscreen,1,749.06,145.21
+ORD1001276,2026-05-01,Karimnagar,Baby Care,Baby Lotion,1,1451.33,162.84
+ORD1001277,2026-05-08,karimnagar ,Baby Care,Diaper Pack,1,1269.43,254.51
+ORD1001278,2026-05-25,Karimnagar,Baby Care,Baby Wipes,1,418.41,89.47
+ORD1001279,2026-05-31,karimnagar ,Baby Care,Feeding Bottle,1,1679.37,
+ORD1001280,2026-05-08,Karimnagar,Baby Care,Baby Lotion,1,1337.11,281.66
+ORD1001281,2026-05-09,karimnagar ,Baby Care,Diaper Pack,1,1723.16,420.7
+ORD1001282,2026-05-28,Karimnagar,Baby Care,Baby Wipes,1,1612.23,415.04
+ORD1001283,2026-05-10,karimnagar ,Baby Care,Feeding Bottle,1,1056.39,280.76
+ORD1001284,2026-05-13,Karimnagar,Baby Care,Baby Lotion,1,1077.44,98.02
+ORD1001285,2026-05-07,karimnagar ,Baby Care,Diaper Pack,1,287.43,25.57
+ORD1001286,2026-05-10,Karimnagar,Baby Care,Baby Wipes,1,1433.39,326.25
+ORD1001287,2026-05-22,karimnagar ,Baby Care,Feeding Bottle,1,966.97,225.35
+ORD1001288,2026-05-30,Karimnagar,Baby Care,Baby Lotion,1,1378.76,127.48
+ORD1001289,2026-05-30,karimnagar ,Baby Care,Diaper Pack,1,1385.42,314.25
+ORD1001290,2026-05-13,Karimnagar,Baby Care,Baby Wipes,1,308.26,77.25
+ORD1001291,2026-05-29,karimnagar ,Baby Care,Feeding Bottle,1,1071.9,135.27
+ORD1001292,2026-05-04,Karimnagar,Baby Care,Baby Lotion,1,942.5,217.86
+ORD1001293,2026-05-13,karimnagar ,Baby Care,Diaper Pack,1,1750.6,249.44
+ORD1001294,2026-05-04,Karimnagar,Baby Care,Baby Wipes,1,364.54,43.86
+ORD1001295,2026-05-14,karimnagar ,Baby Care,Feeding Bottle,1,380.01,100.54
+ORD1001296,2026-05-17,Karimnagar,Baby Care,Baby Lotion,1,380.6,87.19
+ORD1001297,2026-05-17,karimnagar ,Baby Care,Diaper Pack,1,593.69,127.61
+ORD1001298,2026-05-23,Karimnagar,Baby Care,Baby Wipes,1,378.63,87.51
+ORD1001299,2026-05-29,karimnagar ,Baby Care,Feeding Bottle,1,865.96,226.92
+ORD1001300,2026-05-13,Karimnagar,Baby Care,Baby Lotion,1,1074.13,166.46
+ORD1001301,2026-05-31,karimnagar ,Baby Care,Diaper Pack,1,1003.95,226.41
+ORD1001302,2026-05-26,Karimnagar,Baby Care,Baby Wipes,1,1622.76,187.6
+ORD1001303,2026-05-30,karimnagar ,Baby Care,Feeding Bottle,1,1456.91,276.77
+ORD1001304,2026-05-16,Karimnagar,Baby Care,Baby Lotion,1,308.61,31.81
+ORD1001305,2026-05-07,karimnagar ,Baby Care,Diaper Pack,1,1472.14,265.8
+ORD1001306,2026-05-30,Karimnagar,Baby Care,Baby Wipes,1,1685.56,285.06
+ORD1001307,2026-05-22,karimnagar ,Devices,Thermometer,3,3096.96,800.3
+ORD1001308,2026-05-15,Karimnagar,Devices,BP Monitor,2,2801.49,445.22
+ORD1001309,2026-05-19,karimnagar ,Devices,Glucometer,1,1105.14,128.48
+ORD1001310,2026-05-02,Karimnagar,Devices,Oximeter,1,1493.11,188.77
+ORD1001311,2026-05-08,karimnagar ,Devices,Thermometer,2,2711.1,678.36
+ORD1001312,2026-05-21,Karimnagar,Devices,BP Monitor,2,2780.93,223.44
+ORD1001313,2026-05-12,karimnagar ,Devices,Glucometer,3,3093.03,602.86
+ORD1001314,2026-05-18,Karimnagar,Devices,Oximeter,1,515.38,49.36
+ORD1001315,2026-05-30,karimnagar ,Devices,Thermometer,2,2279.26,452.81
+ORD1001316,2026-05-22,Karimnagar,,BP Monitor,2,1952.0,272.56
+ORD1001317,2026-05-15,karimnagar ,Devices,Glucometer,2,2651.5,531.77
+ORD1001318,2026-05-06,Karimnagar,Devices,Oximeter,2,1959.53,457.23
+ORD1001319,2026-05-24,karimnagar ,Devices,Thermometer,2,1962.49,279.39
+ORD1001320,2026-05-05,Karimnagar,Devices,BP Monitor,3,3004.07,440.29
+ORD1001321,2026-05-16,karimnagar ,Devices,Glucometer,2,2035.32,331.11
+ORD1001322,2026-06-29,Karimnagar,,Paracetamol,1,482.8,45.82
+ORD1001323,2026-06-19,karimnagar ,OTC Medicines,Vitamin C,3,3321.82,338.75
+ORD1001324,2026-06-01,Karimnagar,OTC Medicines,Cough Syrup,1,971.89,190.81
+ORD1001325,2026-06-30,karimnagar ,OTC Medicines,Antacid,2,2876.98,554.7
+ORD1001326,2026-06-11,Karimnagar,OTC Medicines,Paracetamol,1,927.0,169.19
+ORD1001327,2026-06-19,karimnagar ,,Vitamin C,2,2796.56,599.1
+ORD1001328,2026-06-18,Karimnagar,OTC Medicines,Cough Syrup,2,2931.11,295.88
+ORD1001329,2026-06-06,karimnagar ,OTC Medicines,Antacid,1,553.41,112.74
+ORD1001330,2026-06-25,Karimnagar,OTC Medicines,Paracetamol,1,815.11,205.81
+ORD1001331,2026-06-09,karimnagar ,OTC Medicines,Vitamin C,2,1878.25,167.07
+ORD1001332,2026-06-05,Karimnagar,OTC Medicines,Cough Syrup,2,2550.75,707.32
+ORD1001333,2026-06-28,karimnagar ,OTC Medicines,Antacid,2,2943.14,348.9
+ORD1001334,2026-06-29,Karimnagar,OTC Medicines,Paracetamol,2,2533.11,292.54
+ORD1001335,2026-06-26,karimnagar ,OTC Medicines,Vitamin C,3,3047.13,471.32
+ORD1001336,2026-06-23,Karimnagar,OTC Medicines,Cough Syrup,1,848.65,129.56
+ORD1001337,2026-06-18,karimnagar ,OTC Medicines,Antacid,1,593.97,94.17
+ORD1001338,2026-06-30,Karimnagar,OTC Medicines,Paracetamol,1,840.81,119.89
+ORD1001339,2026-06-04,karimnagar ,OTC Medicines,Vitamin C,1,1650.22,359.11
+ORD1001340,2026-06-28,Karimnagar,OTC Medicines,Cough Syrup,2,2845.77,525.62
+ORD1001341,2026-06-08,karimnagar ,OTC Medicines,Antacid,1,1737.93,332.94
+ORD1001342,2026-06-20,Karimnagar,OTC Medicines,Paracetamol,2,2849.16,621.75
+ORD1001343,2026-06-24,karimnagar ,,Vitamin C,2,2879.95,315.27
+ORD1001344,2026-06-26,Karimnagar,OTC Medicines,Cough Syrup,1,1507.45,190.66
+ORD1001345,2026-06-20,karimnagar ,OTC Medicines,Antacid,2,2621.55,725.45
+ORD1001346,2026-06-30,Karimnagar,OTC Medicines,Paracetamol,3,3125.8,750.94
+ORD1001347,2026-06-19,karimnagar ,OTC Medicines,Vitamin C,1,1232.72,331.88
+ORD1001348,2026-06-02,Karimnagar,OTC Medicines,Cough Syrup,1,812.7,125.37
+ORD1001349,2026-06-05,karimnagar ,OTC Medicines,Antacid,2,2962.52,537.7
+ORD1001350,2026-06-11,Karimnagar,OTC Medicines,Paracetamol,1,1455.6,140.45
+ORD1001351,2026-06-02,karimnagar ,OTC Medicines,Vitamin C,1,1495.31,362.7
+ORD1001352,2026-06-04,Karimnagar,,Cough Syrup,2,1921.89,166.18
+ORD1001353,2026-06-22,karimnagar ,OTC Medicines,Antacid,2,1955.51,214.66
+ORD1001354,2026-06-18,Karimnagar,OTC Medicines,Paracetamol,2,2177.09,210.43
+ORD1001355,2026-06-22,karimnagar ,OTC Medicines,Vitamin C,2,2743.42,722.77
+ORD1001356,2026-06-22,Karimnagar,OTC Medicines,Cough Syrup,2,2719.55,600.01
+ORD1001357,2026-06-18,karimnagar ,OTC Medicines,Antacid,2,2320.84,442.55
+ORD1001358,2026-06-23,Karimnagar,OTC Medicines,Paracetamol,1,600.61,106.71
+ORD1001359,2026-06-06,karimnagar ,OTC Medicines,Vitamin C,2,2568.98,444.78
+ORD1001360,2026-06-12,Karimnagar,OTC Medicines,Cough Syrup,2,2571.13,516.87
+ORD1001361,2026-06-05,karimnagar ,OTC Medicines,Antacid,2,2421.89,618.17
+ORD1001362,2026-06-30,Karimnagar,OTC Medicines,Paracetamol,1,489.65,124.49
+ORD1001363,2026-06-27,karimnagar ,OTC Medicines,Vitamin C,2,2733.0,514.75
+ORD1001364,2026-06-08,Karimnagar,OTC Medicines,Cough Syrup,2,2013.34,409.44
+ORD1001365,2026-06-14,karimnagar ,OTC Medicines,Antacid,2,2128.3,564.83
+ORD1001366,2026-06-07,Karimnagar,Prescription Medicines,Antibiotic A,3,3546.52,807.52
+ORD1001367,2026-06-09,karimnagar ,Prescription Medicines,Diabetes Tablet,3,3954.15,
+ORD1001368,2026-06-15,Karimnagar,,BP Tablet,3,3044.19,624.19
+ORD1001369,2026-06-27,karimnagar ,Wellness,Protein Powder,1,448.64,70.64
+ORD1001370,2026-06-10,Karimnagar,Wellness,Multivitamin,2,2802.06,336.18
+ORD1001371,2026-06-01,karimnagar ,Wellness,Omega 3,2,2918.96,783.03
+ORD1001372,2026-06-03,Karimnagar,Personal Care,Face Wash,1,1488.72,189.87
+ORD1001373,2026-06-29,karimnagar ,Personal Care,Moisturizer,1,457.89,43.61
+ORD1001374,2026-06-11,Karimnagar,Personal Care,Shampoo,1,1425.89,317.93
+ORD1001375,2026-06-27,karimnagar ,Personal Care,Sunscreen,1,357.25,43.36
+ORD1001376,2026-06-19,Karimnagar,Personal Care,Face Wash,1,988.35,175.57
+ORD1001377,2026-06-23,karimnagar ,Baby Care,Baby Lotion,1,670.55,105.71
+ORD1001378,2026-06-25,Karimnagar,Baby Care,Diaper Pack,1,1288.56,297.34
+ORD1001379,2026-06-10,karimnagar ,Baby Care,Baby Wipes,1,850.96,68.14
+ORD1001380,2026-06-08,Karimnagar,Baby Care,Feeding Bottle,1,1324.86,173.14
+ORD1001381,2026-06-20,karimnagar ,Baby Care,Baby Lotion,2,2604.74,305.08
+ORD1001382,2026-06-17,Karimnagar,Baby Care,Diaper Pack,1,1305.47,358.06
+ORD1001383,2026-06-14,karimnagar ,Baby Care,Baby Wipes,2,2181.65,294.19
+ORD1001384,2026-06-03,Karimnagar,Baby Care,Feeding Bottle,1,916.28,133.23
+ORD1001385,2026-06-24,karimnagar ,Baby Care,Baby Lotion,2,2613.25,289.77
+ORD1001386,2026-06-30,Karimnagar,Baby Care,Diaper Pack,1,967.09,164.34
+ORD1001387,2026-06-25,karimnagar ,Baby Care,Baby Wipes,2,1861.61,267.68
+ORD1001388,2026-06-19,Karimnagar,Baby Care,Feeding Bottle,2,2427.8,305.54
+ORD1001389,2026-06-28,karimnagar ,Baby Care,Baby Lotion,1,1430.07,333.13
+ORD1001390,2026-06-14,Karimnagar,Baby Care,Diaper Pack,1,1544.05,380.67
+ORD1001391,2026-06-13,karimnagar ,Baby Care,Baby Wipes,2,2241.7,295.16
+ORD1001392,2026-06-16,Karimnagar,,Feeding Bottle,1,862.55,218.99
+ORD1001393,2026-06-30,karimnagar ,Devices,Thermometer,1,1041.04,153.36
+ORD1001394,2026-06-18,Karimnagar,Devices,BP Monitor,1,704.48,117.69
+ORD1001395,2026-06-23,karimnagar ,Devices,Glucometer,1,981.85,231.16
+ORD1001396,2026-06-29,Karimnagar,Devices,Oximeter,1,790.93,
+ORD1001397,2026-06-09,karimnagar ,Devices,Thermometer,1,974.05,202.79
+ORD1001398,2026-06-29,Karimnagar,Devices,BP Monitor,1,1529.47,197.92
+ORD1001399,2026-04-28,Bengaluru,OTC Medicines,Paracetamol,11,13769.0,2796.75
+ORD1001400,2026-04-02,BLR,OTC Medicines,Vitamin C,8,9704.91,2716.36
+ORD1001401,2026-04-21,Bengaluru,OTC Medicines,Cough Syrup,8,9073.39,2090.57
+ORD1001402,2026-04-09,BLR,Prescription Medicines,Antibiotic A,3,3490.25,969.47
+ORD1001403,2026-04-04,Bengaluru,Wellness,Protein Powder,1,822.65,74.59
+ORD1001404,2026-04-22,BLR,Wellness,Multivitamin,2,2812.53,461.57
+ORD1001405,2026-04-26,Bengaluru,Wellness,Omega 3,2,1965.49,408.65
+ORD1001406,2026-04-21,BLR,Wellness,Herbal Supplement,3,3717.9,926.47
+ORD1001407,2026-04-29,Bengaluru,Wellness,Protein Powder,4,4343.0,1133.64
+ORD1001408,2026-04-17,BLR,Wellness,Multivitamin,3,4075.8,1021.6
+ORD1001409,2026-04-15,Bengaluru,Wellness,Omega 3,1,937.66,132.02
+ORD1001410,2026-04-06,BLR,Wellness,Herbal Supplement,2,1938.17,417.78
+ORD1001411,2026-04-09,Bengaluru,Wellness,Protein Powder,1,1514.21,153.22
+ORD1001412,2026-04-08,BLR,Wellness,Multivitamin,3,3755.88,940.2
+ORD1001413,2026-04-25,Bengaluru,Wellness,Omega 3,1,1668.8,440.79
+ORD1001414,2026-04-01,BLR,Wellness,Herbal Supplement,1,989.86,252.39
+ORD1001415,2026-04-14,Bengaluru,Wellness,Protein Powder,1,1403.58,247.25
+ORD1001416,2026-04-09,BLR,Wellness,Multivitamin,2,2865.82,500.62
+ORD1001417,2026-04-14,Bengaluru,Wellness,Omega 3,3,3212.3,392.06
+ORD1001418,2026-04-19,BLR,Wellness,Herbal Supplement,1,898.91,167.72
+ORD1001419,2026-04-27,Bengaluru,Wellness,Protein Powder,3,4075.17,603.38
+ORD1001420,2026-04-21,BLR,Wellness,Multivitamin,3,4155.3,1006.05
+ORD1001421,2026-04-03,Bengaluru,Wellness,Omega 3,1,1196.83,294.72
+ORD1001422,2026-04-09,BLR,Wellness,Herbal Supplement,3,3157.24,472.9
+ORD1001423,2026-04-28,Bengaluru,Wellness,Protein Powder,4,4402.36,843.69
+ORD1001424,2026-04-02,BLR,Wellness,Multivitamin,3,3354.96,809.36
+ORD1001425,2026-04-25,Bengaluru,Wellness,Omega 3,3,3767.64,696.99
+ORD1001426,2026-04-09,BLR,Wellness,Herbal Supplement,3,3726.07,302.23
+ORD1001427,2026-04-13,Bengaluru,Wellness,Protein Powder,4,4265.4,903.07
+ORD1001428,2026-04-26,BLR,Wellness,Multivitamin,1,1137.29,125.91
+ORD1001429,2026-04-08,Bengaluru,Wellness,Omega 3,3,3481.63,727.54
+ORD1001430,2026-04-05,BLR,Wellness,Herbal Supplement,1,1726.88,205.98
+ORD1001431,2026-04-06,Bengaluru,Wellness,Protein Powder,3,4054.59,545.09
+ORD1001432,2026-04-21,BLR,Wellness,Multivitamin,1,1068.26,199.51
+ORD1001433,2026-04-01,Bengaluru,Wellness,Omega 3,2,1816.44,409.66
+ORD1001434,2026-04-15,BLR,Wellness,Herbal Supplement,1,1750.44,294.41
+ORD1001435,2026-04-26,Bengaluru,Wellness,Protein Powder,4,4230.89,846.44
+ORD1001436,2026-04-15,BLR,Wellness,Multivitamin,2,2227.3,521.45
+ORD1001437,2026-04-17,Bengaluru,Wellness,Omega 3,3,3562.36,
+ORD1001438,2026-04-30,BLR,Wellness,Herbal Supplement,2,2774.04,230.24
+ORD1001439,2026-04-01,Bengaluru,Wellness,Protein Powder,1,745.0,92.9
+ORD1001440,2026-04-23,BLR,Wellness,Multivitamin,4,4346.28,493.51
+ORD1001441,2026-04-26,Bengaluru,Wellness,Omega 3,2,2695.31,409.8
+ORD1001442,2026-04-20,BLR,Wellness,Herbal Supplement,2,2909.91,260.14
+ORD1001443,2026-04-11,Bengaluru,Wellness,Protein Powder,3,3882.79,1011.37
+ORD1001444,2026-04-06,BLR,Wellness,Multivitamin,3,3096.87,422.83
+ORD1001445,2026-04-23,Bengaluru,Wellness,Omega 3,1,1775.76,454.12
+ORD1001446,2026-04-06,BLR,Wellness,Herbal Supplement,3,3168.16,481.46
+ORD1001447,2026-04-12,Bengaluru,Wellness,Protein Powder,2,2618.41,416.5
+ORD1001448,2026-04-23,BLR,Wellness,Multivitamin,2,1923.11,200.06
+ORD1001449,2026-04-28,Bengaluru,Wellness,Omega 3,4,4297.91,731.81
+ORD1001450,2026-04-03,BLR,Wellness,Herbal Supplement,3,3805.0,754.76
+ORD1001451,2026-04-16,Bengaluru,Wellness,Protein Powder,3,3953.84,773.53
+ORD1001452,2026-04-05,BLR,Personal Care,Face Wash,4,4858.36,917.44
+ORD1001453,2026-04-06,Bengaluru,Personal Care,Moisturizer,3,4147.0,1063.66
+ORD1001454,2026-04-18,BLR,Personal Care,Shampoo,3,3511.75,462.45
+ORD1001455,2026-04-27,Bengaluru,,Sunscreen,4,4700.86,750.57
+ORD1001456,2026-04-13,BLR,Personal Care,Face Wash,3,3566.46,661.05
+ORD1001457,2026-04-10,Bengaluru,Baby Care,Baby Lotion,1,1545.33,258.59
+ORD1001458,2026-04-13,BLR,Baby Care,Diaper Pack,1,1755.97,152.21
+ORD1001459,2026-04-21,Bengaluru,Baby Care,Baby Wipes,2,2203.11,245.77
+ORD1001460,2026-04-08,BLR,Baby Care,Feeding Bottle,2,2120.58,273.74
+ORD1001461,2026-04-16,Bengaluru,Baby Care,Baby Lotion,2,2261.89,261.1
+ORD1001462,2026-04-03,BLR,Baby Care,Diaper Pack,2,2542.28,499.33
+ORD1001463,2026-04-28,Bengaluru,Baby Care,Baby Wipes,3,3460.3,878.4
+ORD1001464,2026-04-20,BLR,Baby Care,Feeding Bottle,2,1842.31,169.03
+ORD1001465,2026-04-04,Bengaluru,Baby Care,Baby Lotion,3,3062.4,835.57
+ORD1001466,2026-04-10,BLR,Baby Care,Diaper Pack,1,1759.58,308.91
+ORD1001467,2026-04-16,Bengaluru,Baby Care,Baby Wipes,2,2585.85,378.31
+ORD1001468,2026-04-10,BLR,Baby Care,Feeding Bottle,3,4163.79,888.25
+ORD1001469,2026-04-10,Bengaluru,Baby Care,Baby Lotion,1,1777.97,
+ORD1001470,2026-04-14,BLR,Baby Care,Diaper Pack,2,1943.02,368.33
+ORD1001471,2026-04-05,Bengaluru,Baby Care,Baby Wipes,1,741.98,115.98
+ORD1001472,2026-04-28,BLR,Baby Care,Feeding Bottle,1,940.79,105.47
+ORD1001473,2026-04-01,Bengaluru,Baby Care,Baby Lotion,3,4018.32,1078.52
+ORD1001474,2026-04-09,BLR,Baby Care,Diaper Pack,1,1518.5,202.82
+ORD1001475,2026-04-09,Bengaluru,Baby Care,Baby Wipes,2,2422.15,323.94
+ORD1001476,2026-04-10,BLR,Devices,Thermometer,4,4439.86,1044.7
+ORD1001477,2026-05-04,Bengaluru,Prescription Medicines,Antibiotic A,4,4220.27,357.37
+ORD1001478,2026-05-16,BLR,Prescription Medicines,Diabetes Tablet,3,3200.52,415.0
+ORD1001479,2026-05-14,Bengaluru,Prescription Medicines,BP Tablet,2,2516.43,565.08
+ORD1001480,2026-05-31,BLR,Prescription Medicines,Thyroid Tablet,1,1003.43,246.16
+ORD1001481,2026-05-24,Bengaluru,Prescription Medicines,Antibiotic A,3,3491.57,
+ORD1001482,2026-05-27,BLR,Prescription Medicines,Diabetes Tablet,4,4548.05,870.41
+ORD1001483,2026-05-15,Bengaluru,Prescription Medicines,BP Tablet,1,1389.26,334.88
+ORD1001484,2026-05-14,BLR,Prescription Medicines,Thyroid Tablet,3,3391.27,815.35
+ORD1001485,2026-05-22,Bengaluru,Prescription Medicines,Antibiotic A,3,3769.9,329.07
+ORD1001486,2026-05-24,BLR,Prescription Medicines,Diabetes Tablet,1,878.98,222.65
+ORD1001487,2026-05-10,Bengaluru,Prescription Medicines,BP Tablet,3,3139.96,293.88
+ORD1001488,2026-05-31,BLR,Prescription Medicines,Thyroid Tablet,3,3073.13,623.84
+ORD1001489,2026-05-13,Bengaluru,Prescription Medicines,Antibiotic A,3,3967.1,749.18
+ORD1001490,2026-05-13,BLR,Prescription Medicines,Diabetes Tablet,3,3393.38,275.54
+ORD1001491,2026-05-12,Bengaluru,,BP Tablet,3,3810.89,462.91
+ORD1001492,2026-05-11,BLR,Prescription Medicines,Thyroid Tablet,2,2211.61,455.75
+ORD1001493,2026-05-09,Bengaluru,Prescription Medicines,Antibiotic A,1,967.71,204.97
+ORD1001494,2026-05-03,BLR,Wellness,Protein Powder,1,829.74,147.69
+ORD1001495,2026-05-03,Bengaluru,Wellness,Multivitamin,1,788.25,68.5
+ORD1001496,2026-05-17,BLR,Wellness,Omega 3,4,4344.41,818.36
+ORD1001497,2026-05-12,Bengaluru,Wellness,Herbal Supplement,3,3602.56,
+ORD1001498,2026-05-17,BLR,Wellness,Protein Powder,3,3367.59,489.6
+ORD1001499,2026-05-13,Bengaluru,Wellness,Multivitamin,2,1982.95,397.59
+ORD1001500,2026-05-04,BLR,Wellness,Omega 3,2,1881.6,169.17
+ORD1001501,2026-05-30,Bengaluru,Wellness,Herbal Supplement,2,2201.58,194.88
+ORD1001502,2026-05-12,BLR,Wellness,Protein Powder,3,3672.28,
+ORD1001503,2026-05-09,Bengaluru,Wellness,Multivitamin,3,4027.36,1025.47
+ORD1001504,2026-05-26,BLR,Wellness,Omega 3,1,1777.22,255.4
+ORD1001505,2026-05-28,Bengaluru,Wellness,Herbal Supplement,2,2063.97,345.34
+ORD1001506,2026-05-25,BLR,Wellness,Protein Powder,3,3109.57,377.91
+ORD1001507,2026-05-10,Bengaluru,Wellness,Multivitamin,2,2669.76,703.9
+ORD1001508,2026-05-18,BLR,Wellness,Omega 3,1,1016.68,189.05
+ORD1001509,2026-05-14,Bengaluru,Wellness,Herbal Supplement,2,2581.37,678.04
+ORD1001510,2026-05-22,BLR,Wellness,Protein Powder,4,4900.49,692.96
+ORD1001511,2026-05-01,Bengaluru,,Multivitamin,4,4296.22,585.95
+ORD1001512,2026-05-03,BLR,Wellness,Omega 3,2,2599.69,726.07
+ORD1001513,2026-05-18,Bengaluru,Wellness,Herbal Supplement,2,1807.06,
+ORD1001514,2026-05-18,BLR,Wellness,Protein Powder,4,4658.55,1189.09
+ORD1001515,2026-05-26,Bengaluru,Wellness,Multivitamin,1,1398.39,121.41
+ORD1001516,2026-05-22,BLR,Wellness,Omega 3,2,2963.11,797.37
+ORD1001517,2026-05-20,Bengaluru,Wellness,Herbal Supplement,4,4377.94,1120.86
+ORD1001518,2026-05-06,BLR,Wellness,Protein Powder,2,2315.2,635.03
+ORD1001519,2026-05-07,Bengaluru,Wellness,Multivitamin,4,4699.08,1010.07
+ORD1001520,2026-05-11,BLR,Wellness,Omega 3,1,1495.29,337.19
+ORD1001521,2026-05-09,Bengaluru,Wellness,Herbal Supplement,2,2787.26,368.87
+ORD1001522,2026-05-20,BLR,Wellness,Protein Powder,2,2061.18,198.29
+ORD1001523,2026-05-02,Bengaluru,Wellness,Multivitamin,4,4905.46,1149.65
+ORD1001524,2026-05-29,BLR,Wellness,Omega 3,2,2949.87,790.39
+ORD1001525,2026-05-08,Bengaluru,Wellness,Herbal Supplement,2,2683.19,427.74
+ORD1001526,2026-05-12,BLR,Personal Care,Face Wash,2,1897.67,370.05
+ORD1001527,2026-05-08,Bengaluru,Personal Care,Moisturizer,1,1762.36,434.73
+ORD1001528,2026-05-25,BLR,Personal Care,Shampoo,1,1043.71,133.39
+ORD1001529,2026-05-07,Bengaluru,Personal Care,Sunscreen,4,5075.04,770.69
+ORD1001530,2026-05-18,BLR,Personal Care,Face Wash,5,6306.18,870.63
+ORD1001531,2026-05-08,Bengaluru,Personal Care,Moisturizer,3,3506.43,803.05
+ORD1001532,2026-05-21,BLR,Personal Care,Shampoo,2,1823.26,
+ORD1001533,2026-05-24,Bengaluru,Baby Care,Baby Lotion,3,3642.15,781.25
+ORD1001534,2026-05-29,BLR,Baby Care,Diaper Pack,1,1795.6,386.91
+ORD1001535,2026-05-04,Bengaluru,Baby Care,Baby Wipes,7,8241.01,2223.46
+ORD1001536,2026-05-08,BLR,Baby Care,Feeding Bottle,7,8163.63,1286.43
+ORD1001537,2026-05-28,Bengaluru,Baby Care,Baby Lotion,5,5984.53,616.66
+ORD1001538,2026-05-18,BLR,Baby Care,Diaper Pack,4,4949.26,990.72
+ORD1001539,2026-05-10,Bengaluru,Baby Care,Baby Wipes,1,1631.47,189.58
+ORD1001540,2026-05-21,BLR,Baby Care,Feeding Bottle,5,6345.27,799.93
+ORD1001541,2026-05-17,Bengaluru,Devices,Thermometer,3,4087.64,703.33
+ORD1001542,2026-05-29,BLR,Devices,BP Monitor,4,4439.63,563.75
+ORD1001543,2026-05-02,Bengaluru,Devices,Glucometer,1,1796.26,294.21
+ORD1001544,2026-05-10,BLR,Devices,Oximeter,3,4193.59,924.45
+ORD1001545,2026-05-22,Bengaluru,Devices,Thermometer,3,3582.91,847.61
+ORD1001546,2026-05-27,BLR,Devices,BP Monitor,2,1883.12,189.8
+ORD1001547,2026-05-11,Bengaluru,Devices,Glucometer,4,4775.78,901.4
+ORD1001548,2026-05-31,BLR,Devices,Oximeter,1,947.4,99.32
+ORD1001549,2026-05-22,Bengaluru,Devices,Thermometer,4,4999.7,1132.08
+ORD1001550,2026-05-18,BLR,Devices,BP Monitor,2,2651.31,727.88
+ORD1001551,2026-05-02,Bengaluru,Devices,Glucometer,2,2936.44,265.88
+ORD1001552,2026-05-23,BLR,Devices,Oximeter,1,1756.18,262.39
+ORD1001553,2026-05-30,Bengaluru,Devices,Thermometer,3,3972.99,652.32
+ORD1001554,2026-05-29,BLR,Devices,BP Monitor,2,2422.88,567.07
+ORD1001555,2026-06-17,Bengaluru,OTC Medicines,Paracetamol,3,3274.09,541.38
+ORD1001556,2026-06-21,BLR,Prescription Medicines,Antibiotic A,2,1916.24,225.91
+ORD1001557,2026-06-09,Bengaluru,Prescription Medicines,Diabetes Tablet,2,2394.43,381.98
+ORD1001558,2026-06-09,BLR,Wellness,Protein Powder,2,2406.79,497.56
+ORD1001559,2026-06-08,Bengaluru,Wellness,Multivitamin,3,3449.9,662.2
+ORD1001560,2026-06-27,BLR,Wellness,Omega 3,5,5651.3,1222.42
+ORD1001561,2026-06-28,Bengaluru,Wellness,Herbal Supplement,3,4048.58,646.65
+ORD1001562,2026-06-05,BLR,Wellness,Protein Powder,1,1374.9,368.57
+ORD1001563,2026-06-28,Bengaluru,Wellness,Multivitamin,3,3392.79,883.9
+ORD1001564,2026-06-09,BLR,Wellness,Omega 3,1,866.88,123.02
+ORD1001565,2026-06-11,Bengaluru,Wellness,Herbal Supplement,4,4852.54,658.46
+ORD1001566,2026-06-17,BLR,,Protein Powder,1,1087.61,195.81
+ORD1001567,2026-06-21,Bengaluru,Wellness,Multivitamin,5,5805.14,586.84
+ORD1001568,2026-06-26,BLR,Wellness,Omega 3,5,5650.8,584.31
+ORD1001569,2026-06-29,Bengaluru,Wellness,Herbal Supplement,3,3559.89,772.55
+ORD1001570,2026-06-22,BLR,Wellness,Protein Powder,4,4956.63,555.71
+ORD1001571,2026-06-12,Bengaluru,Personal Care,Face Wash,1,943.31,249.3
+ORD1001572,2026-06-25,BLR,Personal Care,Moisturizer,3,4122.35,858.75
+ORD1001573,2026-06-18,Bengaluru,Personal Care,Shampoo,1,1513.07,195.27
+ORD1001574,2026-06-14,BLR,Personal Care,Sunscreen,2,1926.25,197.97
+ORD1001575,2026-06-18,Bengaluru,Personal Care,Face Wash,4,4577.24,1007.32
+ORD1001576,2026-06-18,BLR,Personal Care,Moisturizer,1,1794.92,414.91
+ORD1001577,2026-06-03,Bengaluru,Personal Care,Shampoo,4,4280.25,727.92
+ORD1001578,2026-06-10,BLR,Personal Care,Sunscreen,1,1296.21,256.52
+ORD1001579,2026-06-10,Bengaluru,Personal Care,Face Wash,3,3025.49,377.91
+ORD1001580,2026-06-04,BLR,Personal Care,Moisturizer,3,3266.48,419.66
+ORD1001581,2026-06-25,Bengaluru,Personal Care,Shampoo,4,5240.25,794.23
+ORD1001582,2026-06-13,BLR,Personal Care,Sunscreen,1,1379.54,226.49
+ORD1001583,2026-06-22,Bengaluru,Personal Care,Face Wash,5,5710.62,539.94
+ORD1001584,2026-06-13,BLR,Personal Care,Moisturizer,5,5638.55,1272.42
+ORD1001585,2026-06-20,Bengaluru,Personal Care,Shampoo,2,2460.17,417.18
+ORD1001586,2026-06-24,BLR,Personal Care,Sunscreen,2,2746.28,359.07
+ORD1001587,2026-06-16,Bengaluru,Personal Care,Face Wash,5,6073.8,647.1
+ORD1001588,2026-06-10,BLR,Personal Care,Moisturizer,4,4479.14,745.89
+ORD1001589,2026-06-12,Bengaluru,Personal Care,Shampoo,4,5321.4,685.24
+ORD1001590,2026-06-29,BLR,Personal Care,Sunscreen,3,3405.78,820.71
+ORD1001591,2026-06-15,Bengaluru,Personal Care,Face Wash,3,3070.3,806.21
+ORD1001592,2026-06-25,BLR,Personal Care,Moisturizer,3,3065.5,785.4
+ORD1001593,2026-06-30,Bengaluru,Personal Care,Shampoo,4,4334.07,623.04
+ORD1001594,2026-06-18,BLR,Baby Care,Baby Lotion,5,6474.17,
+ORD1001595,2026-06-02,Bengaluru,Baby Care,Diaper Pack,3,3420.46,739.94
+ORD1001596,2026-06-17,BLR,Baby Care,Baby Wipes,4,4807.63,857.62
+ORD1001597,2026-06-11,Bengaluru,Baby Care,Feeding Bottle,1,1610.51,445.42
+ORD1001598,2026-06-25,BLR,Devices,Thermometer,3,3744.98,1005.07
+ORD1001599,2026-06-07,Bengaluru,Devices,BP Monitor,2,2219.02,513.09
+ORD1001600,2026-06-15,BLR,Devices,Glucometer,2,1990.17,551.48
+ORD1001601,2026-06-10,Bengaluru,Devices,Oximeter,2,2100.29,540.22
+ORD1001602,2026-06-15,BLR,Devices,Thermometer,2,2038.41,564.66
+ORD1001603,2026-06-06,Bengaluru,Devices,BP Monitor,2,2210.65,601.85
+ORD1001604,2026-06-10,BLR,Devices,Glucometer,1,1302.38,132.13
+ORD1001605,2026-06-16,Bengaluru,Devices,Oximeter,2,2648.63,270.03
+ORD1001606,2026-06-28,BLR,Devices,Thermometer,1,1469.1,394.46
+ORD1001607,2026-06-19,Bengaluru,Devices,BP Monitor,4,4280.49,707.09
+ORD1001608,2026-06-26,BLR,Devices,Glucometer,3,3622.13,480.4
+ORD1001609,2026-06-02,Bengaluru,Devices,Oximeter,3,3690.64,337.59
+ORD1001610,2026-06-08,BLR,Devices,Thermometer,1,986.38,149.8
+ORD1001611,2026-06-30,Bengaluru,Devices,BP Monitor,3,4067.63,673.78
+ORD1001612,2026-06-11,BLR,Devices,Glucometer,1,1304.95,198.53
+ORD1001613,2026-06-16,Bengaluru,Devices,Oximeter,3,4195.48,
+ORD1001614,2026-06-09,BLR,Devices,Thermometer,3,3572.71,397.04
+ORD1001615,2026-06-27,Bengaluru,Devices,BP Monitor,2,2881.9,
+ORD1001616,2026-06-10,BLR,Devices,Glucometer,3,3739.81,533.44
+ORD1001617,2026-06-14,Bengaluru,Devices,Oximeter,3,3754.24,
+ORD1001618,2026-06-10,BLR,Devices,Thermometer,3,3712.67,681.6
+ORD1001619,2026-06-20,Bengaluru,Devices,BP Monitor,3,3947.9,433.0
+ORD1001620,2026-06-06,BLR,Devices,Glucometer,2,2653.27,419.85
+ORD1001621,2026-06-23,Bengaluru,Devices,Oximeter,2,1828.06,190.34
+ORD1001622,2026-06-17,BLR,Devices,Thermometer,3,3859.66,880.59
+ORD1001623,2026-06-09,Bengaluru,Devices,BP Monitor,2,2209.93,392.18
+ORD1001624,2026-06-08,BLR,Devices,Glucometer,1,1135.68,126.0
+ORD1001625,2026-06-15,Bengaluru,Devices,Oximeter,1,1224.37,206.78
+ORD1001626,2026-06-18,BLR,Devices,Thermometer,1,849.13,202.25
+ORD1001627,2026-06-13,Bengaluru,Devices,BP Monitor,2,2768.3,233.69
+ORD1001628,2026-06-26,BLR,Devices,Glucometer,3,3118.51,374.8
+ORD1001629,2026-06-20,Bengaluru,Devices,Oximeter,3,3663.7,389.56
+ORD1001630,2026-06-10,BLR,Devices,Thermometer,2,2855.09,517.75
+ORD1001631,2026-06-26,Bengaluru,Devices,BP Monitor,1,1192.43,163.08
+ORD1001632,2026-06-14,BLR,,Glucometer,3,3489.03,393.3
+ORD1001633,2026-04-30,Vijayawada,OTC Medicines,Paracetamol,1,1783.95,289.27
+ORD1001634,2026-04-24,Vijayawada,OTC Medicines,Vitamin C,2,2163.97,250.93
+ORD1001635,2026-04-16,Vijayawada,OTC Medicines,Cough Syrup,1,611.68,145.16
+ORD1001636,2026-04-07,Vijayawada,Prescription Medicines,Antibiotic A,4,4466.27,556.8
+ORD1001637,2026-04-19,Vijayawada,Prescription Medicines,Diabetes Tablet,1,1588.54,311.16
+ORD1001638,2026-04-28,Vijayawada,Prescription Medicines,BP Tablet,2,1938.77,533.42
+ORD1001639,2026-04-26,Vijayawada,Prescription Medicines,Thyroid Tablet,1,1036.2,104.76
+ORD1001640,2026-04-21,Vijayawada,Prescription Medicines,Antibiotic A,2,1894.64,239.24
+ORD1001641,2026-04-02,Vijayawada,Prescription Medicines,Diabetes Tablet,3,3614.18,300.16
+ORD1001642,2026-04-15,Vijayawada,Prescription Medicines,BP Tablet,2,2686.75,598.1
+ORD1001643,2026-04-13,Vijayawada,Prescription Medicines,Thyroid Tablet,3,3583.39,692.98
+ORD1001644,2026-04-23,Vijayawada,Prescription Medicines,Antibiotic A,1,1615.79,155.54
+ORD1001645,2026-04-14,Vijayawada,Prescription Medicines,Diabetes Tablet,1,718.02,80.27
+ORD1001646,2026-04-30,Vijayawada,Prescription Medicines,BP Tablet,4,4619.84,1022.25
+ORD1001647,2026-04-18,Vijayawada,Prescription Medicines,Thyroid Tablet,1,914.44,205.17
+ORD1001648,2026-04-21,Vijayawada,Prescription Medicines,Antibiotic A,4,4376.66,429.78
+ORD1001649,2026-04-18,Vijayawada,Prescription Medicines,Diabetes Tablet,1,1317.76,338.57
+ORD1001650,2026-04-21,Vijayawada,Prescription Medicines,BP Tablet,3,3340.73,537.89
+ORD1001651,2026-04-13,Vijayawada,Prescription Medicines,Thyroid Tablet,3,4128.47,683.59
+ORD1001652,2026-04-22,Vijayawada,Prescription Medicines,Antibiotic A,2,2708.87,243.18
+ORD1001653,2026-04-09,Vijayawada,Prescription Medicines,Diabetes Tablet,3,3552.94,976.12
+ORD1001654,2026-04-27,Vijayawada,Prescription Medicines,BP Tablet,4,4617.38,1055.73
+ORD1001655,2026-04-17,Vijayawada,Prescription Medicines,Thyroid Tablet,2,2029.87,
+ORD1001656,2026-04-27,Vijayawada,Prescription Medicines,Antibiotic A,4,4367.8,857.62
+ORD1001657,2026-04-10,Vijayawada,Prescription Medicines,Diabetes Tablet,4,4416.0,594.08
+ORD1001658,2026-04-05,Vijayawada,Prescription Medicines,BP Tablet,1,1341.77,291.44
+ORD1001659,2026-04-29,Vijayawada,Prescription Medicines,Thyroid Tablet,2,2008.39,201.55
+ORD1001660,2026-04-26,Vijayawada,Prescription Medicines,Antibiotic A,2,1938.73,516.39
+ORD1001661,2026-04-09,Vijayawada,Prescription Medicines,Diabetes Tablet,4,4296.05,354.99
+ORD1001662,2026-04-03,Vijayawada,Prescription Medicines,BP Tablet,3,3140.45,851.05
+ORD1001663,2026-04-24,Vijayawada,Prescription Medicines,Thyroid Tablet,1,932.87,85.49
+ORD1001664,2026-04-30,Vijayawada,Prescription Medicines,Antibiotic A,1,1448.78,156.67
+ORD1001665,2026-04-16,Vijayawada,Prescription Medicines,Diabetes Tablet,1,1080.84,86.51
+ORD1001666,2026-04-28,Vijayawada,Prescription Medicines,BP Tablet,3,3668.27,945.24
+ORD1001667,2026-04-28,Vijayawada,Prescription Medicines,Thyroid Tablet,3,3429.68,634.37
+ORD1001668,2026-04-09,Vijayawada,Prescription Medicines,Antibiotic A,1,1016.42,241.1
+ORD1001669,2026-04-29,Vijayawada,Prescription Medicines,Diabetes Tablet,1,823.67,120.7
+ORD1001670,2026-04-28,Vijayawada,Prescription Medicines,BP Tablet,2,2742.14,667.83
+ORD1001671,2026-04-23,Vijayawada,Prescription Medicines,Thyroid Tablet,4,4276.07,949.24
+ORD1001672,2026-04-11,Vijayawada,Prescription Medicines,Antibiotic A,2,1980.15,185.56
+ORD1001673,2026-04-28,Vijayawada,Personal Care,Face Wash,1,1605.46,426.54
+ORD1001674,2026-04-07,Vijayawada,Personal Care,Moisturizer,4,4578.52,677.2
+ORD1001675,2026-04-16,Vijayawada,Personal Care,Shampoo,2,2980.4,489.6
+ORD1001676,2026-04-24,Vijayawada,Personal Care,Sunscreen,1,1234.76,227.41
+ORD1001677,2026-04-22,Vijayawada,Personal Care,Face Wash,2,2992.48,465.51
+ORD1001678,2026-04-19,Vijayawada,Personal Care,Moisturizer,2,2169.77,408.18
+ORD1001679,2026-04-12,Vijayawada,Personal Care,Shampoo,4,4938.03,413.83
+ORD1001680,2026-04-19,Vijayawada,Personal Care,Sunscreen,3,3123.96,357.24
+ORD1001681,2026-04-02,Vijayawada,Personal Care,Face Wash,1,777.15,133.06
+ORD1001682,2026-04-27,Vijayawada,Personal Care,Moisturizer,1,873.4,84.31
+ORD1001683,2026-04-22,Vijayawada,Personal Care,Shampoo,3,3012.08,716.84
+ORD1001684,2026-04-14,Vijayawada,Personal Care,Sunscreen,1,1169.77,309.99
+ORD1001685,2026-04-11,Vijayawada,Personal Care,Face Wash,2,2288.13,218.57
+ORD1001686,2026-04-22,Vijayawada,Personal Care,Moisturizer,4,4847.74,904.97
+ORD1001687,2026-04-20,Vijayawada,Personal Care,Shampoo,2,2846.22,655.99
+ORD1001688,2026-04-14,Vijayawada,Personal Care,Sunscreen,3,3452.54,285.74
+ORD1001689,2026-04-07,Vijayawada,Personal Care,Face Wash,2,2632.4,585.98
+ORD1001690,2026-04-04,Vijayawada,Personal Care,Moisturizer,3,4089.44,763.34
+ORD1001691,2026-04-20,Vijayawada,Personal Care,Shampoo,1,1050.95,166.66
+ORD1001692,2026-04-04,Vijayawada,Personal Care,Sunscreen,1,1510.41,309.13
+ORD1001693,2026-04-14,Vijayawada,Personal Care,Face Wash,3,3128.02,267.0
+ORD1001694,2026-04-25,Vijayawada,Personal Care,Moisturizer,3,3445.49,584.37
+ORD1001695,2026-04-13,Vijayawada,Personal Care,Shampoo,4,4301.5,771.58
+ORD1001696,2026-04-12,Vijayawada,Personal Care,Sunscreen,1,1597.62,342.68
+ORD1001697,2026-04-30,Vijayawada,Personal Care,Face Wash,2,2400.48,192.94
+ORD1001698,2026-04-04,Vijayawada,Personal Care,Moisturizer,2,1969.1,458.97
+ORD1001699,2026-04-22,Vijayawada,Personal Care,Shampoo,1,1740.8,372.54
+ORD1001700,2026-04-06,Vijayawada,Personal Care,Sunscreen,2,2566.72,427.67
+ORD1001701,2026-04-15,Vijayawada,Personal Care,Face Wash,3,3875.95,938.35
+ORD1001702,2026-04-21,Vijayawada,Personal Care,Moisturizer,1,1217.3,219.92
+ORD1001703,2026-04-29,Vijayawada,Personal Care,Shampoo,3,4113.69,683.41
+ORD1001704,2026-04-20,Vijayawada,Baby Care,Baby Lotion,1,880.22,76.59
+ORD1001705,2026-04-21,Vijayawada,Baby Care,Diaper Pack,2,2894.58,722.72
+ORD1001706,2026-04-21,Vijayawada,Baby Care,Baby Wipes,2,2863.72,341.94
+ORD1001707,2026-04-22,Vijayawada,Baby Care,Feeding Bottle,1,1391.48,377.79
+ORD1001708,2026-04-07,Vijayawada,Baby Care,Baby Lotion,2,2167.02,476.42
+ORD1001709,2026-04-25,Vijayawada,Baby Care,Diaper Pack,1,1506.35,159.18
+ORD1001710,2026-04-07,Vijayawada,Devices,Thermometer,2,2273.62,239.79
+ORD1001711,2026-05-16,Vijayawada,OTC Medicines,Paracetamol,2,2446.19,210.54
+ORD1001712,2026-05-20,Vijayawada,OTC Medicines,Vitamin C,1,1315.11,285.37
+ORD1001713,2026-05-08,Vijayawada,OTC Medicines,Cough Syrup,3,3261.06,262.66
+ORD1001714,2026-05-02,Vijayawada,OTC Medicines,Antacid,2,2044.27,380.88
+ORD1001715,2026-05-26,Vijayawada,,Paracetamol,4,4485.32,1220.26
+ORD1001716,2026-05-15,Vijayawada,OTC Medicines,Vitamin C,4,4866.73,926.84
+ORD1001717,2026-05-09,Vijayawada,OTC Medicines,Cough Syrup,2,2598.01,394.07
+ORD1001718,2026-05-17,Vijayawada,OTC Medicines,Antacid,4,4417.62,579.66
+ORD1001719,2026-05-26,Vijayawada,OTC Medicines,Paracetamol,3,3860.75,476.56
+ORD1001720,2026-05-08,Vijayawada,OTC Medicines,Vitamin C,4,4876.34,1220.6
+ORD1001721,2026-05-26,Vijayawada,OTC Medicines,Cough Syrup,2,2058.25,168.95
+ORD1001722,2026-05-11,Vijayawada,,Antacid,1,1527.51,343.57
+ORD1001723,2026-05-09,Vijayawada,Prescription Medicines,Antibiotic A,3,3561.87,645.16
+ORD1001724,2026-05-29,Vijayawada,Wellness,Protein Powder,2,2532.36,447.87
+ORD1001725,2026-05-31,Vijayawada,Wellness,Multivitamin,1,1150.74,104.92
+ORD1001726,2026-05-06,Vijayawada,Wellness,Omega 3,2,2211.54,241.42
+ORD1001727,2026-05-10,Vijayawada,Wellness,Herbal Supplement,1,1683.24,464.25
+ORD1001728,2026-05-24,Vijayawada,Wellness,Protein Powder,2,2441.6,625.02
+ORD1001729,2026-05-27,Vijayawada,Wellness,Multivitamin,4,4652.12,
+ORD1001730,2026-05-02,Vijayawada,Wellness,Omega 3,2,2117.95,305.98
+ORD1001731,2026-05-13,Vijayawada,Wellness,Herbal Supplement,4,4285.13,382.91
+ORD1001732,2026-05-06,Vijayawada,Wellness,Protein Powder,3,4147.42,397.71
+ORD1001733,2026-05-14,Vijayawada,Wellness,Multivitamin,2,1847.81,155.8
+ORD1001734,2026-05-15,Vijayawada,Wellness,Omega 3,1,794.12,125.19
+ORD1001735,2026-05-16,Vijayawada,Wellness,Herbal Supplement,2,2402.26,303.39
+ORD1001736,2026-05-27,Vijayawada,Wellness,Protein Powder,2,1927.35,459.45
+ORD1001737,2026-05-01,Vijayawada,Wellness,Multivitamin,1,1256.56,216.92
+ORD1001738,2026-05-06,Vijayawada,Wellness,Omega 3,4,4236.47,575.08
+ORD1001739,2026-05-06,Vijayawada,Wellness,Herbal Supplement,2,2271.59,224.0
+ORD1001740,2026-05-02,Vijayawada,Wellness,Protein Powder,4,4223.66,351.09
+ORD1001741,2026-05-02,Vijayawada,Wellness,Multivitamin,1,1005.32,274.33
+ORD1001742,2026-05-27,Vijayawada,Wellness,Omega 3,1,924.92,170.21
+ORD1001743,2026-05-05,Vijayawada,,Herbal Supplement,1,1393.02,119.24
+ORD1001744,2026-05-01,Vijayawada,Wellness,Protein Powder,2,2427.93,516.95
+ORD1001745,2026-05-25,Vijayawada,Wellness,Multivitamin,4,4425.09,1228.12
+ORD1001746,2026-05-03,Vijayawada,Wellness,Omega 3,2,2577.3,613.25
+ORD1001747,2026-05-17,Vijayawada,Personal Care,Face Wash,2,2393.3,236.58
+ORD1001748,2026-05-25,Vijayawada,Personal Care,Moisturizer,3,3955.57,696.96
+ORD1001749,2026-05-15,Vijayawada,,Shampoo,1,1549.25,318.37
+ORD1001750,2026-05-04,Vijayawada,Personal Care,Sunscreen,4,4441.08,880.86
+ORD1001751,2026-05-29,Vijayawada,Personal Care,Face Wash,2,2817.7,560.3
+ORD1001752,2026-05-26,Vijayawada,Personal Care,Moisturizer,2,2091.25,551.86
+ORD1001753,2026-05-11,Vijayawada,Baby Care,Baby Lotion,4,4955.73,682.67
+ORD1001754,2026-05-08,Vijayawada,Baby Care,Diaper Pack,1,1734.05,432.01
+ORD1001755,2026-05-17,Vijayawada,Baby Care,Baby Wipes,4,4564.95,842.27
+ORD1001756,2026-05-01,Vijayawada,Devices,Thermometer,1,1755.94,298.3
+ORD1001757,2026-05-27,Vijayawada,Devices,BP Monitor,3,4012.23,502.4
+ORD1001758,2026-05-17,Vijayawada,Devices,Glucometer,1,1757.04,488.6
+ORD1001759,2026-05-10,Vijayawada,Devices,Oximeter,1,1471.34,373.87
+ORD1001760,2026-05-22,Vijayawada,Devices,Thermometer,1,909.26,212.39
+ORD1001761,2026-05-07,Vijayawada,Devices,BP Monitor,1,1222.74,333.23
+ORD1001762,2026-05-02,Vijayawada,Devices,Glucometer,1,1636.41,185.41
+ORD1001763,2026-05-25,Vijayawada,Devices,Oximeter,3,3323.11,768.25
+ORD1001764,2026-05-04,Vijayawada,Devices,Thermometer,3,3178.83,446.73
+ORD1001765,2026-05-07,Vijayawada,Devices,BP Monitor,2,2132.85,183.69
+ORD1001766,2026-05-07,Vijayawada,Devices,Glucometer,2,1807.89,327.52
+ORD1001767,2026-05-13,Vijayawada,Devices,Oximeter,4,4663.44,1173.97
+ORD1001768,2026-05-06,Vijayawada,Devices,Thermometer,2,2743.16,251.23
+ORD1001769,2026-05-19,Vijayawada,Devices,BP Monitor,3,3501.85,487.54
+ORD1001770,2026-05-05,Vijayawada,Devices,Glucometer,3,3933.01,436.82
+ORD1001771,2026-05-02,Vijayawada,Devices,Oximeter,2,2838.31,649.15
+ORD1001772,2026-05-15,Vijayawada,Devices,Thermometer,3,3619.71,621.86
+ORD1001773,2026-05-17,Vijayawada,Devices,BP Monitor,3,3036.85,447.9
+ORD1001774,2026-05-01,Vijayawada,Devices,Glucometer,2,2963.2,
+ORD1001775,2026-05-13,Vijayawada,Devices,Oximeter,2,2860.03,331.24
+ORD1001776,2026-05-10,Vijayawada,Devices,Thermometer,4,4494.18,
+ORD1001777,2026-05-02,Vijayawada,,BP Monitor,3,3515.02,783.36
+ORD1001778,2026-05-08,Vijayawada,Devices,Glucometer,1,1205.47,281.86
+ORD1001779,2026-05-14,Vijayawada,Devices,Oximeter,3,4043.65,771.18
+ORD1001780,2026-05-19,Vijayawada,Devices,Thermometer,2,2839.49,453.55
+ORD1001781,2026-05-19,Vijayawada,Devices,BP Monitor,2,2545.51,219.36
+ORD1001782,2026-05-20,Vijayawada,Devices,Glucometer,4,4622.33,1234.15
+ORD1001783,2026-05-14,Vijayawada,Devices,Oximeter,1,1787.81,323.74
+ORD1001784,2026-05-20,Vijayawada,Devices,Thermometer,3,3592.32,326.95
+ORD1001785,2026-05-12,Vijayawada,Devices,BP Monitor,2,2730.95,694.6
+ORD1001786,2026-05-28,Vijayawada,Devices,Glucometer,3,3132.41,593.93
+ORD1001787,2026-05-16,Vijayawada,,Oximeter,2,2258.05,404.68
+ORD1001788,2026-05-31,Vijayawada,Devices,Thermometer,3,3108.17,786.41
+ORD1001789,2026-06-14,Vijayawada,OTC Medicines,Paracetamol,6,6820.31,1084.5
+ORD1001790,2026-06-14,Vijayawada,OTC Medicines,Vitamin C,4,4965.17,1057.19
+ORD1001791,2026-06-11,Vijayawada,Prescription Medicines,Antibiotic A,2,2288.46,422.22
+ORD1001792,2026-06-30,Vijayawada,Prescription Medicines,Diabetes Tablet,4,5002.05,629.82
+ORD1001793,2026-06-02,Vijayawada,Prescription Medicines,BP Tablet,1,956.35,169.63
+ORD1001794,2026-06-22,Vijayawada,Prescription Medicines,Thyroid Tablet,3,3193.6,558.41
+ORD1001795,2026-06-15,Vijayawada,Prescription Medicines,Antibiotic A,4,4955.34,871.1
+ORD1001796,2026-06-08,Vijayawada,Prescription Medicines,Diabetes Tablet,2,2928.41,463.66
+ORD1001797,2026-06-02,Vijayawada,Prescription Medicines,BP Tablet,2,1957.19,347.87
+ORD1001798,2026-06-29,Vijayawada,Prescription Medicines,Thyroid Tablet,2,2297.92,578.46
+ORD1001799,2026-06-23,Vijayawada,Wellness,Protein Powder,1,1030.44,245.57
+ORD1001800,2026-06-03,Vijayawada,Wellness,Multivitamin,1,1166.94,269.14
+ORD1001801,2026-06-10,Vijayawada,Wellness,Omega 3,3,3367.64,446.69
+ORD1001802,2026-06-13,Vijayawada,Wellness,Herbal Supplement,1,1665.69,405.91
+ORD1001803,2026-06-01,Vijayawada,Wellness,Protein Powder,4,4893.21,532.55
+ORD1001804,2026-06-26,Vijayawada,Wellness,Multivitamin,5,5426.79,1306.96
+ORD1001805,2026-06-20,Vijayawada,Wellness,Omega 3,2,2002.93,403.96
+ORD1001806,2026-06-18,Vijayawada,Wellness,Herbal Supplement,2,2011.99,547.74
+ORD1001807,2026-06-26,Vijayawada,Wellness,Protein Powder,1,969.5,196.99
+ORD1001808,2026-06-30,Vijayawada,Wellness,Multivitamin,3,3984.97,527.95
+ORD1001809,2026-06-18,Vijayawada,Wellness,Omega 3,4,4664.91,1140.11
+ORD1001810,2026-06-10,Vijayawada,Wellness,Herbal Supplement,3,4181.26,834.34
+ORD1001811,2026-06-20,Vijayawada,Wellness,Protein Powder,1,1643.07,172.1
+ORD1001812,2026-06-22,Vijayawada,Wellness,Multivitamin,4,4463.81,441.36
+ORD1001813,2026-06-09,Vijayawada,Wellness,Omega 3,4,4574.69,738.67
+ORD1001814,2026-06-19,Vijayawada,Wellness,Herbal Supplement,3,4097.26,1128.58
+ORD1001815,2026-06-05,Vijayawada,Wellness,Protein Powder,1,1242.37,227.7
+ORD1001816,2026-06-10,Vijayawada,Wellness,Multivitamin,4,5217.49,895.05
+ORD1001817,2026-06-03,Vijayawada,Wellness,Omega 3,3,3705.88,863.38
+ORD1001818,2026-06-16,Vijayawada,Wellness,Herbal Supplement,3,3843.37,972.38
+ORD1001819,2026-06-14,Vijayawada,Wellness,Protein Powder,1,1782.21,218.54
+ORD1001820,2026-06-10,Vijayawada,Wellness,Multivitamin,2,1878.26,405.46
+ORD1001821,2026-06-17,Vijayawada,Wellness,Omega 3,4,4686.48,582.06
+ORD1001822,2026-06-28,Vijayawada,Wellness,Herbal Supplement,4,5325.24,917.48
+ORD1001823,2026-06-26,Vijayawada,Wellness,Protein Powder,1,855.32,223.16
+ORD1001824,2026-06-08,Vijayawada,Wellness,Multivitamin,1,1500.01,337.15
+ORD1001825,2026-06-27,Vijayawada,Wellness,Omega 3,3,3860.94,410.74
+ORD1001826,2026-06-02,Vijayawada,Wellness,Herbal Supplement,1,1791.11,450.01
+ORD1001827,2026-06-02,Vijayawada,Wellness,Protein Powder,2,2839.75,332.42
+ORD1001828,2026-06-20,Vijayawada,Wellness,Multivitamin,3,3994.74,764.83
+ORD1001829,2026-06-26,Vijayawada,Wellness,Omega 3,2,2370.61,378.8
+ORD1001830,2026-06-19,Vijayawada,Wellness,Herbal Supplement,2,2604.9,626.63
+ORD1001831,2026-06-05,Vijayawada,Wellness,Protein Powder,4,5234.18,831.57
+ORD1001832,2026-06-17,Vijayawada,Wellness,Multivitamin,5,5640.52,1370.99
+ORD1001833,2026-06-07,Vijayawada,Baby Care,Baby Lotion,2,2586.08,534.86
+ORD1001834,2026-06-19,Vijayawada,Baby Care,Diaper Pack,3,4193.35,
+ORD1001835,2026-06-30,Vijayawada,Baby Care,Baby Wipes,6,6610.92,787.43
+ORD1001836,2026-06-26,Vijayawada,Baby Care,Feeding Bottle,2,2848.0,333.49
+ORD1001837,2026-06-25,Vijayawada,Baby Care,Baby Lotion,2,2462.34,447.66
+ORD1001838,2026-06-30,Vijayawada,Baby Care,Diaper Pack,4,4423.46,1096.79
+ORD1001839,2026-06-03,Vijayawada,Baby Care,Baby Wipes,5,6444.41,660.8
+ORD1001840,2026-06-29,Vijayawada,Baby Care,Feeding Bottle,1,1396.19,371.32
+ORD1001841,2026-06-24,Vijayawada,Baby Care,Baby Lotion,3,4004.83,861.41
+ORD1001842,2026-06-22,Vijayawada,Baby Care,Diaper Pack,3,4062.66,1076.16
+ORD1001843,2026-06-09,Vijayawada,Baby Care,Baby Wipes,3,3666.48,930.0
+ORD1001844,2026-06-16,Vijayawada,Devices,Thermometer,2,2729.11,230.73
+ORD1001845,2026-06-05,Vijayawada,Devices,BP Monitor,2,2957.6,772.59
+ORD1001846,2026-06-09,Vijayawada,Devices,Glucometer,3,3901.4,691.95
+ORD1001847,2026-06-09,Vijayawada,Devices,Oximeter,1,657.19,91.66
+ORD1001848,2026-06-30,Vijayawada,Devices,Thermometer,1,1283.56,162.62
+ORD1001849,2026-06-05,Vijayawada,Devices,BP Monitor,2,2398.9,
+ORD1001850,2026-06-10,Vijayawada,Devices,Glucometer,1,1658.89,461.36
+ORD1001851,2026-06-25,Vijayawada,Devices,Oximeter,4,4565.03,610.97
+ORD1001852,2026-06-15,Vijayawada,Devices,Thermometer,1,1343.76,345.98
+ORD1001853,2026-06-12,Vijayawada,Devices,BP Monitor,1,1514.4,421.89
+ORD1001854,2026-06-19,Vijayawada,Devices,Glucometer,3,4153.11,1143.84
+ORD1001855,2026-06-16,Vijayawada,Devices,Oximeter,3,3259.07,602.54
+ORD1001856,2026-06-21,Vijayawada,Devices,Thermometer,1,781.67,194.17
+ORD1001857,2026-06-29,Vijayawada,Devices,BP Monitor,3,3743.21,371.73
+ORD1001858,2026-06-28,Vijayawada,Devices,Glucometer,3,3286.42,540.55
+ORD1001859,2026-06-23,Vijayawada,Devices,Oximeter,4,4333.28,750.22
+ORD1001860,2026-06-07,Vijayawada,Devices,Thermometer,3,3249.8,416.22
+ORD1001861,2026-06-29,Vijayawada,Devices,BP Monitor,3,4057.21,518.72
+ORD1001862,2026-06-01,Vijayawada,Devices,Glucometer,2,2633.78,593.55
+ORD1001863,2026-06-27,Vijayawada,Devices,Oximeter,1,1006.56,191.6
+ORD1001864,2026-06-17,Vijayawada,Devices,Thermometer,2,2825.84,236.44
+ORD1001865,2026-06-14,Vijayawada,Devices,BP Monitor,2,2369.77,
+ORD1001866,2026-06-14,Vijayawada,Devices,Glucometer,2,2881.73,300.69
+ORD1001867,2026-04-09,Nellore,OTC Medicines,Paracetamol,2,1914.19,492.59
+ORD1001868,2026-04-17,Nellore,OTC Medicines,Vitamin C,1,1554.87,166.54
+ORD1001869,2026-04-08,Nellore,OTC Medicines,Cough Syrup,2,2538.08,635.63
+ORD1001870,2026-04-17,Nellore,OTC Medicines,Antacid,1,1189.95,232.85
+ORD1001871,2026-04-05,Nellore,,Paracetamol,1,1100.18,237.97
+ORD1001872,2026-04-30,Nellore,OTC Medicines,Vitamin C,1,1441.46,402.05
+ORD1001873,2026-04-21,Nellore,OTC Medicines,Cough Syrup,1,1426.96,386.77
+ORD1001874,2026-04-14,Nellore,OTC Medicines,Antacid,2,2263.74,581.44
+ORD1001875,2026-04-25,Nellore,OTC Medicines,Paracetamol,2,2650.67,216.95
+ORD1001876,2026-04-27,Nellore,OTC Medicines,Vitamin C,2,2337.35,576.39
+ORD1001877,2026-04-25,Nellore,OTC Medicines,Cough Syrup,1,712.24,191.17
+ORD1001878,2026-04-19,Nellore,Prescription Medicines,Antibiotic A,2,2215.55,316.72
+ORD1001879,2026-04-29,Nellore,Prescription Medicines,Diabetes Tablet,1,1456.41,223.95
+ORD1001880,2026-04-08,Nellore,Prescription Medicines,BP Tablet,1,916.74,188.45
+ORD1001881,2026-04-18,Nellore,Prescription Medicines,Thyroid Tablet,2,2729.51,697.91
+ORD1001882,2026-04-23,Nellore,Prescription Medicines,Antibiotic A,3,3018.48,520.34
+ORD1001883,2026-04-22,Nellore,Prescription Medicines,Diabetes Tablet,1,1301.35,361.38
+ORD1001884,2026-04-27,Nellore,Prescription Medicines,BP Tablet,2,2781.0,679.19
+ORD1001885,2026-04-10,Nellore,Prescription Medicines,Thyroid Tablet,1,642.01,112.02
+ORD1001886,2026-04-12,Nellore,Prescription Medicines,Antibiotic A,1,923.79,143.0
+ORD1001887,2026-04-23,Nellore,Prescription Medicines,Diabetes Tablet,1,924.54,84.54
+ORD1001888,2026-04-02,Nellore,Prescription Medicines,BP Tablet,1,661.2,143.41
+ORD1001889,2026-04-01,Nellore,Prescription Medicines,Thyroid Tablet,1,486.22,73.94
+ORD1001890,2026-04-16,Nellore,Prescription Medicines,Antibiotic A,2,2254.72,248.22
+ORD1001891,2026-04-01,Nellore,Prescription Medicines,Diabetes Tablet,1,976.6,164.17
+ORD1001892,2026-04-23,Nellore,Prescription Medicines,BP Tablet,1,459.09,99.32
+ORD1001893,2026-04-22,Nellore,Prescription Medicines,Thyroid Tablet,1,662.71,153.83
+ORD1001894,2026-04-18,Nellore,Prescription Medicines,Antibiotic A,2,2506.22,420.98
+ORD1001895,2026-04-14,Nellore,Prescription Medicines,Diabetes Tablet,1,1361.76,313.61
+ORD1001896,2026-04-18,Nellore,Prescription Medicines,BP Tablet,1,922.2,169.9
+ORD1001897,2026-04-25,Nellore,Prescription Medicines,Thyroid Tablet,1,734.18,166.99
+ORD1001898,2026-04-24,Nellore,Prescription Medicines,Antibiotic A,2,2309.96,547.54
+ORD1001899,2026-04-19,Nellore,Prescription Medicines,Diabetes Tablet,1,1342.84,203.56
+ORD1001900,2026-04-19,Nellore,Prescription Medicines,BP Tablet,2,2528.71,357.67
+ORD1001901,2026-04-12,Nellore,Prescription Medicines,Thyroid Tablet,1,1648.41,
+ORD1001902,2026-04-28,Nellore,Prescription Medicines,Antibiotic A,1,1268.79,139.5
+ORD1001903,2026-04-15,Nellore,Prescription Medicines,Diabetes Tablet,1,613.94,108.71
+ORD1001904,2026-04-25,Nellore,Prescription Medicines,BP Tablet,2,2873.42,538.36
+ORD1001905,2026-04-13,Nellore,Prescription Medicines,Thyroid Tablet,2,2283.78,338.36
+ORD1001906,2026-04-12,Nellore,Prescription Medicines,Antibiotic A,1,1408.26,313.7
+ORD1001907,2026-04-27,Nellore,Prescription Medicines,Diabetes Tablet,2,2315.11,333.93
+ORD1001908,2026-04-12,Nellore,Prescription Medicines,BP Tablet,1,494.49,106.21
+ORD1001909,2026-04-25,Nellore,Prescription Medicines,Thyroid Tablet,2,2483.9,549.29
+ORD1001910,2026-04-17,Nellore,,Antibiotic A,3,3080.75,622.77
+ORD1001911,2026-04-19,Nellore,Prescription Medicines,Diabetes Tablet,3,3011.61,359.56
+ORD1001912,2026-04-25,Nellore,Prescription Medicines,BP Tablet,2,2598.28,293.47
+ORD1001913,2026-04-15,Nellore,Prescription Medicines,Thyroid Tablet,1,1475.94,272.06
+ORD1001914,2026-04-27,Nellore,Prescription Medicines,Antibiotic A,1,1603.64,149.73
+ORD1001915,2026-04-19,Nellore,Prescription Medicines,Diabetes Tablet,1,1384.66,180.05
+ORD1001916,2026-04-20,Nellore,Wellness,Protein Powder,1,1359.12,368.08
+ORD1001917,2026-04-21,Nellore,Wellness,Multivitamin,1,1227.01,153.84
+ORD1001918,2026-04-20,Nellore,Personal Care,Face Wash,2,2642.77,306.64
+ORD1001919,2026-04-27,Nellore,Personal Care,Moisturizer,1,1151.53,252.26
+ORD1001920,2026-04-06,Nellore,Personal Care,Shampoo,1,1616.99,442.24
+ORD1001921,2026-04-06,Nellore,Personal Care,Sunscreen,1,737.5,91.48
+ORD1001922,2026-04-04,Nellore,Personal Care,Face Wash,1,1389.57,231.98
+ORD1001923,2026-04-14,Nellore,Personal Care,Moisturizer,1,1443.04,143.96
+ORD1001924,2026-04-11,Nellore,Personal Care,Shampoo,1,1547.17,223.69
+ORD1001925,2026-04-30,Nellore,Personal Care,Sunscreen,2,2238.88,375.45
+ORD1001926,2026-04-25,Nellore,Personal Care,Face Wash,1,718.55,
+ORD1001927,2026-04-21,Nellore,Personal Care,Moisturizer,2,2111.27,330.08
+ORD1001928,2026-04-03,Nellore,Personal Care,Shampoo,2,2348.69,370.59
+ORD1001929,2026-04-03,Nellore,Baby Care,Baby Lotion,1,958.6,153.93
+ORD1001930,2026-04-09,Nellore,Baby Care,Diaper Pack,2,2167.13,495.16
+ORD1001931,2026-04-09,Nellore,Baby Care,Baby Wipes,2,2089.61,415.14
+ORD1001932,2026-04-10,Nellore,Baby Care,Feeding Bottle,1,740.85,182.71
+ORD1001933,2026-04-08,Nellore,Baby Care,Baby Lotion,1,1105.21,185.8
+ORD1001934,2026-04-10,Nellore,Baby Care,Diaper Pack,2,1936.52,368.09
+ORD1001935,2026-04-17,Nellore,Baby Care,Baby Wipes,1,617.1,120.48
+ORD1001936,2026-04-18,Nellore,Baby Care,Feeding Bottle,1,1513.96,138.38
+ORD1001937,2026-04-10,Nellore,Baby Care,Baby Lotion,2,2796.51,601.26
+ORD1001938,2026-04-01,Nellore,Baby Care,Diaper Pack,1,1267.29,226.53
+ORD1001939,2026-04-10,Nellore,Baby Care,Baby Wipes,2,1883.47,460.3
+ORD1001940,2026-04-30,Nellore,Baby Care,Feeding Bottle,1,1727.48,477.59
+ORD1001941,2026-04-28,Nellore,Baby Care,Baby Lotion,1,1668.74,142.52
+ORD1001942,2026-04-12,Nellore,Devices,Thermometer,2,1963.63,220.54
+ORD1001943,2026-04-17,Nellore,Devices,BP Monitor,1,1637.99,264.37
+ORD1001944,2026-04-24,Nellore,Devices,Glucometer,3,3603.34,686.96
+ORD1001945,2026-05-28,Nellore,OTC Medicines,Paracetamol,1,916.16,225.09
+ORD1001946,2026-05-15,Nellore,OTC Medicines,Vitamin C,1,813.78,196.63
+ORD1001947,2026-05-27,Nellore,OTC Medicines,Cough Syrup,1,714.79,116.17
+ORD1001948,2026-05-19,Nellore,Prescription Medicines,Antibiotic A,1,445.31,
+ORD1001949,2026-05-18,Nellore,Prescription Medicines,Diabetes Tablet,2,2876.06,298.96
+ORD1001950,2026-05-28,Nellore,Prescription Medicines,BP Tablet,2,2249.2,274.53
+ORD1001951,2026-05-02,Nellore,Prescription Medicines,Thyroid Tablet,1,634.23,
+ORD1001952,2026-05-03,Nellore,Prescription Medicines,Antibiotic A,2,2379.25,306.0
+ORD1001953,2026-05-14,Nellore,Prescription Medicines,Diabetes Tablet,2,2558.93,695.04
+ORD1001954,2026-05-04,Nellore,Prescription Medicines,BP Tablet,1,856.2,227.46
+ORD1001955,2026-05-26,Nellore,Prescription Medicines,Thyroid Tablet,2,2218.64,511.38
+ORD1001956,2026-05-22,Nellore,Prescription Medicines,Antibiotic A,1,1427.27,
+ORD1001957,2026-05-14,Nellore,Prescription Medicines,Diabetes Tablet,1,1665.67,335.15
+ORD1001958,2026-05-11,Nellore,Prescription Medicines,BP Tablet,2,2079.41,231.45
+ORD1001959,2026-05-15,Nellore,Prescription Medicines,Thyroid Tablet,1,635.22,159.9
+ORD1001960,2026-05-26,Nellore,Prescription Medicines,Antibiotic A,1,456.14,
+ORD1001961,2026-05-06,Nellore,Prescription Medicines,Diabetes Tablet,1,1347.73,280.03
+ORD1001962,2026-05-06,Nellore,Prescription Medicines,BP Tablet,2,2771.53,662.78
+ORD1001963,2026-05-31,Nellore,Prescription Medicines,Thyroid Tablet,2,2615.01,475.49
+ORD1001964,2026-05-09,Nellore,Prescription Medicines,Antibiotic A,1,870.13,194.65
+ORD1001965,2026-05-24,Nellore,Prescription Medicines,Diabetes Tablet,2,2133.27,498.19
+ORD1001966,2026-05-17,Nellore,Prescription Medicines,BP Tablet,1,1492.73,417.76
+ORD1001967,2026-05-17,Nellore,Prescription Medicines,Thyroid Tablet,2,1911.8,381.94
+ORD1001968,2026-05-16,Nellore,Prescription Medicines,Antibiotic A,2,2904.35,243.89
+ORD1001969,2026-05-21,Nellore,Prescription Medicines,Diabetes Tablet,1,593.9,84.95
+ORD1001970,2026-05-25,Nellore,Prescription Medicines,BP Tablet,1,1168.49,274.26
+ORD1001971,2026-05-28,Nellore,Prescription Medicines,Thyroid Tablet,2,2102.77,206.37
+ORD1001972,2026-05-11,Nellore,Personal Care,Face Wash,1,877.67,205.87
+ORD1001973,2026-05-09,Nellore,Personal Care,Moisturizer,1,730.41,126.87
+ORD1001974,2026-05-30,Nellore,Personal Care,Shampoo,2,1867.38,313.01
+ORD1001975,2026-05-15,Nellore,Personal Care,Sunscreen,1,1105.89,
+ORD1001976,2026-05-09,Nellore,Personal Care,Face Wash,1,1696.59,453.47
+ORD1001977,2026-05-09,Nellore,Personal Care,Moisturizer,1,919.64,204.92
+ORD1001978,2026-05-18,Nellore,Personal Care,Shampoo,2,2391.2,
+ORD1001979,2026-05-09,Nellore,Personal Care,Sunscreen,1,722.35,59.85
+ORD1001980,2026-05-13,Nellore,Personal Care,Face Wash,2,2684.75,289.89
+ORD1001981,2026-05-05,Nellore,Personal Care,Moisturizer,1,637.18,133.87
+ORD1001982,2026-05-07,Nellore,Personal Care,Shampoo,2,2211.81,
+ORD1001983,2026-05-22,Nellore,Personal Care,Sunscreen,1,516.47,51.5
+ORD1001984,2026-05-23,Nellore,Baby Care,Baby Lotion,2,2170.43,424.58
+ORD1001985,2026-05-24,Nellore,Baby Care,Diaper Pack,1,1609.59,253.3
+ORD1001986,2026-05-12,Nellore,Baby Care,Baby Wipes,2,2291.48,450.05
+ORD1001987,2026-05-19,Nellore,Baby Care,Feeding Bottle,1,1355.29,353.64
+ORD1001988,2026-05-11,Nellore,Baby Care,Baby Lotion,1,1669.66,156.45
+ORD1001989,2026-05-25,Nellore,Baby Care,Diaper Pack,1,1486.53,411.07
+ORD1001990,2026-05-02,Nellore,Baby Care,Baby Wipes,2,1908.89,345.25
+ORD1001991,2026-05-23,Nellore,Devices,Thermometer,1,1716.67,446.87
+ORD1001992,2026-05-27,Nellore,Devices,BP Monitor,2,2066.85,204.52
+ORD1001993,2026-05-05,Nellore,Devices,Glucometer,2,2042.7,470.71
+ORD1001994,2026-05-10,Nellore,Devices,Oximeter,1,1251.0,141.02
+ORD1001995,2026-05-13,Nellore,Devices,Thermometer,1,692.29,96.11
+ORD1001996,2026-05-16,Nellore,Devices,BP Monitor,2,2968.94,349.31
+ORD1001997,2026-05-31,Nellore,Devices,Glucometer,2,2526.36,525.4
+ORD1001998,2026-05-07,Nellore,Devices,Oximeter,2,2810.26,317.7
+ORD1001999,2026-05-31,Nellore,Devices,Thermometer,1,1740.69,470.26
+ORD1002000,2026-05-27,Nellore,Devices,BP Monitor,1,1794.66,439.31
+ORD1002001,2026-05-22,Nellore,Devices,Glucometer,2,2514.13,522.33
+ORD1002002,2026-05-29,Nellore,Devices,Oximeter,2,2101.83,372.03
+ORD1002003,2026-05-28,Nellore,Devices,Thermometer,1,1467.64,186.32
+ORD1002004,2026-05-27,Nellore,Devices,BP Monitor,1,1011.77,258.85
+ORD1002005,2026-05-11,Nellore,Devices,Glucometer,1,1405.35,199.2
+ORD1002006,2026-05-10,Nellore,,Oximeter,2,2562.02,618.06
+ORD1002007,2026-05-01,Nellore,Devices,Thermometer,2,2673.73,389.07
+ORD1002008,2026-05-07,Nellore,Devices,BP Monitor,2,1991.96,206.76
+ORD1002009,2026-05-25,Nellore,Devices,Glucometer,1,1663.61,248.3
+ORD1002010,2026-05-30,Nellore,Devices,Oximeter,1,1748.76,455.1
+ORD1002011,2026-05-25,Nellore,Devices,Thermometer,2,2036.44,357.63
+ORD1002012,2026-05-08,Nellore,Devices,BP Monitor,2,2732.27,303.52
+ORD1002013,2026-05-22,Nellore,Devices,Glucometer,2,2096.91,430.29
+ORD1002014,2026-05-21,Nellore,Devices,Oximeter,1,1707.12,300.14
+ORD1002015,2026-05-19,Nellore,Devices,Thermometer,2,2205.2,279.22
+ORD1002016,2026-05-30,Nellore,Devices,BP Monitor,1,731.05,163.25
+ORD1002017,2026-05-30,Nellore,Devices,Glucometer,1,641.13,137.64
+ORD1002018,2026-05-26,Nellore,Devices,Oximeter,1,1517.36,327.08
+ORD1002019,2026-05-01,Nellore,Devices,Thermometer,1,1145.65,238.61
+ORD1002020,2026-05-26,Nellore,Devices,BP Monitor,1,1339.01,191.81
+ORD1002021,2026-05-23,Nellore,Devices,Glucometer,3,3067.69,374.51
+ORD1002022,2026-05-01,Nellore,Devices,Oximeter,3,3080.3,413.68
+ORD1002023,2026-06-22,Nellore,OTC Medicines,Paracetamol,1,1061.29,
+ORD1002024,2026-06-14,Nellore,OTC Medicines,Vitamin C,2,2713.87,571.69
+ORD1002025,2026-06-08,Nellore,OTC Medicines,Cough Syrup,2,2783.25,684.68
+ORD1002026,2026-06-30,Nellore,OTC Medicines,Antacid,1,812.37,86.38
+ORD1002027,2026-06-25,Nellore,OTC Medicines,Paracetamol,2,2084.7,537.39
+ORD1002028,2026-06-23,Nellore,OTC Medicines,Vitamin C,1,1013.86,81.15
+ORD1002029,2026-06-07,Nellore,OTC Medicines,Cough Syrup,1,1338.45,365.94
+ORD1002030,2026-06-22,Nellore,OTC Medicines,Antacid,2,2604.91,227.81
+ORD1002031,2026-06-23,Nellore,OTC Medicines,Paracetamol,1,693.93,
+ORD1002032,2026-06-24,Nellore,OTC Medicines,Vitamin C,1,648.78,176.63
+ORD1002033,2026-06-08,Nellore,OTC Medicines,Cough Syrup,1,1475.43,198.91
+ORD1002034,2026-06-18,Nellore,OTC Medicines,Antacid,1,707.01,141.5
+ORD1002035,2026-06-12,Nellore,OTC Medicines,Paracetamol,1,1407.12,157.86
+ORD1002036,2026-06-05,Nellore,OTC Medicines,Vitamin C,1,1089.59,296.71
+ORD1002037,2026-06-13,Nellore,OTC Medicines,Cough Syrup,2,2383.83,587.79
+ORD1002038,2026-06-03,Nellore,OTC Medicines,Antacid,1,1692.79,328.9
+ORD1002039,2026-06-01,Nellore,OTC Medicines,Paracetamol,2,2046.45,452.15
+ORD1002040,2026-06-09,Nellore,OTC Medicines,Vitamin C,2,2434.13,672.13
+ORD1002041,2026-06-10,Nellore,OTC Medicines,Cough Syrup,1,801.18,70.88
+ORD1002042,2026-06-20,Nellore,OTC Medicines,Antacid,1,1781.52,407.2
+ORD1002043,2026-06-28,Nellore,OTC Medicines,Paracetamol,1,1407.99,235.37
+ORD1002044,2026-06-11,Nellore,OTC Medicines,Vitamin C,2,2916.64,261.53
+ORD1002045,2026-06-25,Nellore,OTC Medicines,Cough Syrup,1,1690.63,270.77
+ORD1002046,2026-06-17,Nellore,OTC Medicines,Antacid,3,3161.43,545.14
+ORD1002047,2026-06-29,Nellore,OTC Medicines,Paracetamol,2,2636.21,696.19
+ORD1002048,2026-06-17,Nellore,OTC Medicines,Vitamin C,2,2989.01,741.73
+ORD1002049,2026-06-19,Nellore,OTC Medicines,Cough Syrup,2,2541.45,449.83
+ORD1002050,2026-06-23,Nellore,OTC Medicines,Antacid,1,802.32,200.91
+ORD1002051,2026-06-28,Nellore,Prescription Medicines,Antibiotic A,1,444.33,110.73
+ORD1002052,2026-06-01,Nellore,Prescription Medicines,Diabetes Tablet,1,1160.65,310.9
+ORD1002053,2026-06-08,Nellore,Prescription Medicines,BP Tablet,1,427.37,100.3
+ORD1002054,2026-06-08,Nellore,Prescription Medicines,Thyroid Tablet,1,875.86,237.3
+ORD1002055,2026-06-29,Nellore,Wellness,Protein Powder,1,705.0,175.09
+ORD1002056,2026-06-27,Nellore,Wellness,Multivitamin,1,1775.55,350.79
+ORD1002057,2026-06-20,Nellore,Wellness,Omega 3,1,983.95,220.29
+ORD1002058,2026-06-28,Nellore,Wellness,Herbal Supplement,2,2806.92,672.89
+ORD1002059,2026-06-13,Nellore,Wellness,Protein Powder,3,3493.72,373.39
+ORD1002060,2026-06-09,Nellore,Wellness,Multivitamin,1,892.35,201.92
+ORD1002061,2026-06-28,Nellore,Wellness,Omega 3,3,3194.98,841.16
+ORD1002062,2026-06-05,Nellore,Wellness,Herbal Supplement,2,1989.93,493.44
+ORD1002063,2026-06-28,Nellore,Wellness,Protein Powder,3,3152.64,835.58
+ORD1002064,2026-06-28,Nellore,Wellness,Multivitamin,1,1427.71,254.01
+ORD1002065,2026-06-15,Nellore,Wellness,Omega 3,1,1771.18,457.8
+ORD1002066,2026-06-06,Nellore,Wellness,Herbal Supplement,2,1858.89,257.58
+ORD1002067,2026-06-15,Nellore,Wellness,Protein Powder,2,2784.2,687.45
+ORD1002068,2026-06-09,Nellore,Wellness,Multivitamin,1,708.56,136.35
+ORD1002069,2026-06-04,Nellore,Personal Care,Face Wash,1,813.65,182.56
+ORD1002070,2026-06-15,Nellore,Personal Care,Moisturizer,2,2776.99,536.64
+ORD1002071,2026-06-01,Nellore,Personal Care,Shampoo,3,3436.24,677.18
+ORD1002072,2026-06-26,Nellore,Personal Care,Sunscreen,2,2307.09,530.42
+ORD1002073,2026-06-27,Nellore,Personal Care,Face Wash,2,2627.26,311.04
+ORD1002074,2026-06-06,Nellore,Personal Care,Moisturizer,1,1525.93,206.05
+ORD1002075,2026-06-06,Nellore,Personal Care,Shampoo,2,2597.89,720.96
+ORD1002076,2026-06-06,Nellore,Personal Care,Sunscreen,1,1105.54,98.47
+ORD1002077,2026-06-20,Nellore,Personal Care,Face Wash,1,1135.24,177.65
+ORD1002078,2026-06-11,Nellore,Personal Care,Moisturizer,1,1578.46,346.23
+ORD1002079,2026-06-03,Nellore,Personal Care,Shampoo,1,1774.63,362.9
+ORD1002080,2026-06-19,Nellore,Personal Care,Sunscreen,2,2262.23,488.22
+ORD1002081,2026-06-24,Nellore,Personal Care,Face Wash,1,1506.24,286.83
+ORD1002082,2026-06-21,Nellore,Personal Care,Moisturizer,1,1770.78,168.25
+ORD1002083,2026-06-15,Nellore,Baby Care,Baby Lotion,1,634.17,122.21
+ORD1002084,2026-06-28,Nellore,Baby Care,Diaper Pack,1,1419.95,377.87
+ORD1002085,2026-06-10,Nellore,Baby Care,Baby Wipes,2,1937.92,250.55
+ORD1002086,2026-06-25,Nellore,Baby Care,Feeding Bottle,1,1480.27,185.22
+ORD1002087,2026-06-13,Nellore,Baby Care,Baby Lotion,1,867.38,164.94
+ORD1002088,2026-06-26,Nellore,Baby Care,Diaper Pack,1,1192.38,146.79
+ORD1002089,2026-06-14,Nellore,Baby Care,Baby Wipes,2,2085.7,347.54
+ORD1002090,2026-06-26,Nellore,Baby Care,Feeding Bottle,1,1745.69,409.12
+ORD1002091,2026-06-20,Nellore,Baby Care,Baby Lotion,1,1004.63,279.64
+ORD1002092,2026-06-21,Nellore,Baby Care,Diaper Pack,1,1041.5,203.22
+ORD1002093,2026-06-20,Nellore,Baby Care,Baby Wipes,2,2579.36,224.47
+ORD1002094,2026-06-12,Nellore,Baby Care,Feeding Bottle,2,2601.39,413.32
+ORD1002095,2026-06-19,Nellore,Baby Care,Baby Lotion,1,524.99,55.33
+ORD1002096,2026-06-13,Nellore,Baby Care,Diaper Pack,2,2162.96,203.47
+ORD1002097,2026-06-29,Nellore,Baby Care,Baby Wipes,1,1378.1,337.79
+ORD1002098,2026-06-13,Nellore,Baby Care,Feeding Bottle,1,684.17,121.2
+ORD1002099,2026-06-16,Nellore,Devices,Thermometer,2,2075.22,489.96
+ORD1002100,2026-06-10,Nellore,Devices,BP Monitor,4,5192.14,807.22
+ORD1000280,2026-04-08,Warangal,Baby Care,Feeding Bottle,1,1491.09,322.91
+ORD1000326,2026-05-05,Warangal,OTC Medicines,Cough Syrup,1,1649.02,275.91
+ORD1000658,2026-06-01,visakhapatnam ,Baby Care,Feeding Bottle,2,2503.46,676.64
+ORD1001203,2026-04-02,karimnagar ,Personal Care,Shampoo,1,1340.37,166.81
+ORD1001571,2026-06-12,Bengaluru,Personal Care,Face Wash,1,943.31,249.3
+ORD1001205,2026-04-27,karimnagar ,Personal Care,Face Wash,1,1258.77,184.13
+ORD1000234,2026-04-17,Warangal,OTC Medicines,Paracetamol,1,887.03,150.9
+ORD1002091,2026-06-20,Nellore,Baby Care,Baby Lotion,1,1004.63,279.64
+ORD1000878,2026-06-28,Guntur,OTC Medicines,Cough Syrup,2,2725.87,607.27
+ORD1000099,2026-05-07,Hyderabad,OTC Medicines,Paracetamol,2,2492.5,306.94
+ORD1000541,2026-04-26,Visakhapatnam,Baby Care,Baby Lotion,2,2691.62,498.04
+ORD1001274,2026-05-27,Karimnagar,Personal Care,Shampoo,1,346.32,37.46
+ORD1001004,2026-04-10,TIRUPATI,Baby Care,Feeding Bottle,1,718.79,188.86
+ORD1001385,2026-06-24,karimnagar ,Baby Care,Baby Lotion,2,2613.25,289.77
+ORD1000742,2026-04-04,Guntur,Personal Care,Shampoo,1,1372.64,354.64
+ORD1001073,2026-05-31,Tirupati,,Diaper Pack,3,3695.09,945.01
+ORD1000445,2026-06-06,WARANGAL ,Baby Care,Baby Lotion,1,1602.22,207.96
+ORD1000253,2026-04-30,WARANGAL ,Wellness,Herbal Supplement,2,2862.38,441.49
+ORD1000079,2026-05-18,Hyderabad,OTC Medicines,Paracetamol,2,2781.57,411.7
+ORD1000978,2026-04-09,TIRUPATI,Personal Care,Moisturizer,2,2668.3,283.01
+ORD1000064,2026-04-27,hyderabad,Devices,Thermometer,2,2483.4,321.52
+ORD1000502,2026-04-01,visakhapatnam ,Prescription Medicines,Diabetes Tablet,4,5280.13,1329.75
+ORD1002057,2026-06-20,Nellore,Wellness,Omega 3,1,983.95,220.29
+ORD1000723,2026-04-01, GUNTUR,Prescription Medicines,Antibiotic A,2,1871.55,516.67
+ORD1002021,2026-05-23,Nellore,Devices,Glucometer,3,3067.69,374.51
+ORD1000551,2026-05-25,Visakhapatnam,Wellness,Multivitamin,1,1240.45,289.61
+ORD1001154,2026-06-03,TIRUPATI,Devices,Thermometer,2,2304.91,470.92
+ORD1002085,2026-06-10,Nellore,Baby Care,Baby Wipes,2,1937.92,250.55
+ORD1000122,2026-05-06,hyderabad,Wellness,Protein Powder,2,2538.88,590.61
+ORD1000577,2026-05-30,Visakhapatnam,Personal Care,Moisturizer,4,4546.07,581.73
+ORD1000382,2026-05-29,Warangal,Devices,BP Monitor,1,1459.82,
+ORD1001210,2026-04-24,Karimnagar,Personal Care,Moisturizer,1,1449.94,179.42
+ORD1000553,2026-05-13,Visakhapatnam,Wellness,Herbal Supplement,2,2923.7,511.96
+ORD1000006,2026-04-02,hyderabad,Prescription Medicines,Antibiotic A,1,1042.76,93.2
+ORD1000265,2026-04-27,WARANGAL ,Personal Care,Shampoo,1,1435.16,311.24
+ORD1000497,2026-04-18,Visakhapatnam,Prescription Medicines,Antibiotic A,2,2485.05,305.94
+ORD1001399,2026-04-28,Bengaluru,OTC Medicines,Paracetamol,11,13769.0,2796.75
+ORD1000763,2026-04-11, GUNTUR,Personal Care,Sunscreen,1,1775.29,330.16
+ORD1001383,2026-06-14,karimnagar ,Baby Care,Baby Wipes,2,2181.65,294.19
+ORD1001453,2026-04-06,Bengaluru,Personal Care,Moisturizer,3,4147.0,1063.66
+ORD1002100,2026-06-10,Nellore,Devices,BP Monitor,4,5192.14,807.22
+ORD1001801,2026-06-10,Vijayawada,Wellness,Omega 3,3,3367.64,446.69
+ORD1000267,2026-04-13,WARANGAL ,Personal Care,Face Wash,2,2101.82,203.67
+ORD1001631,2026-06-26,Bengaluru,Devices,BP Monitor,1,1192.43,163.08
+ORD1001975,2026-05-15,Nellore,Personal Care,Sunscreen,1,1105.89,
+ORD1000756,2026-04-18,Guntur,Personal Care,Face Wash,1,782.35,198.37
+ORD1002082,2026-06-21,Nellore,Personal Care,Moisturizer,1,1770.78,168.25
+ORD1000913,2026-06-06, GUNTUR,Personal Care,Moisturizer,3,3780.99,410.15
+ORD1000208,2026-06-14,hyderabad,Baby Care,Diaper Pack,2,2905.91,298.2
+ORD1000303,2026-04-14,WARANGAL ,Devices,Glucometer,1,567.22,112.89
+ORD1000764,2026-04-22,Guntur,,Face Wash,1,740.79,171.56
+ORD1000837,2026-05-30, GUNTUR,Devices,BP Monitor,5,6545.47,716.68
+ORD1001143,2026-06-15,Tirupati,Devices,BP Monitor,3,3005.19,797.75
+ORD1001577,2026-06-03,Bengaluru,Personal Care,Shampoo,4,4280.25,727.92
+ORD1001638,2026-04-28,Vijayawada,Prescription Medicines,BP Tablet,2,1938.77,533.42
+ORD1000494,2026-04-07,visakhapatnam ,Prescription Medicines,Diabetes Tablet,4,4758.73,927.93
+ORD1001885,2026-04-10,Nellore,Prescription Medicines,Thyroid Tablet,1,642.01,112.02
+ORD1000091,2026-05-30,Hyderabad,OTC Medicines,Paracetamol,3,3126.99,462.12
+ORD1001351,2026-06-02,karimnagar ,OTC Medicines,Vitamin C,1,1495.31,362.7
