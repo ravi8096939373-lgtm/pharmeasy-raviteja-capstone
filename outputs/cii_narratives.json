@@ -1,0 +1,38 @@
+[
+  {
+    "region": "Guntur",
+    "context": "In April 2026, Guntur recorded sales of INR 100,000.00.",
+    "insight": "Sales changed to INR 222,190.00 in May (+122.19% MoM) and INR 210,000.00 in June (-5.49% MoM).",
+    "implication": "The movement crosses the 8% monitoring threshold; review operational, promotional and data-quality context before assigning a cause."
+  },
+  {
+    "region": "Karimnagar",
+    "context": "In April 2026, Karimnagar recorded sales of INR 110,000.00.",
+    "insight": "Sales changed to INR 125,000.00 in May (+13.64% MoM) and INR 140,000.00 in June (+12.00% MoM).",
+    "implication": "The movement crosses the 8% monitoring threshold; review operational, promotional and data-quality context before assigning a cause."
+  },
+  {
+    "region": "Tirupati",
+    "context": "In April 2026, Tirupati recorded sales of INR 150,000.00.",
+    "insight": "Sales changed to INR 170,000.00 in May (+13.33% MoM) and INR 155,000.02 in June (-8.82% MoM).",
+    "implication": "The movement crosses the 8% monitoring threshold; review operational, promotional and data-quality context before assigning a cause."
+  },
+  {
+    "region": "Vijayawada",
+    "context": "In April 2026, Vijayawada recorded sales of INR 198,724.46.",
+    "insight": "Sales changed to INR 219,999.97 in May (+10.71% MoM) and INR 248,173.29 in June (+12.81% MoM).",
+    "implication": "The movement crosses the 8% monitoring threshold; review operational, promotional and data-quality context before assigning a cause."
+  },
+  {
+    "region": "Visakhapatnam",
+    "context": "In April 2026, Visakhapatnam recorded sales of INR 210,000.02.",
+    "insight": "Sales changed to INR 235,000.00 in May (+11.90% MoM) and INR 219,999.96 in June (-6.38% MoM).",
+    "implication": "The movement crosses the 8% monitoring threshold; review operational, promotional and data-quality context before assigning a cause."
+  },
+  {
+    "region": "Warangal",
+    "context": "In April 2026, Warangal recorded sales of INR 120,000.03.",
+    "insight": "Sales changed to INR 134,999.97 in May (+12.50% MoM) and INR 124,999.97 in June (-7.41% MoM).",
+    "implication": "The movement crosses the 8% monitoring threshold; review operational, promotional and data-quality context before assigning a cause."
+  }
+]

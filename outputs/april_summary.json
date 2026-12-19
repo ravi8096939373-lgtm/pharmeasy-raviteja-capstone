@@ -1,0 +1,65 @@
+[
+  {
+    "month": "2026-04",
+    "orders": 78,
+    "profit": 46008.63,
+    "region": "Bengaluru",
+    "sales": 239999.96
+  },
+  {
+    "month": "2026-04",
+    "orders": 78,
+    "profit": 17628.57,
+    "region": "Guntur",
+    "sales": 100000.0
+  },
+  {
+    "month": "2026-04",
+    "orders": 78,
+    "profit": 31456.04,
+    "region": "Hyderabad",
+    "sales": 180000.0
+  },
+  {
+    "month": "2026-04",
+    "orders": 78,
+    "profit": 21450.36,
+    "region": "Karimnagar",
+    "sales": 110000.0
+  },
+  {
+    "month": "2026-04",
+    "orders": 78,
+    "profit": 23678.79,
+    "region": "Nellore",
+    "sales": 129999.98
+  },
+  {
+    "month": "2026-04",
+    "orders": 78,
+    "profit": 28896.26,
+    "region": "Tirupati",
+    "sales": 150000.0
+  },
+  {
+    "month": "2026-04",
+    "orders": 78,
+    "profit": 34113.73,
+    "region": "Vijayawada",
+    "sales": 198724.46
+  },
+  {
+    "month": "2026-04",
+    "orders": 78,
+    "profit": 36351.56,
+    "region": "Visakhapatnam",
+    "sales": 210000.02
+  },
+  {
+    "month": "2026-04",
+    "orders": 78,
+    "profit": 21651.11,
+    "region": "Warangal",
+    "sales": 120000.03
+  }
+]
